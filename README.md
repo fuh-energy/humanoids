@@ -2,7 +2,7 @@
 
 Code and data to reproduce all results and figures of
 
-> Buckley, T., Bezold, V., Rosenow, J. & Bucksteeg, M. Electrifying work: humanoid robots as a new source of electricity demand in Europe. Manuscript in preparation.
+> Buckley, T., Bezold, V., Rosenow, J. & Bucksteeg, M. Electrifying work: humanoid robots as a new source of electricity demand in Europe. Manuscript in preparation (2026).
 
 The model estimates the electricity demand of humanoid robots in 32 European countries (EU-27, Bosnia and Herzegovina, North Macedonia, Norway, Serbia and the United Kingdom) from 2025 to 2060. It derives demand from the work robots take over in 20 NACE sectors and in households, with adoption calibrated to published market forecasts (Low, Medium and High scenarios), a class-based power model built on indicative measurements of four platforms at Fraunhofer IPA (see [data/README.md](data/README.md#measurements)), and charging profiles.
 
