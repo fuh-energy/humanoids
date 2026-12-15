@@ -1,0 +1,126 @@
+{
+ "runs": {
+  "Morgan Stanley (model)": {
+   "humanoidable_share": 0.3948567621828326,
+   "scenarios": {
+    "Low": {
+     "twh_2050": 43.72400992695303,
+     "ind_twh_2050": 29.969792331786927,
+     "res_twh_2050": 13.754217595166107,
+     "target_share": 0.0896728770807792,
+     "reachable_share": 0.22980663559040826,
+     "capped": false,
+     "worker_eq_share": 0.08967287708077921,
+     "max_country_share_change_pp": 0.0,
+     "max_country_share_change_country": "Austria"
+    },
+    "Medium": {
+     "twh_2050": 124.02111168151855,
+     "ind_twh_2050": 73.64619642055732,
+     "res_twh_2050": 50.37491526096123,
+     "target_share": 0.21014700443895104,
+     "reachable_share": 0.32555940041974507,
+     "capped": false,
+     "worker_eq_share": 0.210147004438951,
+     "max_country_share_change_pp": 0.0,
+     "max_country_share_change_country": "Austria"
+    },
+    "High": {
+     "twh_2050": 260.92607645994906,
+     "ind_twh_2050": 138.97124272324913,
+     "res_twh_2050": 121.95483373669992,
+     "target_share": 0.4633098649173592,
+     "reachable_share": 0.3830110593173473,
+     "capped": true,
+     "worker_eq_share": 0.3830110593173473,
+     "max_country_share_change_pp": 0.0,
+     "max_country_share_change_country": "Austria"
+    }
+   }
+  },
+  "McKinsey, all physical work": {
+   "humanoidable_share": 0.33071080763575084,
+   "scenarios": {
+    "Low": {
+     "twh_2050": 44.17526499529988,
+     "ind_twh_2050": 30.425654137107756,
+     "res_twh_2050": 13.749610858192122,
+     "target_share": 0.0896728770807792,
+     "reachable_share": 0.19247369004400663,
+     "capped": false,
+     "worker_eq_share": 0.08967287708077926,
+     "max_country_share_change_pp": 0.33959919848307735,
+     "max_country_share_change_country": "United Kingdom"
+    },
+    "Medium": {
+     "twh_2050": 125.96655180845616,
+     "ind_twh_2050": 75.60787586572329,
+     "res_twh_2050": 50.35867594273287,
+     "target_share": 0.21014700443895104,
+     "reachable_share": 0.2726710608956762,
+     "capped": false,
+     "worker_eq_share": 0.21014700443895087,
+     "max_country_share_change_pp": 0.28844015045043636,
+     "max_country_share_change_country": "United Kingdom"
+    },
+    "High": {
+     "twh_2050": 239.54853399960686,
+     "ind_twh_2050": 117.4954809570356,
+     "res_twh_2050": 122.05305304257126,
+     "target_share": 0.4633098649173592,
+     "reachable_share": 0.3207894834066781,
+     "capped": true,
+     "worker_eq_share": 0.320789483406678,
+     "max_country_share_change_pp": 0.2172405726739962,
+     "max_country_share_change_country": "Germany"
+    }
+   }
+  },
+  "McKinsey, physical work excl. social-emotional": {
+   "humanoidable_share": 0.24374129860856503,
+   "scenarios": {
+    "Low": {
+     "twh_2050": 44.95693010074868,
+     "ind_twh_2050": 31.220358960557718,
+     "res_twh_2050": 13.736571140190957,
+     "target_share": 0.0896728770807792,
+     "reachable_share": 0.14185743579018492,
+     "capped": false,
+     "worker_eq_share": 0.0896728770807792,
+     "max_country_share_change_pp": 0.8286775309108291,
+     "max_country_share_change_country": "United Kingdom"
+    },
+    "Medium": {
+     "twh_2050": 124.01062875029723,
+     "ind_twh_2050": 73.61470987362355,
+     "res_twh_2050": 50.39591887667368,
+     "target_share": 0.21014700443895104,
+     "reachable_share": 0.200964700702762,
+     "capped": true,
+     "worker_eq_share": 0.20096470070276198,
+     "max_country_share_change_pp": 0.3867170032621714,
+     "max_country_share_change_country": "Germany"
+    },
+    "High": {
+     "twh_2050": 208.93955124535034,
+     "ind_twh_2050": 86.74526705743051,
+     "res_twh_2050": 122.19428418791985,
+     "target_share": 0.4633098649173592,
+     "reachable_share": 0.23642905965030836,
+     "capped": true,
+     "worker_eq_share": 0.23642905965030825,
+     "max_country_share_change_pp": 0.6938153152527715,
+     "max_country_share_change_country": "United Kingdom"
+    }
+   }
+  }
+ },
+ "medium_reachable_if_social_emotional_fraction_at_least": 0.128082275390625,
+ "soc_group_stats": {
+  "pearson_r": 0.870932489056729,
+  "spearman_rho": 0.8833006847011391,
+  "us_ms_share": 41.19050758075149,
+  "us_mck_share": 34.49835201054713,
+  "us_mck_ex_share": 25.531509558338833
+ }
+}

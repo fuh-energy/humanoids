@@ -1,0 +1,29 @@
+group,input,name,distribution,low,mode_or_central,high
+Adoption,Adoption (position between P10 and P90 of forecasts),q_adoption,uniform,0.1,0.5,0.9
+Forecast translation,"Weighting by publication year (0.5 = halving, 1 = equal, 2 = doubling per year)",recency_base,log-triangular,0.5,1.0,2.0
+Forecast translation,Europe's share of global workplace robots,europe_share_ind,triangular,0.07,0.12,0.17
+Forecast translation,Europe's share of global household robots,europe_share_hh,triangular,0.075,0.167,0.25
+Forecast translation,Household share assumed for UBS and Roland Berger,hh_split_assumed,triangular,0.2,0.4,0.6
+Forecast translation,Service life for shipment forecasts (×5/8 years),service_life_mult,triangular,0.75,1.0,1.5
+Engineering,Commercial robot productivity,theta,log-triangular,0.5,0.75,1.125
+Engineering,Real-world adjustment factor on measured power,k_field,triangular,1.0,1.15,1.3
+Engineering,"Walking power, full-size legged class (kW)",walk_full_kw,triangular,0.333,0.4,0.53
+Engineering,"Driving power, wheeled service class (kW)",drive_svc_kw,triangular,0.27,0.31,0.35
+Engineering,Arm and load increments (multiple),inc_mult,triangular,0.5,1.0,2.0
+Engineering,Onboard AI computing (multiple of 100 W; 70 W light legged),comp_mult,log-triangular,0.6,1.0,1.6
+Engineering,Annual decline in active power,eff_gain,triangular,-0.01,0.0,0.01
+Engineering,Idle-mode power (multiple of 0.15 / 0.10 kW),idle_mult,triangular,0.6667,1.0,1.3333
+Engineering,Power when switched off (kW),off_kw,triangular,0.0,0.002,0.005
+Engineering,Idle-mode time of commercial robots (share of working time),idle_work_share,triangular,0.0,0.1,0.5
+Engineering,Operating shifts (multiple of central),shifts_mult,triangular,0.75,1.0,1.5
+Engineering,Charging efficiency,charge_eff,triangular,0.85,0.9,0.95
+Engineering,Health and social work robots in idle mode off-shift,health_ready,triangular,0.0,0.5,1.0
+Engineering,Wheeled share in mixed sectors (shift),wheeled_shift,triangular,-0.2,0.0,0.2
+Household,Share of light legged household robots,hh_light_share,triangular,0.0,0.3,0.6
+Household,Hours per day a household robot is switched off,hh_off_h,triangular,8.0,12.0,16.0
+Household,Households keeping the robot in idle mode instead,hh_care_ready,triangular,0.0,0.2,0.5
+Household,Household robot productivity,theta_home,triangular,0.6,0.75,0.9
+Household,Share of household work taken over (36–56%),hh_work_share,triangular,-1.0,0.0,1.0
+Household,Cleaning rebound,hh_rebound,triangular,0.0,0.0,0.44
+Charging,Household charger power (kW),charger_kw,uniform,1.0,1.0,2.0
+Charging,Charging rule (after housework / top-up / bedtime),charging_rule,uniform,0.0,0.1667,1.0

@@ -1,0 +1,154 @@
+Household work (data/parameters/household_time_use_hetus.xlsx): 32 countries, 4.23 h housework & care per household per day
+  2035: robots take over 40% -> active 2.58 h/day (2.0-3.4 by country)
+  2050: robots take over 55% -> active 3.41 h/day (2.6-4.6 by country)
+  2050 with 'delphi_10y' shares: 36% -> 2.36 h/day
+  2050 with 'hertog_fo' shares: 56% -> 3.46 h/day
+  2050 with 'hertog_nri' shares: 55% -> 3.42 h/day
+  2050 with 'hertog_ons' shares: 54% -> 3.36 h/day
+H_s from data/eurostat/lfsa_eisn2.csv: 548 country-sector values, 39 fall back to the pooled value (years used: {'United Kingdom': np.int64(2019)} else 2025)
+Pooled Europe-32 humanoidable shares:
+  0.62  Agriculture, forestry and fishing
+  0.45  Mining and quarrying
+  0.45  Manufacturing
+  0.32  Electricity, gas, steam and air conditioning supply
+  0.45  Water supply; sewerage, waste management and remediation activities
+  0.52  Construction
+  0.35  Transportation and storage
+  0.44  Wholesale and retail trade; repair of motor vehicles and motorcycles
+  0.53  Accommodation and food service activities
+  0.47  Administrative and support service activities
+  0.47  Human health and social work activities
+  0.29  Arts, entertainment and recreation
+  0.43  Other service activities
+  0.10  Information and communication
+  0.12  Financial and insurance activities
+  0.28  Real estate activities
+  0.17  Professional, scientific and technical activities
+  0.31  Public administration and defence; compulsory social security
+  0.36  Education
+  0.22  Activities of extraterritorial organisations and bodies
+/usr/local/lib/python3.13/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+Weekend work, share of humanoidable work (Europe-32 pooled):
+   41.8%  Agriculture, forestry and fishing
+   16.6%  Mining and quarrying
+   17.9%  Manufacturing
+   16.1%  Electricity, gas, steam and air conditioning supply
+   21.5%  Water supply; sewerage, waste management and remediation activities
+   17.3%  Construction
+   22.5%  Transportation and storage
+   32.8%  Wholesale and retail trade; repair of motor vehicles and motorcycles
+   42.1%  Accommodation and food service activities
+   29.2%  Administrative and support service activities
+   26.7%  Human health and social work activities
+   24.0%  Arts, entertainment and recreation
+   35.8%  Other service activities
+   19.3%  Information and communication
+   17.3%  Financial and insurance activities
+   21.9%  Real estate activities
+   17.2%  Professional, scientific and technical activities
+   25.2%  Public administration and defence; compulsory social security
+   19.2%  Education
+   19.6%  Activities of extraterritorial organisations and bodies
+Countries: 32 | employment: 242.5M | households: 239.4M
+Sectors with employment not modelled as industrial substitution: ['Activities of households as employers; undifferentiated goods- and services-producing activities of households for own use']
+  High: report target 46.3% of employment exceeds the humanoidable pool available by 2050 (38.3%) -> capped
+
+MARKET-REPORT CALIBRATION (Europe-32, 2050; equal weights; reports with two paths split their weight)
+                         report  weight  ind_worker_eq_M  ind_share_of_employment  hh_units_M  hh_share_of_households
+            Citi GPS (Dec 2024)     1.0             29.8                     12.4        66.8                    27.9
+      Morgan Stanley (Apr 2025)     1.0            111.6                     46.3        13.4                     5.6
+                     UBS (2025)     1.0             21.6                      9.0        20.0                     8.4
+  Roland Berger (2026) baseline     0.5             41.0                     17.0        38.0                    15.9
+Roland Berger (2026) optimistic     0.5             82.0                     34.0        76.1                    31.8
+                BofA (Mar 2026)     1.0             69.8                     29.0       111.6                    46.6
+  Low          P10: industry 9.0% of employment (realisation of H: early 0.29, mid 0.22, late 0.10) | households 5.6% (saturation 17%)
+  Medium       P50: industry 21.0% of employment (realisation of H: early 0.68, mid 0.51, late 0.24) | households 19.9% (saturation 44%)
+  High         P90: industry 46.3% of employment (realisation of H: early 0.97, mid 0.97, late 0.97) | households 46.6% (saturation 75%)
+
+2035 CALIBRATION — global end-2035 installed base in the reports (M units)
+                         report  weight  global_installed_2035_M                               basis
+            Citi GPS (Dec 2024)     1.0                     13.3               stated installed base
+                     UBS (2025)     1.0                      2.0        stated (more than 2 million)
+          Wood Mackenzie (2026)     1.0                     10.0             stated ">10M installed"
+           Goldman Sachs (2024)     1.0                      3.6   1.4M shipments in 2035, 5-yr life
+  Roland Berger (2026) baseline     0.5                     26.1 1M/10M shipments 2030/35, 8-yr life
+Roland Berger (2026) optimistic     0.5                     77.7 3M/30M shipments 2030/35, 8-yr life
+                BofA (Mar 2026)     1.0                     28.5     Exhibit 2 shipments, 8-yr life*
+  Europe-32 target = 10% x weighted P10/P50/P90
+  Low          global P10   2.2M -> Europe 0.22M | ρ = 0.67% of the 2050 level
+  Medium       global P50  11.7M -> Europe 1.17M | ρ = 1.27% of the 2050 level
+  High         global P90  54.7M -> Europe 5.47M | ρ = 3.04% of the 2050 level
+
+====================================================================================================
+2050 RESULTS AND RECONCILIATION (Europe-32)
+====================================================================================================
+Scenario       Ind TWh  Res TWh   Total   % dem  Ind robots  Res robots  Worker-eq  % empl  gap-filling   % hh
+Low                 30       14      44    1.5%      19.3M      13.4M     21.6M    9.0%          66%   5.6%
+Medium              74       50     124    4.3%      45.3M      47.6M     50.6M   21.0%          33%  19.9%
+High               139      122     261    9.0%      87.0M     111.6M     92.3M   38.3%          20%  46.6%
+Humanoidable share of modelled employment (long-run ceiling): 39.5%  (Morgan Stanley, US: 41%)
+Baseline demand 2,913 TWh | employment 240.9M | households 239.4M
+
+2035 — Europe-32 year-end installed base / robot-years (M units) and energy (TWh):
+  Low          stock  0.22M | robot-years  0.18M |  0.28 TWh (ind 0.20, res 0.08)
+  Medium       stock  1.16M | robot-years  0.99M |  1.42 TWh (ind 0.89, res 0.53)
+  High         stock  5.47M | robot-years  4.63M |  6.22 TWh (ind 3.28, res 2.94)
+  2040: Low 2 TWh, 1.3M / Medium 8 TWh, 6.7M / High 40 TWh, 32.2M
+  2045: Low 10 TWh, 7.6M / Medium 41 TWh, 31.6M / High 149 TWh, 114.5M
+  Robot-years / year-end stock, 2050: Low 0.890 / Medium 0.923 / High 0.964
+  Implied Europe-32 fleet growth 2035-2050 (%/yr): Low 40 / Medium 34 / High 27
+
+EU27 SUBSET vs TYNDP 2026 NT+ (growth in final electricity demand 2025-2050: 1,696 TWh; peak demand 2050: 851 GW)
+  Low             37 TWh (commercial 25, household 12) = 2.2% of TYNDP growth | commercial evening-peak load 3 GW (household charging by time of day: humanoid_figures_analysis.py)
+  Medium         105 TWh (commercial 62, household 43) = 6.2% of TYNDP growth | commercial evening-peak load 8 GW (household charging by time of day: humanoid_figures_analysis.py)
+  High           220 TWh (commercial 116, household 104) = 13.0% of TYNDP growth | commercial evening-peak load 15 GW (household charging by time of day: humanoid_figures_analysis.py)
+
+CHARGING FEASIBILITY (base parameters, 2 kW industrial / 1 kW household charger, 2.3 kWh pack, 85% usable)
+  Sector (shifts)                                                active h/d charge h/d limit h/d  packs/d h per pack
+  Agriculture, forestry and fishing (1.25x)                             7.4        2.3      16.5      2.1        3.6
+  Mining and quarrying (2.0x)                                          11.2        3.4      16.5      3.1        3.6
+  Manufacturing (2.0x)                                                 10.8        3.4      16.4      3.1        3.5
+  Electricity, gas, steam and air conditioning sup (2.0x)              10.7        3.4      16.5      3.0        3.5
+  Water supply; sewerage, waste management and rem (2.0x)              10.6        3.3      16.5      2.9        3.6
+  Construction (1.25x)                                                  6.9        2.1      16.5      1.9        3.6
+  Transportation and storage (2.0x)                                    11.0        3.5      16.4      3.2        3.5
+  Wholesale and retail trade; repair of motor vehi (1.5x)               7.9        2.2      16.9      1.9        4.0
+  Accommodation and food service activities (1.5x)                      7.8        2.2      16.9      1.9        4.1
+  Administrative and support service activities (1.5x)                  7.6        2.1      16.9      1.9        4.0
+  Human health and social work activities (1.5x)                        7.6        2.6      16.8      1.9        4.0
+  Arts, entertainment and recreation (1.5x)                             7.3        2.0      16.9      1.8        4.0
+  Other service activities (1.5x)                                       7.4        2.1      16.9      1.8        4.0
+  Information and communication (1.0x)                                  5.3        1.5      16.9      1.3        4.1
+  Financial and insurance activities (1.0x)                             5.3        1.5      17.0      1.3        4.1
+  Real estate activities (1.0x)                                         5.1        1.4      16.9      1.3        4.1
+  Professional, scientific and technical activitie (1.0x)               5.3        1.5      16.9      1.3        4.1
+  Public administration and defence; compulsory so (1.0x)               5.3        1.5      16.9      1.3        4.0
+  Education (1.0x)                                                      4.8        1.3      17.0      1.2        4.1
+  Activities of extraterritorial organisations and (1.0x)               5.2        1.4      17.0      1.3        4.1
+  Household robot (highest country, 2050)                               4.6        3.6      14.5      1.1        4.3
+  All profiles fit within 24 h; multi-shift robots need opportunity charging or pack swaps every ~3-4 h of work, which is what the shift-coupled charging profile assumes.
+
+SENSITIVITY (tornado) — Europe-32 2050 TWh, low / high  [base: Low 44 / Medium 124 / High 261]
+  Commercial robot productivity θ (1.125 / 0.5) Low 34-59 | Medi 99-161 | High 215-330
+  Active-power trend (-1%/yr / +1%/yr)          Low 37-53 | Medi 105-149 | High 222-311
+  Onboard AI computing (x0.6 / x1.6: 60 / 160 W full-size) Low 41-49 | Medi 115-137 | High 243-288
+  Optimised ready standby, 10 W (all robots / none) Low 38-44 | Medi 103-124 | High 211-261
+  Ready (idle or damping) power (x0.67 / x1.33) Low 41-46 | Medi 115-133 | High 240-282
+  Real-world adjustment factor on measured power (1.0 / 1.3) Low 41-47 | Medi 116-132 | High 245-277
+  Charging efficiency (95% / 85%)               Low 41-46 | Medi 117-131 | High 247-276
+  Household robot switched off (16 / 8 h per day) Low 42-46 | Medi 117-131 | High 244-277
+  Households keeping the robot ready instead (0 / 50%) Low 42-46 | Medi 119-132 | High 249-279
+  Light legged household robots (60% / 0%)      Low 42-45 | Medi 119-130 | High 248-274
+  Walking power, full-size legged class (0.33 / 0.53 kW) Low 43-46 | Medi 121-130 | High 255-273
+  Arm and load increments (x0.5 / x2)           Low 43-46 | Medi 121-130 | High 255-273
+  Idle-ready time of commercial robots (0 / 50% of working time) Low 43-46 | Medi 122-131 | High 258-274
+  Household robot productivity (0.9 / 0.6)      Low 43-45 | Medi 121-128 | High 254-271
+  Household work robots take over, 2050 (36% / 56%) Low 42-44 | Medi 118-124 | High 247-262
+  Health and social work robots ready outside working hours (0 / 100%) Low 43-45 | Medi 122-126 | High 256-266
+  Robot shifts per day (x1.5 / x0.75)           Low 43-44 | Medi 123-126 | High 258-264
+  Driving power, wheeled service class (0.27 / 0.35 kW) Low 43-44 | Medi 123-125 | High 258-263
+  Household cleaning rebound (+0% / +44%)       Low 44-44 | Medi 124-126 | High 261-266
+  Power when switched off (0 / 5 W)             Low 43-44 | Medi 123-125 | High 259-264
+  Wheeled share in mixed sectors (+20 / -20 percentage points) Low 43-44 | Medi 123-125 | High 259-263
+Model run complete: outputs written to results/model

@@ -1,0 +1,2708 @@
+{
+ "version": "1.0.0",
+ "europe32": {
+  "demand_twh": {
+   "Low": {
+    "2030": 0.037,
+    "2035": 0.276,
+    "2040": 1.726,
+    "2045": 9.974,
+    "2050": 43.724,
+    "2060": 126.607
+   },
+   "Medium": {
+    "2030": 0.195,
+    "2035": 1.418,
+    "2040": 8.498,
+    "2045": 41.489,
+    "2050": 124.021,
+    "2060": 236.14
+   },
+   "High": {
+    "2030": 0.818,
+    "2035": 6.223,
+    "2040": 39.908,
+    "2045": 149.388,
+    "2050": 260.926,
+    "2060": 344.461
+   }
+  },
+  "share_of_2024_consumption_pct_2050": {
+   "Low": 1.501,
+   "Medium": 4.257,
+   "High": 8.957
+  },
+  "commercial_twh_2050": {
+   "Low": 29.97,
+   "Medium": 73.646,
+   "High": 138.971
+  },
+  "household_twh_2050": {
+   "Low": 13.754,
+   "Medium": 50.375,
+   "High": 121.955
+  },
+  "fleet_million_yearend": {
+   "2035": {
+    "Low": 0.216,
+    "Medium": 1.165,
+    "High": 5.472
+   },
+   "2050": {
+    "Low": 32.676,
+    "Medium": 92.897,
+    "High": 198.562
+   }
+  }
+ },
+ "eu27": {
+  "demand_twh_2050": {
+   "Low": 37.149,
+   "Medium": 105.447,
+   "High": 220.481
+  },
+  "share_of_tyndp_2050_demand_pct": {
+   "Low": 0.88,
+   "Medium": 2.5,
+   "High": 5.22
+  }
+ },
+ "baseline_final_consumption_2024_twh": 2913.1,
+ "national_peaks_2025_load": {
+  "countries_with_data": 29,
+  "by_area": {
+   "Austria": {
+    "peak_2025_gw": 10.4,
+    "peak_2025_utc": "2025-01-14 07:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 3.63,
+    "evening_peak_2025_gw": 10.15,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.0,
+     "After evening housework, 2 kW": 3.33,
+     "At bedtime, 1 kW": 2.77,
+     "Managed (23:00–06:00)": 2.77,
+     "Managed, midday (10:00–16:00)": 2.77,
+     "Top-up after each task, 1 kW": 3.74
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.3,
+     "After evening housework, 2 kW": 0.34,
+     "At bedtime, 1 kW": 0.28,
+     "Managed (23:00–06:00)": 0.28,
+     "Managed, midday (10:00–16:00)": 0.28,
+     "Top-up after each task, 1 kW": 0.38
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.46,
+     "After evening housework, 2 kW": 2.46,
+     "At bedtime, 1 kW": 2.46,
+     "Managed (23:00–06:00)": 2.46,
+     "Managed, midday (10:00–16:00)": 3.24,
+     "Top-up after each task, 1 kW": 3.08
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.26,
+     "After evening housework, 2 kW": 0.26,
+     "At bedtime, 1 kW": 0.26,
+     "Managed (23:00–06:00)": 0.26,
+     "Managed, midday (10:00–16:00)": 0.34,
+     "Top-up after each task, 1 kW": 0.32
+    }
+   },
+   "Belgium": {
+    "peak_2025_gw": 13.03,
+    "peak_2025_utc": "2025-02-17 09:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 2.95,
+    "evening_peak_2025_gw": 12.69,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.58,
+     "After evening housework, 2 kW": 4.07,
+     "At bedtime, 1 kW": 2.42,
+     "Managed (23:00–06:00)": 2.42,
+     "Managed, midday (10:00–16:00)": 2.42,
+     "Top-up after each task, 1 kW": 3.29
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.45,
+     "After evening housework, 2 kW": 0.52,
+     "At bedtime, 1 kW": 0.31,
+     "Managed (23:00–06:00)": 0.31,
+     "Managed, midday (10:00–16:00)": 0.31,
+     "Top-up after each task, 1 kW": 0.42
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.05,
+     "After evening housework, 2 kW": 2.05,
+     "At bedtime, 1 kW": 2.05,
+     "Managed (23:00–06:00)": 2.05,
+     "Managed, midday (10:00–16:00)": 3.82,
+     "Top-up after each task, 1 kW": 3.05
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.27,
+     "After evening housework, 2 kW": 0.27,
+     "At bedtime, 1 kW": 0.27,
+     "Managed (23:00–06:00)": 0.27,
+     "Managed, midday (10:00–16:00)": 0.5,
+     "Top-up after each task, 1 kW": 0.4
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "peak_2025_gw": 2.21,
+    "peak_2025_utc": "2025-12-31 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 8.24,
+    "evening_peak_2025_gw": 2.21,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 4.97,
+     "After evening housework, 2 kW": 4.97,
+     "At bedtime, 1 kW": 4.97,
+     "Managed (23:00–06:00)": 4.97,
+     "Managed, midday (10:00–16:00)": 4.97,
+     "Top-up after each task, 1 kW": 6.65
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.11,
+     "After evening housework, 2 kW": 0.11,
+     "At bedtime, 1 kW": 0.11,
+     "Managed (23:00–06:00)": 0.11,
+     "Managed, midday (10:00–16:00)": 0.11,
+     "Top-up after each task, 1 kW": 0.15
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.97,
+     "After evening housework, 2 kW": 4.97,
+     "At bedtime, 1 kW": 4.97,
+     "Managed (23:00–06:00)": 4.97,
+     "Managed, midday (10:00–16:00)": 4.97,
+     "Top-up after each task, 1 kW": 6.65
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.11,
+     "After evening housework, 2 kW": 0.11,
+     "At bedtime, 1 kW": 0.11,
+     "Managed (23:00–06:00)": 0.11,
+     "Managed, midday (10:00–16:00)": 0.11,
+     "Top-up after each task, 1 kW": 0.15
+    }
+   },
+   "Bulgaria": {
+    "peak_2025_gw": 7.34,
+    "peak_2025_utc": "2025-02-20 17:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.28,
+    "evening_peak_2025_gw": 7.34,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 4.9,
+     "After evening housework, 2 kW": 6.43,
+     "At bedtime, 1 kW": 3.03,
+     "Managed (23:00–06:00)": 3.03,
+     "Managed, midday (10:00–16:00)": 3.03,
+     "Top-up after each task, 1 kW": 4.12
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.36,
+     "After evening housework, 2 kW": 0.47,
+     "At bedtime, 1 kW": 0.22,
+     "Managed (23:00–06:00)": 0.22,
+     "Managed, midday (10:00–16:00)": 0.22,
+     "Top-up after each task, 1 kW": 0.3
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.9,
+     "After evening housework, 2 kW": 6.43,
+     "At bedtime, 1 kW": 3.03,
+     "Managed (23:00–06:00)": 3.03,
+     "Managed, midday (10:00–16:00)": 3.03,
+     "Top-up after each task, 1 kW": 4.12
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.36,
+     "After evening housework, 2 kW": 0.47,
+     "At bedtime, 1 kW": 0.22,
+     "Managed (23:00–06:00)": 0.22,
+     "Managed, midday (10:00–16:00)": 0.22,
+     "Top-up after each task, 1 kW": 0.3
+    }
+   },
+   "Croatia": {
+    "peak_2025_gw": 3.15,
+    "peak_2025_utc": "2025-07-03 17:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.82,
+    "evening_peak_2025_gw": 3.15,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 6.33,
+     "After evening housework, 2 kW": 7.92,
+     "At bedtime, 1 kW": 3.81,
+     "Managed (23:00–06:00)": 3.79,
+     "Managed, midday (10:00–16:00)": 3.79,
+     "Top-up after each task, 1 kW": 4.82
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.2,
+     "After evening housework, 2 kW": 0.25,
+     "At bedtime, 1 kW": 0.12,
+     "Managed (23:00–06:00)": 0.12,
+     "Managed, midday (10:00–16:00)": 0.12,
+     "Top-up after each task, 1 kW": 0.15
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 6.33,
+     "After evening housework, 2 kW": 7.92,
+     "At bedtime, 1 kW": 3.81,
+     "Managed (23:00–06:00)": 3.79,
+     "Managed, midday (10:00–16:00)": 3.79,
+     "Top-up after each task, 1 kW": 4.82
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.2,
+     "After evening housework, 2 kW": 0.25,
+     "At bedtime, 1 kW": 0.12,
+     "Managed (23:00–06:00)": 0.12,
+     "Managed, midday (10:00–16:00)": 0.12,
+     "Top-up after each task, 1 kW": 0.15
+    }
+   },
+   "Czechia": {
+    "peak_2025_gw": 10.79,
+    "peak_2025_utc": "2025-02-19 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.34,
+    "evening_peak_2025_gw": 10.01,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.86,
+     "After evening housework, 2 kW": 4.39,
+     "At bedtime, 1 kW": 3.71,
+     "Managed (23:00–06:00)": 3.71,
+     "Managed, midday (10:00–16:00)": 3.71,
+     "Top-up after each task, 1 kW": 4.9
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.39,
+     "After evening housework, 2 kW": 0.44,
+     "At bedtime, 1 kW": 0.37,
+     "Managed (23:00–06:00)": 0.37,
+     "Managed, midday (10:00–16:00)": 0.37,
+     "Top-up after each task, 1 kW": 0.49
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.19,
+     "After evening housework, 2 kW": 3.19,
+     "At bedtime, 1 kW": 3.19,
+     "Managed (23:00–06:00)": 3.19,
+     "Managed, midday (10:00–16:00)": 4.85,
+     "Top-up after each task, 1 kW": 4.22
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.34,
+     "After evening housework, 2 kW": 0.34,
+     "At bedtime, 1 kW": 0.34,
+     "Managed (23:00–06:00)": 0.34,
+     "Managed, midday (10:00–16:00)": 0.52,
+     "Top-up after each task, 1 kW": 0.46
+    }
+   },
+   "Denmark": {
+    "peak_2025_gw": 6.25,
+    "peak_2025_utc": "2025-01-13 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 3.69,
+    "evening_peak_2025_gw": 6.25,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.18,
+     "After evening housework, 2 kW": 3.29,
+     "At bedtime, 1 kW": 3.05,
+     "Managed (23:00–06:00)": 3.05,
+     "Managed, midday (10:00–16:00)": 3.05,
+     "Top-up after each task, 1 kW": 4.13
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.2,
+     "After evening housework, 2 kW": 0.21,
+     "At bedtime, 1 kW": 0.19,
+     "Managed (23:00–06:00)": 0.19,
+     "Managed, midday (10:00–16:00)": 0.19,
+     "Top-up after each task, 1 kW": 0.26
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.18,
+     "After evening housework, 2 kW": 3.29,
+     "At bedtime, 1 kW": 3.05,
+     "Managed (23:00–06:00)": 3.05,
+     "Managed, midday (10:00–16:00)": 3.84,
+     "Top-up after each task, 1 kW": 4.13
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.2,
+     "After evening housework, 2 kW": 0.21,
+     "At bedtime, 1 kW": 0.19,
+     "Managed (23:00–06:00)": 0.19,
+     "Managed, midday (10:00–16:00)": 0.24,
+     "Top-up after each task, 1 kW": 0.26
+    }
+   },
+   "EU-27 (with data)": {
+    "peak_2025_gw": 412.14,
+    "peak_2025_utc": "2025-01-14 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.19,
+    "evening_peak_2025_gw": 404.87,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 4.7,
+     "After evening housework, 2 kW": 5.37,
+     "At bedtime, 1 kW": 3.38,
+     "Managed (23:00–06:00)": 3.38,
+     "Managed, midday (10:00–16:00)": 3.38,
+     "Top-up after each task, 1 kW": 4.59
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 19.02,
+     "After evening housework, 2 kW": 21.74,
+     "At bedtime, 1 kW": 13.69,
+     "Managed (23:00–06:00)": 13.68,
+     "Managed, midday (10:00–16:00)": 13.68,
+     "Top-up after each task, 1 kW": 18.58
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.98,
+     "After evening housework, 2 kW": 3.51,
+     "At bedtime, 1 kW": 2.98,
+     "Managed (23:00–06:00)": 2.98,
+     "Managed, midday (10:00–16:00)": 4.03,
+     "Top-up after each task, 1 kW": 4.09
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 12.3,
+     "After evening housework, 2 kW": 14.47,
+     "At bedtime, 1 kW": 12.3,
+     "Managed (23:00–06:00)": 12.3,
+     "Managed, midday (10:00–16:00)": 16.62,
+     "Top-up after each task, 1 kW": 16.86
+    },
+    "sum_of_national_increases_gw": {
+     "After evening housework, 1 kW": 14.3,
+     "After evening housework, 2 kW": 16.56,
+     "At bedtime, 1 kW": 13.11,
+     "Managed (23:00–06:00)": 13.04,
+     "Managed, midday (10:00–16:00)": 18.28,
+     "Top-up after each task, 1 kW": 17.69
+    }
+   },
+   "Estonia": {
+    "peak_2025_gw": 1.44,
+    "peak_2025_utc": "2025-02-19 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.47,
+    "evening_peak_2025_gw": 1.34,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.7,
+     "After evening housework, 2 kW": 3.81,
+     "At bedtime, 1 kW": 3.61,
+     "Managed (23:00–06:00)": 3.61,
+     "Managed, midday (10:00–16:00)": 3.61,
+     "Top-up after each task, 1 kW": 4.82
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.05,
+     "After evening housework, 2 kW": 0.05,
+     "At bedtime, 1 kW": 0.05,
+     "Managed (23:00–06:00)": 0.05,
+     "Managed, midday (10:00–16:00)": 0.05,
+     "Top-up after each task, 1 kW": 0.06
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.14,
+     "After evening housework, 2 kW": 3.14,
+     "At bedtime, 1 kW": 3.14,
+     "Managed (23:00–06:00)": 3.14,
+     "Managed, midday (10:00–16:00)": 5.3,
+     "Top-up after each task, 1 kW": 3.99
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.05,
+     "After evening housework, 2 kW": 0.05,
+     "At bedtime, 1 kW": 0.05,
+     "Managed (23:00–06:00)": 0.05,
+     "Managed, midday (10:00–16:00)": 0.08,
+     "Top-up after each task, 1 kW": 0.06
+    }
+   },
+   "Europe (study countries with data)": {
+    "peak_2025_gw": 440.32,
+    "peak_2025_utc": "2025-01-14 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.06,
+    "load_2025_at_reference_hour_gw": 430.35,
+    "evening_peak_2025_gw": 433.14,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 4.57,
+     "After evening housework, 2 kW": 5.23,
+     "At bedtime, 1 kW": 3.29,
+     "Managed (23:00–06:00)": 3.29,
+     "Managed, midday (10:00–16:00)": 3.29,
+     "Top-up after each task, 1 kW": 4.46
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 19.8,
+     "After evening housework, 2 kW": 22.65,
+     "At bedtime, 1 kW": 14.25,
+     "Managed (23:00–06:00)": 14.23,
+     "Managed, midday (10:00–16:00)": 14.23,
+     "Top-up after each task, 1 kW": 19.32
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.91,
+     "After evening housework, 2 kW": 3.52,
+     "At bedtime, 1 kW": 2.91,
+     "Managed (23:00–06:00)": 2.91,
+     "Managed, midday (10:00–16:00)": 3.98,
+     "Top-up after each task, 1 kW": 3.98
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 12.81,
+     "After evening housework, 2 kW": 15.48,
+     "At bedtime, 1 kW": 12.81,
+     "Managed (23:00–06:00)": 12.81,
+     "Managed, midday (10:00–16:00)": 17.54,
+     "Top-up after each task, 1 kW": 17.54
+    },
+    "sum_of_national_increases_gw": {
+     "After evening housework, 1 kW": 14.86,
+     "After evening housework, 2 kW": 17.17,
+     "At bedtime, 1 kW": 13.65,
+     "Managed (23:00–06:00)": 13.59,
+     "Managed, midday (10:00–16:00)": 18.93,
+     "Top-up after each task, 1 kW": 18.42
+    }
+   },
+   "Finland": {
+    "peak_2025_gw": 13.56,
+    "peak_2025_utc": "2025-12-31 10:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 1.59,
+    "evening_peak_2025_gw": 13.32,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 1.83,
+     "After evening housework, 2 kW": 2.06,
+     "At bedtime, 1 kW": 1.36,
+     "Managed (23:00–06:00)": 1.36,
+     "Managed, midday (10:00–16:00)": 1.36,
+     "Top-up after each task, 1 kW": 1.8
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.24,
+     "After evening housework, 2 kW": 0.27,
+     "At bedtime, 1 kW": 0.18,
+     "Managed (23:00–06:00)": 0.18,
+     "Managed, midday (10:00–16:00)": 0.18,
+     "Top-up after each task, 1 kW": 0.24
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 1.24,
+     "After evening housework, 2 kW": 1.24,
+     "At bedtime, 1 kW": 1.24,
+     "Managed (23:00–06:00)": 1.24,
+     "Managed, midday (10:00–16:00)": 2.11,
+     "Top-up after each task, 1 kW": 1.65
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.17,
+     "After evening housework, 2 kW": 0.17,
+     "At bedtime, 1 kW": 0.17,
+     "Managed (23:00–06:00)": 0.17,
+     "Managed, midday (10:00–16:00)": 0.29,
+     "Top-up after each task, 1 kW": 0.22
+    }
+   },
+   "France": {
+    "peak_2025_gw": 86.65,
+    "peak_2025_utc": "2025-01-14 07:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 3.33,
+    "evening_peak_2025_gw": 82.98,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.67,
+     "After evening housework, 2 kW": 4.89,
+     "At bedtime, 1 kW": 2.3,
+     "Managed (23:00–06:00)": 2.27,
+     "Managed, midday (10:00–16:00)": 2.27,
+     "Top-up after each task, 1 kW": 3.05
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 3.05,
+     "After evening housework, 2 kW": 4.05,
+     "At bedtime, 1 kW": 1.9,
+     "Managed (23:00–06:00)": 1.89,
+     "Managed, midday (10:00–16:00)": 1.89,
+     "Top-up after each task, 1 kW": 2.53
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 1.84,
+     "After evening housework, 2 kW": 1.84,
+     "At bedtime, 1 kW": 1.84,
+     "Managed (23:00–06:00)": 1.84,
+     "Managed, midday (10:00–16:00)": 1.84,
+     "Top-up after each task, 1 kW": 2.38
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 1.6,
+     "After evening housework, 2 kW": 1.6,
+     "At bedtime, 1 kW": 1.6,
+     "Managed (23:00–06:00)": 1.6,
+     "Managed, midday (10:00–16:00)": 1.6,
+     "Top-up after each task, 1 kW": 2.06
+    }
+   },
+   "Germany": {
+    "peak_2025_gw": 75.64,
+    "peak_2025_utc": "2025-11-27 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.25,
+    "evening_peak_2025_gw": 75.64,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.43,
+     "After evening housework, 2 kW": 4.52,
+     "At bedtime, 1 kW": 3.41,
+     "Managed (23:00–06:00)": 3.41,
+     "Managed, midday (10:00–16:00)": 3.41,
+     "Top-up after each task, 1 kW": 4.75
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 2.59,
+     "After evening housework, 2 kW": 3.42,
+     "At bedtime, 1 kW": 2.58,
+     "Managed (23:00–06:00)": 2.58,
+     "Managed, midday (10:00–16:00)": 2.58,
+     "Top-up after each task, 1 kW": 3.59
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.43,
+     "After evening housework, 2 kW": 4.52,
+     "At bedtime, 1 kW": 3.41,
+     "Managed (23:00–06:00)": 3.41,
+     "Managed, midday (10:00–16:00)": 4.88,
+     "Top-up after each task, 1 kW": 4.75
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 2.59,
+     "After evening housework, 2 kW": 3.42,
+     "At bedtime, 1 kW": 2.58,
+     "Managed (23:00–06:00)": 2.58,
+     "Managed, midday (10:00–16:00)": 3.69,
+     "Top-up after each task, 1 kW": 3.59
+    }
+   },
+   "Greece": {
+    "peak_2025_gw": 10.37,
+    "peak_2025_utc": "2025-07-25 11:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 5.07,
+    "evening_peak_2025_gw": 10.14,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.02,
+     "After evening housework, 2 kW": 3.02,
+     "At bedtime, 1 kW": 3.02,
+     "Managed (23:00–06:00)": 3.02,
+     "Managed, midday (10:00–16:00)": 3.02,
+     "Top-up after each task, 1 kW": 3.97
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.31,
+     "After evening housework, 2 kW": 0.31,
+     "At bedtime, 1 kW": 0.31,
+     "Managed (23:00–06:00)": 0.31,
+     "Managed, midday (10:00–16:00)": 0.31,
+     "Top-up after each task, 1 kW": 0.4
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.92,
+     "After evening housework, 2 kW": 2.92,
+     "At bedtime, 1 kW": 2.92,
+     "Managed (23:00–06:00)": 2.92,
+     "Managed, midday (10:00–16:00)": 5.85,
+     "Top-up after each task, 1 kW": 3.9
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.3,
+     "After evening housework, 2 kW": 0.3,
+     "At bedtime, 1 kW": 0.3,
+     "Managed (23:00–06:00)": 0.3,
+     "Managed, midday (10:00–16:00)": 0.61,
+     "Top-up after each task, 1 kW": 0.4
+    }
+   },
+   "Hungary": {
+    "peak_2025_gw": 7.39,
+    "peak_2025_utc": "2025-01-20 10:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 5.61,
+    "evening_peak_2025_gw": 7.21,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 7.59,
+     "After evening housework, 2 kW": 8.21,
+     "At bedtime, 1 kW": 4.69,
+     "Managed (23:00–06:00)": 4.69,
+     "Managed, midday (10:00–16:00)": 4.69,
+     "Top-up after each task, 1 kW": 6.09
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.55,
+     "After evening housework, 2 kW": 0.59,
+     "At bedtime, 1 kW": 0.34,
+     "Managed (23:00–06:00)": 0.34,
+     "Managed, midday (10:00–16:00)": 0.34,
+     "Top-up after each task, 1 kW": 0.44
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.93,
+     "After evening housework, 2 kW": 5.53,
+     "At bedtime, 1 kW": 4.34,
+     "Managed (23:00–06:00)": 4.34,
+     "Managed, midday (10:00–16:00)": 7.66,
+     "Top-up after each task, 1 kW": 5.84
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.36,
+     "After evening housework, 2 kW": 0.41,
+     "At bedtime, 1 kW": 0.32,
+     "Managed (23:00–06:00)": 0.32,
+     "Managed, midday (10:00–16:00)": 0.57,
+     "Top-up after each task, 1 kW": 0.43
+    }
+   },
+   "Ireland": {
+    "peak_2025_gw": 5.95,
+    "peak_2025_utc": "2025-01-08 17:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 3.49,
+    "evening_peak_2025_gw": 5.95,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.13,
+     "After evening housework, 2 kW": 3.32,
+     "At bedtime, 1 kW": 2.61,
+     "Managed (23:00–06:00)": 2.61,
+     "Managed, midday (10:00–16:00)": 2.61,
+     "Top-up after each task, 1 kW": 3.48
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.19,
+     "After evening housework, 2 kW": 0.2,
+     "At bedtime, 1 kW": 0.16,
+     "Managed (23:00–06:00)": 0.16,
+     "Managed, midday (10:00–16:00)": 0.16,
+     "Top-up after each task, 1 kW": 0.21
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.13,
+     "After evening housework, 2 kW": 3.32,
+     "At bedtime, 1 kW": 2.61,
+     "Managed (23:00–06:00)": 2.61,
+     "Managed, midday (10:00–16:00)": 2.61,
+     "Top-up after each task, 1 kW": 3.48
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.19,
+     "After evening housework, 2 kW": 0.2,
+     "At bedtime, 1 kW": 0.16,
+     "Managed (23:00–06:00)": 0.16,
+     "Managed, midday (10:00–16:00)": 0.16,
+     "Top-up after each task, 1 kW": 0.21
+    }
+   },
+   "Italy": {
+    "peak_2025_gw": 49.62,
+    "peak_2025_utc": "2025-07-03 14:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 5.04,
+    "evening_peak_2025_gw": 49.03,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.32,
+     "After evening housework, 2 kW": 4.89,
+     "At bedtime, 1 kW": 3.32,
+     "Managed (23:00–06:00)": 3.32,
+     "Managed, midday (10:00–16:00)": 3.32,
+     "Top-up after each task, 1 kW": 4.76
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 1.63,
+     "After evening housework, 2 kW": 2.4,
+     "At bedtime, 1 kW": 1.63,
+     "Managed (23:00–06:00)": 1.63,
+     "Managed, midday (10:00–16:00)": 1.63,
+     "Top-up after each task, 1 kW": 2.34
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.26,
+     "After evening housework, 2 kW": 3.64,
+     "At bedtime, 1 kW": 3.26,
+     "Managed (23:00–06:00)": 3.26,
+     "Managed, midday (10:00–16:00)": 6.12,
+     "Top-up after each task, 1 kW": 4.54
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 1.62,
+     "After evening housework, 2 kW": 1.81,
+     "At bedtime, 1 kW": 1.62,
+     "Managed (23:00–06:00)": 1.62,
+     "Managed, midday (10:00–16:00)": 3.04,
+     "Top-up after each task, 1 kW": 2.25
+    }
+   },
+   "Latvia": {
+    "peak_2025_gw": 1.21,
+    "peak_2025_utc": "2025-11-28 07:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 6.3,
+    "evening_peak_2025_gw": 1.17,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 5.09,
+     "After evening housework, 2 kW": 5.62,
+     "At bedtime, 1 kW": 5.09,
+     "Managed (23:00–06:00)": 5.09,
+     "Managed, midday (10:00–16:00)": 5.09,
+     "Top-up after each task, 1 kW": 6.67
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.06,
+     "After evening housework, 2 kW": 0.07,
+     "At bedtime, 1 kW": 0.06,
+     "Managed (23:00–06:00)": 0.06,
+     "Managed, midday (10:00–16:00)": 0.06,
+     "Top-up after each task, 1 kW": 0.08
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.59,
+     "After evening housework, 2 kW": 4.59,
+     "At bedtime, 1 kW": 4.59,
+     "Managed (23:00–06:00)": 4.59,
+     "Managed, midday (10:00–16:00)": 6.71,
+     "Top-up after each task, 1 kW": 6.02
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.06,
+     "After evening housework, 2 kW": 0.06,
+     "At bedtime, 1 kW": 0.06,
+     "Managed (23:00–06:00)": 0.06,
+     "Managed, midday (10:00–16:00)": 0.08,
+     "Top-up after each task, 1 kW": 0.07
+    }
+   },
+   "Lithuania": {
+    "peak_2025_gw": 2.14,
+    "peak_2025_utc": "2025-02-10 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 6.85,
+    "evening_peak_2025_gw": 2.01,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 5.59,
+     "After evening housework, 2 kW": 6.03,
+     "At bedtime, 1 kW": 5.53,
+     "Managed (23:00–06:00)": 5.53,
+     "Managed, midday (10:00–16:00)": 5.53,
+     "Top-up after each task, 1 kW": 7.14
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.11,
+     "After evening housework, 2 kW": 0.12,
+     "At bedtime, 1 kW": 0.11,
+     "Managed (23:00–06:00)": 0.11,
+     "Managed, midday (10:00–16:00)": 0.11,
+     "Top-up after each task, 1 kW": 0.14
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.84,
+     "After evening housework, 2 kW": 4.84,
+     "At bedtime, 1 kW": 4.84,
+     "Managed (23:00–06:00)": 4.84,
+     "Managed, midday (10:00–16:00)": 8.06,
+     "Top-up after each task, 1 kW": 6.43
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.1,
+     "After evening housework, 2 kW": 0.1,
+     "At bedtime, 1 kW": 0.1,
+     "Managed (23:00–06:00)": 0.1,
+     "Managed, midday (10:00–16:00)": 0.17,
+     "Top-up after each task, 1 kW": 0.14
+    }
+   },
+   "Luxembourg": {
+    "peak_2025_gw": 0.81,
+    "peak_2025_utc": "2025-02-04 10:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 2.27,
+    "evening_peak_2025_gw": 0.79,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 2.16,
+     "After evening housework, 2 kW": 2.64,
+     "At bedtime, 1 kW": 1.71,
+     "Managed (23:00–06:00)": 1.71,
+     "Managed, midday (10:00–16:00)": 1.71,
+     "Top-up after each task, 1 kW": 2.57
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.02,
+     "After evening housework, 2 kW": 0.02,
+     "At bedtime, 1 kW": 0.01,
+     "Managed (23:00–06:00)": 0.01,
+     "Managed, midday (10:00–16:00)": 0.01,
+     "Top-up after each task, 1 kW": 0.02
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 1.43,
+     "After evening housework, 2 kW": 1.43,
+     "At bedtime, 1 kW": 1.43,
+     "Managed (23:00–06:00)": 1.43,
+     "Managed, midday (10:00–16:00)": 2.9,
+     "Top-up after each task, 1 kW": 2.24
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.01,
+     "After evening housework, 2 kW": 0.01,
+     "At bedtime, 1 kW": 0.01,
+     "Managed (23:00–06:00)": 0.01,
+     "Managed, midday (10:00–16:00)": 0.02,
+     "Top-up after each task, 1 kW": 0.02
+    }
+   },
+   "Netherlands": {
+    "peak_2025_gw": 19.56,
+    "peak_2025_utc": "2025-11-19 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 3.23,
+    "evening_peak_2025_gw": 19.56,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 2.56,
+     "After evening housework, 2 kW": 2.6,
+     "At bedtime, 1 kW": 2.52,
+     "Managed (23:00–06:00)": 2.52,
+     "Managed, midday (10:00–16:00)": 2.52,
+     "Top-up after each task, 1 kW": 3.51
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.5,
+     "After evening housework, 2 kW": 0.51,
+     "At bedtime, 1 kW": 0.49,
+     "Managed (23:00–06:00)": 0.49,
+     "Managed, midday (10:00–16:00)": 0.49,
+     "Top-up after each task, 1 kW": 0.69
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.56,
+     "After evening housework, 2 kW": 2.6,
+     "At bedtime, 1 kW": 2.52,
+     "Managed (23:00–06:00)": 2.52,
+     "Managed, midday (10:00–16:00)": 2.52,
+     "Top-up after each task, 1 kW": 3.51
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.5,
+     "After evening housework, 2 kW": 0.51,
+     "At bedtime, 1 kW": 0.49,
+     "Managed (23:00–06:00)": 0.49,
+     "Managed, midday (10:00–16:00)": 0.49,
+     "Top-up after each task, 1 kW": 0.69
+    }
+   },
+   "North Macedonia": {
+    "peak_2025_gw": 1.34,
+    "peak_2025_utc": "2025-12-31 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 8.33,
+    "evening_peak_2025_gw": 1.34,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.98,
+     "After evening housework, 2 kW": 3.98,
+     "At bedtime, 1 kW": 3.98,
+     "Managed (23:00–06:00)": 3.98,
+     "Managed, midday (10:00–16:00)": 3.98,
+     "Top-up after each task, 1 kW": 5.43
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.05,
+     "After evening housework, 2 kW": 0.05,
+     "At bedtime, 1 kW": 0.05,
+     "Managed (23:00–06:00)": 0.05,
+     "Managed, midday (10:00–16:00)": 0.05,
+     "Top-up after each task, 1 kW": 0.07
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.98,
+     "After evening housework, 2 kW": 3.98,
+     "At bedtime, 1 kW": 3.98,
+     "Managed (23:00–06:00)": 3.98,
+     "Managed, midday (10:00–16:00)": 3.98,
+     "Top-up after each task, 1 kW": 5.43
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.05,
+     "After evening housework, 2 kW": 0.05,
+     "At bedtime, 1 kW": 0.05,
+     "Managed (23:00–06:00)": 0.05,
+     "Managed, midday (10:00–16:00)": 0.05,
+     "Top-up after each task, 1 kW": 0.07
+    }
+   },
+   "Norway": {
+    "peak_2025_gw": 23.41,
+    "peak_2025_utc": "2025-01-06 15:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 0.95,
+    "evening_peak_2025_gw": 23.17,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 0.88,
+     "After evening housework, 2 kW": 0.94,
+     "At bedtime, 1 kW": 0.75,
+     "Managed (23:00–06:00)": 0.75,
+     "Managed, midday (10:00–16:00)": 0.75,
+     "Top-up after each task, 1 kW": 1.0
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.2,
+     "After evening housework, 2 kW": 0.22,
+     "At bedtime, 1 kW": 0.17,
+     "Managed (23:00–06:00)": 0.17,
+     "Managed, midday (10:00–16:00)": 0.17,
+     "Top-up after each task, 1 kW": 0.23
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 0.74,
+     "After evening housework, 2 kW": 0.76,
+     "At bedtime, 1 kW": 0.72,
+     "Managed (23:00–06:00)": 0.72,
+     "Managed, midday (10:00–16:00)": 0.72,
+     "Top-up after each task, 1 kW": 0.99
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.17,
+     "After evening housework, 2 kW": 0.18,
+     "At bedtime, 1 kW": 0.17,
+     "Managed (23:00–06:00)": 0.17,
+     "Managed, midday (10:00–16:00)": 0.17,
+     "Top-up after each task, 1 kW": 0.23
+    }
+   },
+   "Poland": {
+    "peak_2025_gw": 26.05,
+    "peak_2025_utc": "2025-11-24 11:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 5.79,
+    "evening_peak_2025_gw": 24.92,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 6.45,
+     "After evening housework, 2 kW": 7.5,
+     "At bedtime, 1 kW": 4.99,
+     "Managed (23:00–06:00)": 4.99,
+     "Managed, midday (10:00–16:00)": 4.99,
+     "Top-up after each task, 1 kW": 6.67
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 1.61,
+     "After evening housework, 2 kW": 1.87,
+     "At bedtime, 1 kW": 1.24,
+     "Managed (23:00–06:00)": 1.24,
+     "Managed, midday (10:00–16:00)": 1.24,
+     "Top-up after each task, 1 kW": 1.66
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 4.44,
+     "After evening housework, 2 kW": 4.44,
+     "At bedtime, 1 kW": 4.44,
+     "Managed (23:00–06:00)": 4.44,
+     "Managed, midday (10:00–16:00)": 7.84,
+     "Top-up after each task, 1 kW": 6.23
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 1.16,
+     "After evening housework, 2 kW": 1.16,
+     "At bedtime, 1 kW": 1.16,
+     "Managed (23:00–06:00)": 1.16,
+     "Managed, midday (10:00–16:00)": 2.04,
+     "Top-up after each task, 1 kW": 1.62
+    }
+   },
+   "Portugal": {
+    "peak_2025_gw": 9.36,
+    "peak_2025_utc": "2025-12-03 19:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 5.07,
+    "evening_peak_2025_gw": 9.36,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.67,
+     "After evening housework, 2 kW": 3.67,
+     "At bedtime, 1 kW": 3.68,
+     "Managed (23:00–06:00)": 3.67,
+     "Managed, midday (10:00–16:00)": 3.67,
+     "Top-up after each task, 1 kW": 4.97
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.34,
+     "After evening housework, 2 kW": 0.34,
+     "At bedtime, 1 kW": 0.34,
+     "Managed (23:00–06:00)": 0.34,
+     "Managed, midday (10:00–16:00)": 0.34,
+     "Top-up after each task, 1 kW": 0.47
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.67,
+     "After evening housework, 2 kW": 3.67,
+     "At bedtime, 1 kW": 3.68,
+     "Managed (23:00–06:00)": 3.67,
+     "Managed, midday (10:00–16:00)": 3.67,
+     "Top-up after each task, 1 kW": 4.97
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.34,
+     "After evening housework, 2 kW": 0.34,
+     "At bedtime, 1 kW": 0.34,
+     "Managed (23:00–06:00)": 0.34,
+     "Managed, midday (10:00–16:00)": 0.34,
+     "Top-up after each task, 1 kW": 0.47
+    }
+   },
+   "Romania": {
+    "peak_2025_gw": 8.88,
+    "peak_2025_utc": "2025-02-19 17:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 9.32,
+    "evening_peak_2025_gw": 8.88,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 12.15,
+     "After evening housework, 2 kW": 15.14,
+     "At bedtime, 1 kW": 7.93,
+     "Managed (23:00–06:00)": 7.86,
+     "Managed, midday (10:00–16:00)": 7.86,
+     "Top-up after each task, 1 kW": 9.93
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 1.08,
+     "After evening housework, 2 kW": 1.34,
+     "At bedtime, 1 kW": 0.7,
+     "Managed (23:00–06:00)": 0.7,
+     "Managed, midday (10:00–16:00)": 0.7,
+     "Top-up after each task, 1 kW": 0.88
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 12.15,
+     "After evening housework, 2 kW": 15.14,
+     "At bedtime, 1 kW": 7.93,
+     "Managed (23:00–06:00)": 7.86,
+     "Managed, midday (10:00–16:00)": 9.64,
+     "Top-up after each task, 1 kW": 9.93
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 1.08,
+     "After evening housework, 2 kW": 1.34,
+     "At bedtime, 1 kW": 0.7,
+     "Managed (23:00–06:00)": 0.7,
+     "Managed, midday (10:00–16:00)": 0.86,
+     "Top-up after each task, 1 kW": 0.88
+    }
+   },
+   "Serbia": {
+    "peak_2025_gw": 5.77,
+    "peak_2025_utc": "2025-01-17 16:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.91,
+    "evening_peak_2025_gw": 5.77,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 3.96,
+     "After evening housework, 2 kW": 4.59,
+     "At bedtime, 1 kW": 3.75,
+     "Managed (23:00–06:00)": 3.75,
+     "Managed, midday (10:00–16:00)": 3.75,
+     "Top-up after each task, 1 kW": 4.85
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.23,
+     "After evening housework, 2 kW": 0.26,
+     "At bedtime, 1 kW": 0.22,
+     "Managed (23:00–06:00)": 0.22,
+     "Managed, midday (10:00–16:00)": 0.22,
+     "Top-up after each task, 1 kW": 0.28
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.96,
+     "After evening housework, 2 kW": 4.59,
+     "At bedtime, 1 kW": 3.75,
+     "Managed (23:00–06:00)": 3.75,
+     "Managed, midday (10:00–16:00)": 5.65,
+     "Top-up after each task, 1 kW": 4.85
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.23,
+     "After evening housework, 2 kW": 0.26,
+     "At bedtime, 1 kW": 0.22,
+     "Managed (23:00–06:00)": 0.22,
+     "Managed, midday (10:00–16:00)": 0.33,
+     "Top-up after each task, 1 kW": 0.28
+    }
+   },
+   "Slovakia": {
+    "peak_2025_gw": 4.16,
+    "peak_2025_utc": "2025-01-21 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.93,
+    "evening_peak_2025_gw": 4.06,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 5.53,
+     "After evening housework, 2 kW": 6.59,
+     "At bedtime, 1 kW": 4.28,
+     "Managed (23:00–06:00)": 4.28,
+     "Managed, midday (10:00–16:00)": 4.28,
+     "Top-up after each task, 1 kW": 5.56
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.22,
+     "After evening housework, 2 kW": 0.27,
+     "At bedtime, 1 kW": 0.17,
+     "Managed (23:00–06:00)": 0.17,
+     "Managed, midday (10:00–16:00)": 0.17,
+     "Top-up after each task, 1 kW": 0.23
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 3.91,
+     "After evening housework, 2 kW": 4.21,
+     "At bedtime, 1 kW": 3.91,
+     "Managed (23:00–06:00)": 3.91,
+     "Managed, midday (10:00–16:00)": 6.58,
+     "Top-up after each task, 1 kW": 5.38
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.16,
+     "After evening housework, 2 kW": 0.17,
+     "At bedtime, 1 kW": 0.16,
+     "Managed (23:00–06:00)": 0.16,
+     "Managed, midday (10:00–16:00)": 0.27,
+     "Top-up after each task, 1 kW": 0.22
+    }
+   },
+   "Slovenia": {
+    "peak_2025_gw": 2.25,
+    "peak_2025_utc": "2025-02-20 06:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.28,
+    "evening_peak_2025_gw": 2.16,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 6.1,
+     "After evening housework, 2 kW": 7.84,
+     "At bedtime, 1 kW": 3.54,
+     "Managed (23:00–06:00)": 3.52,
+     "Managed, midday (10:00–16:00)": 3.52,
+     "Top-up after each task, 1 kW": 4.15
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.13,
+     "After evening housework, 2 kW": 0.17,
+     "At bedtime, 1 kW": 0.08,
+     "Managed (23:00–06:00)": 0.08,
+     "Managed, midday (10:00–16:00)": 0.08,
+     "Top-up after each task, 1 kW": 0.09
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 2.95,
+     "After evening housework, 2 kW": 3.65,
+     "At bedtime, 1 kW": 2.95,
+     "Managed (23:00–06:00)": 2.95,
+     "Managed, midday (10:00–16:00)": 3.81,
+     "Top-up after each task, 1 kW": 3.52
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.07,
+     "After evening housework, 2 kW": 0.08,
+     "At bedtime, 1 kW": 0.07,
+     "Managed (23:00–06:00)": 0.07,
+     "Managed, midday (10:00–16:00)": 0.09,
+     "Top-up after each task, 1 kW": 0.08
+    }
+   },
+   "Spain": {
+    "peak_2025_gw": 39.7,
+    "peak_2025_utc": "2025-01-15 19:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 4.99,
+    "evening_peak_2025_gw": 39.7,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 5.17,
+     "After evening housework, 2 kW": 6.98,
+     "At bedtime, 1 kW": 3.91,
+     "Managed (23:00–06:00)": 3.78,
+     "Managed, midday (10:00–16:00)": 3.78,
+     "Top-up after each task, 1 kW": 5.19
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 2.05,
+     "After evening housework, 2 kW": 2.77,
+     "At bedtime, 1 kW": 1.55,
+     "Managed (23:00–06:00)": 1.5,
+     "Managed, midday (10:00–16:00)": 1.5,
+     "Top-up after each task, 1 kW": 2.06
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 5.17,
+     "After evening housework, 2 kW": 6.98,
+     "At bedtime, 1 kW": 3.91,
+     "Managed (23:00–06:00)": 3.78,
+     "Managed, midday (10:00–16:00)": 3.78,
+     "Top-up after each task, 1 kW": 5.19
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 2.05,
+     "After evening housework, 2 kW": 2.77,
+     "At bedtime, 1 kW": 1.55,
+     "Managed (23:00–06:00)": 1.5,
+     "Managed, midday (10:00–16:00)": 1.5,
+     "Top-up after each task, 1 kW": 2.06
+    }
+   },
+   "Sweden": {
+    "peak_2025_gw": 23.19,
+    "peak_2025_utc": "2025-01-13 08:00:00+00:00",
+    "robot_share_of_2025_energy_pct": 1.71,
+    "evening_peak_2025_gw": 22.52,
+    "evening_peak_increase_pct": {
+     "After evening housework, 1 kW": 1.54,
+     "After evening housework, 2 kW": 1.62,
+     "At bedtime, 1 kW": 1.32,
+     "Managed (23:00–06:00)": 1.32,
+     "Managed, midday (10:00–16:00)": 1.32,
+     "Top-up after each task, 1 kW": 1.77
+    },
+    "evening_peak_increase_gw": {
+     "After evening housework, 1 kW": 0.35,
+     "After evening housework, 2 kW": 0.36,
+     "At bedtime, 1 kW": 0.3,
+     "Managed (23:00–06:00)": 0.3,
+     "Managed, midday (10:00–16:00)": 0.3,
+     "Top-up after each task, 1 kW": 0.4
+    },
+    "peak_increase_pct": {
+     "After evening housework, 1 kW": 1.15,
+     "After evening housework, 2 kW": 1.15,
+     "At bedtime, 1 kW": 1.15,
+     "Managed (23:00–06:00)": 1.15,
+     "Managed, midday (10:00–16:00)": 1.93,
+     "Top-up after each task, 1 kW": 1.42
+    },
+    "peak_increase_gw": {
+     "After evening housework, 1 kW": 0.27,
+     "After evening housework, 2 kW": 0.27,
+     "At bedtime, 1 kW": 0.27,
+     "Managed (23:00–06:00)": 0.27,
+     "Managed, midday (10:00–16:00)": 0.45,
+     "Top-up after each task, 1 kW": 0.33
+    }
+   }
+  },
+  "median_national_increase_pct": {
+   "After evening housework, 1 kW": 3.26,
+   "After evening housework, 2 kW": 3.65,
+   "At bedtime, 1 kW": 3.19,
+   "Managed (23:00–06:00)": 3.19,
+   "Managed, midday (10:00–16:00)": 3.84,
+   "Top-up after each task, 1 kW": 4.22
+  },
+  "median_national_evening_increase_pct": {
+   "After evening housework, 1 kW": 3.7,
+   "After evening housework, 2 kW": 4.52,
+   "At bedtime, 1 kW": 3.54,
+   "Managed (23:00–06:00)": 3.52,
+   "Managed, midday (10:00–16:00)": 3.52,
+   "Top-up after each task, 1 kW": 4.76
+  }
+ },
+ "humanoidable_share_of_employment_pct": 39.5,
+ "household_active_hours_per_day_2050": 3.41,
+ "grid_kwh_per_robot_day": {
+  "Heavy industry (2 shifts)": 6.89,
+  "Services (1.5 shifts)": 4.37,
+  "Offices (1 shift)": 2.94,
+  "Household (2050 mean)": 3.18
+ },
+ "fig3a_twh_2050_2060": {
+  "Low": [
+   44,
+   127
+  ],
+  "Medium": [
+   124,
+   236
+  ],
+  "High": [
+   261,
+   344
+  ]
+ },
+ "fig3c_medium_pct_of_tyndp_growth_2025_2050": {
+  "median": 7.246,
+  "min": 1.824,
+  "max": 21.695,
+  "by_country": {
+   "Hungary": 21.695,
+   "Malta": 18.12,
+   "Croatia": 17.237,
+   "Romania": 14.55,
+   "Poland": 13.46,
+   "Slovenia": 10.99,
+   "Bulgaria": 10.903,
+   "Estonia": 8.692,
+   "France": 8.663,
+   "Italy": 8.247,
+   "Greece": 7.946,
+   "Austria": 7.757,
+   "Spain": 7.717,
+   "Slovakia": 6.775,
+   "Germany": 6.066,
+   "Lithuania": 5.935,
+   "Portugal": 5.903,
+   "Czechia": 5.815,
+   "Cyprus": 5.759,
+   "Ireland": 3.24,
+   "Belgium": 2.961,
+   "Denmark": 2.9,
+   "Sweden": 2.211,
+   "Luxembourg": 2.209,
+   "Finland": 2.079,
+   "Netherlands": 1.824
+  },
+  "eu27": 6.24
+ },
+ "fig3c_medium_pct_of_tyndp_road_growth_2025_2050": {
+  "median": 14.361
+ },
+ "fig3c_medium_pct_of_tyndp_datacentre_growth_2025_2050": {
+  "n_countries": 22,
+  "excluded": [
+   "AT",
+   "CH",
+   "CY",
+   "HU",
+   "LV",
+   "MT"
+  ],
+  "median_pct": 35.4,
+  "median_pct_without_IE": 39.185,
+  "n_above_100": 5,
+  "above_100": [
+   "BG",
+   "EL",
+   "LT",
+   "PL",
+   "RO"
+  ],
+  "eu27_pct": 27.798,
+  "eu27_dc_growth_twh": 379.333,
+  "eu27_humanoid_twh": 105.447,
+  "by_country_pct": {
+   "LU": 3.5,
+   "DK": 5.9,
+   "NL": 8.0,
+   "FI": 8.4,
+   "PT": 9.5,
+   "IE": 11.0,
+   "SE": 14.7,
+   "ES": 20.0,
+   "BE": 25.0,
+   "IT": 30.8,
+   "DE": 31.6,
+   "FR": 39.2,
+   "EE": 53.3,
+   "SK": 73.6,
+   "HR": 74.5,
+   "SI": 76.1,
+   "CZ": 76.8,
+   "RO": 104.7,
+   "LT": 154.8,
+   "PL": 227.1,
+   "EL": 280.6,
+   "BG": 648.8
+  },
+  "dc_growth_pct_of_current_demand": {
+   "EU-27": 15.4,
+   "RO": 10.3,
+   "LT": 4.5,
+   "PL": 2.6,
+   "SK": 7.8,
+   "PT": 55.2,
+   "HR": 6.9,
+   "EE": 9.5,
+   "BG": 0.8,
+   "ES": 25.0,
+   "EL": 1.8,
+   "IT": 15.5,
+   "CZ": 6.2,
+   "SI": 5.7,
+   "DK": 70.9,
+   "DE": 13.2,
+   "IE": 33.5,
+   "FR": 9.0,
+   "NL": 43.3,
+   "BE": 11.9,
+   "SE": 12.1,
+   "LU": 51.4,
+   "FI": 20.9
+  }
+ },
+ "medium_2050_demand_pct_of_current_consumption_by_country": {
+  "Romania": 10.734,
+  "Bosnia and Herzegovina": 7.717,
+  "North Macedonia": 7.45,
+  "Lithuania": 6.941,
+  "Latvia": 6.721,
+  "Poland": 5.955,
+  "Slovakia": 5.748,
+  "Hungary": 5.587,
+  "Serbia": 5.454,
+  "United Kingdom": 5.255,
+  "Portugal": 5.23,
+  "Croatia": 5.132,
+  "Malta": 5.082,
+  "Estonia": 5.045,
+  "Bulgaria": 5.036,
+  "Spain": 5.01,
+  "Greece": 5.003,
+  "Italy": 4.769,
+  "Czechia": 4.753,
+  "Slovenia": 4.304,
+  "Cyprus": 4.286,
+  "Denmark": 4.207,
+  "Germany": 4.162,
+  "Ireland": 3.684,
+  "France": 3.521,
+  "Netherlands": 3.446,
+  "Austria": 3.289,
+  "Belgium": 2.967,
+  "Sweden": 1.775,
+  "Luxembourg": 1.774,
+  "Finland": 1.755,
+  "Norway": 1.004
+ },
+ "evening_peak_addition_gw_2050": {
+  "Low|After evening housework, 1 kW": [
+   5.04,
+   3.46,
+   8.51
+  ],
+  "Low|After evening housework, 2 kW": [
+   5.04,
+   4.28,
+   9.33
+  ],
+  "Low|Top-up after each task, 1 kW": [
+   5.04,
+   2.48,
+   7.53
+  ],
+  "Low|Top-up after each task, 2 kW": [
+   5.04,
+   2.48,
+   7.53
+  ],
+  "Low|At bedtime, 1 kW": [
+   5.04,
+   1.21,
+   6.25
+  ],
+  "Low|At bedtime, 2 kW": [
+   5.04,
+   1.27,
+   6.31
+  ],
+  "Low|Managed (23:00–06:00)": [
+   5.04,
+   1.14,
+   6.19
+  ],
+  "Low|Managed, midday (10:00–16:00)": [
+   5.04,
+   1.14,
+   6.19
+  ],
+  "Medium|After evening housework, 1 kW": [
+   12.39,
+   12.69,
+   25.08
+  ],
+  "Medium|After evening housework, 2 kW": [
+   12.39,
+   15.69,
+   28.08
+  ],
+  "Medium|Top-up after each task, 1 kW": [
+   12.39,
+   9.1,
+   21.49
+  ],
+  "Medium|Top-up after each task, 2 kW": [
+   12.39,
+   9.1,
+   21.49
+  ],
+  "Medium|At bedtime, 1 kW": [
+   12.39,
+   4.42,
+   16.82
+  ],
+  "Medium|At bedtime, 2 kW": [
+   12.39,
+   4.65,
+   17.04
+  ],
+  "Medium|Managed (23:00–06:00)": [
+   12.39,
+   4.19,
+   16.58
+  ],
+  "Medium|Managed, midday (10:00–16:00)": [
+   12.39,
+   4.19,
+   16.58
+  ],
+  "High|After evening housework, 1 kW": [
+   23.39,
+   30.71,
+   54.1
+  ],
+  "High|After evening housework, 2 kW": [
+   23.39,
+   37.99,
+   61.37
+  ],
+  "High|Top-up after each task, 1 kW": [
+   23.39,
+   22.03,
+   45.41
+  ],
+  "High|Top-up after each task, 2 kW": [
+   23.39,
+   22.03,
+   45.41
+  ],
+  "High|At bedtime, 1 kW": [
+   23.39,
+   10.71,
+   34.1
+  ],
+  "High|At bedtime, 2 kW": [
+   23.39,
+   11.25,
+   34.64
+  ],
+  "High|Managed (23:00–06:00)": [
+   23.39,
+   10.13,
+   33.52
+  ],
+  "High|Managed, midday (10:00–16:00)": [
+   23.39,
+   10.13,
+   33.52
+  ]
+ },
+ "evening_peak_comparison_2050": {
+  "entsoe_2025_members": {
+   "countries": 30,
+   "reference_peak_gw": 431.4,
+   "addition_gw": {
+    "Low|After evening housework, 1 kW": 7.62,
+    "Low|After evening housework, 2 kW": 8.4,
+    "Low|Top-up after each task, 1 kW": 6.65,
+    "Low|Top-up after each task, 2 kW": 6.65,
+    "Low|At bedtime, 1 kW": 5.54,
+    "Low|At bedtime, 2 kW": 5.6,
+    "Low|Managed (23:00–06:00)": 5.47,
+    "Low|Managed, midday (10:00–16:00)": 5.47,
+    "Medium|After evening housework, 1 kW": 22.53,
+    "Medium|After evening housework, 2 kW": 25.39,
+    "Medium|Top-up after each task, 1 kW": 18.98,
+    "Medium|Top-up after each task, 2 kW": 18.98,
+    "Medium|At bedtime, 1 kW": 14.91,
+    "Medium|At bedtime, 2 kW": 15.13,
+    "Medium|Managed (23:00–06:00)": 14.67,
+    "Medium|Managed, midday (10:00–16:00)": 14.67,
+    "High|After evening housework, 1 kW": 48.41,
+    "High|After evening housework, 2 kW": 55.32,
+    "High|Top-up after each task, 1 kW": 39.81,
+    "High|Top-up after each task, 2 kW": 39.81,
+    "High|At bedtime, 1 kW": 29.95,
+    "High|At bedtime, 2 kW": 30.49,
+    "High|Managed (23:00–06:00)": 29.37,
+    "High|Managed, midday (10:00–16:00)": 29.37
+   },
+   "share_of_peak_pct": {
+    "Low|After evening housework, 1 kW": 1.77,
+    "Low|After evening housework, 2 kW": 1.95,
+    "Low|Top-up after each task, 1 kW": 1.54,
+    "Low|Top-up after each task, 2 kW": 1.54,
+    "Low|At bedtime, 1 kW": 1.28,
+    "Low|At bedtime, 2 kW": 1.3,
+    "Low|Managed (23:00–06:00)": 1.27,
+    "Low|Managed, midday (10:00–16:00)": 1.27,
+    "Medium|After evening housework, 1 kW": 5.22,
+    "Medium|After evening housework, 2 kW": 5.89,
+    "Medium|Top-up after each task, 1 kW": 4.4,
+    "Medium|Top-up after each task, 2 kW": 4.4,
+    "Medium|At bedtime, 1 kW": 3.46,
+    "Medium|At bedtime, 2 kW": 3.51,
+    "Medium|Managed (23:00–06:00)": 3.4,
+    "Medium|Managed, midday (10:00–16:00)": 3.4,
+    "High|After evening housework, 1 kW": 11.22,
+    "High|After evening housework, 2 kW": 12.82,
+    "High|Top-up after each task, 1 kW": 9.23,
+    "High|Top-up after each task, 2 kW": 9.23,
+    "High|At bedtime, 1 kW": 6.94,
+    "High|At bedtime, 2 kW": 7.07,
+    "High|Managed (23:00–06:00)": 6.81,
+    "High|Managed, midday (10:00–16:00)": 6.81
+   }
+  },
+  "tyndp_2050_eu27": {
+   "countries": 27,
+   "reference_peak_gw": 851,
+   "addition_gw": {
+    "Low|After evening housework, 1 kW": 7.34,
+    "Low|After evening housework, 2 kW": 8.08,
+    "Low|Top-up after each task, 1 kW": 6.4,
+    "Low|Top-up after each task, 2 kW": 6.4,
+    "Low|At bedtime, 1 kW": 5.33,
+    "Low|At bedtime, 2 kW": 5.39,
+    "Low|Managed (23:00–06:00)": 5.27,
+    "Low|Managed, midday (10:00–16:00)": 5.27,
+    "Medium|After evening housework, 1 kW": 21.7,
+    "Medium|After evening housework, 2 kW": 24.43,
+    "Medium|Top-up after each task, 1 kW": 18.28,
+    "Medium|Top-up after each task, 2 kW": 18.28,
+    "Medium|At bedtime, 1 kW": 14.35,
+    "Medium|At bedtime, 2 kW": 14.57,
+    "Medium|Managed (23:00–06:00)": 14.12,
+    "Medium|Managed, midday (10:00–16:00)": 14.12,
+    "High|After evening housework, 1 kW": 46.66,
+    "High|After evening housework, 2 kW": 53.26,
+    "High|Top-up after each task, 1 kW": 38.38,
+    "High|Top-up after each task, 2 kW": 38.38,
+    "High|At bedtime, 1 kW": 28.87,
+    "High|At bedtime, 2 kW": 29.4,
+    "High|Managed (23:00–06:00)": 28.29,
+    "High|Managed, midday (10:00–16:00)": 28.29
+   },
+   "share_of_peak_pct": {
+    "Low|After evening housework, 1 kW": 0.86,
+    "Low|After evening housework, 2 kW": 0.95,
+    "Low|Top-up after each task, 1 kW": 0.75,
+    "Low|Top-up after each task, 2 kW": 0.75,
+    "Low|At bedtime, 1 kW": 0.63,
+    "Low|At bedtime, 2 kW": 0.63,
+    "Low|Managed (23:00–06:00)": 0.62,
+    "Low|Managed, midday (10:00–16:00)": 0.62,
+    "Medium|After evening housework, 1 kW": 2.55,
+    "Medium|After evening housework, 2 kW": 2.87,
+    "Medium|Top-up after each task, 1 kW": 2.15,
+    "Medium|Top-up after each task, 2 kW": 2.15,
+    "Medium|At bedtime, 1 kW": 1.69,
+    "Medium|At bedtime, 2 kW": 1.71,
+    "Medium|Managed (23:00–06:00)": 1.66,
+    "Medium|Managed, midday (10:00–16:00)": 1.66,
+    "High|After evening housework, 1 kW": 5.48,
+    "High|After evening housework, 2 kW": 6.26,
+    "High|Top-up after each task, 1 kW": 4.51,
+    "High|Top-up after each task, 2 kW": 4.51,
+    "High|At bedtime, 1 kW": 3.39,
+    "High|At bedtime, 2 kW": 3.45,
+    "High|Managed (23:00–06:00)": 3.32,
+    "High|Managed, midday (10:00–16:00)": 3.32
+   }
+  }
+ },
+ "household_charging": {
+  "peak_hour": "18:00-19:00 UTC (19:00-20:00 CET)",
+  "share_charging_at_peak_europe_pct": {
+   "After evening housework, 1 kW": 21.8,
+   "After evening housework, 2 kW": 13.9,
+   "Top-up after each task, 1 kW": 20.9,
+   "Top-up after each task, 2 kW": 10.5,
+   "At bedtime, 1 kW": 0.6,
+   "At bedtime, 2 kW": 0.6
+  },
+  "medium_profile_peak_GW": {
+   "After evening housework": 32.3,
+   "Top-up after each task": 21.9,
+   "At bedtime": 31.5,
+   "Managed (23:00–06:00)": 19.9,
+   "Managed, midday (10:00–16:00)": 28.7
+  },
+  "medium_household_peak_GW": {
+   "After evening housework": 20.5,
+   "Top-up after each task": 9.5,
+   "At bedtime": 24.1,
+   "Managed (23:00–06:00)": 12.5,
+   "Managed, midday (10:00–16:00)": 16.3
+  },
+  "medium_household_peak_hour_CET": {
+   "After evening housework": 21,
+   "Top-up after each task": 18,
+   "At bedtime": 23,
+   "Managed (23:00–06:00)": 0,
+   "Managed, midday (10:00–16:00)": 14
+  },
+  "medium_household_load_12_13_CET_GW": {
+   "After evening housework": 3.0,
+   "Top-up after each task": 8.5,
+   "At bedtime": 3.0,
+   "Managed (23:00–06:00)": 3.0,
+   "Managed, midday (10:00–16:00)": 15.3
+  },
+  "battery_kwh_between_windows_fleet_mean": {
+   "night": 2.61,
+   "midday": 1.83
+  },
+  "battery_kwh_housework_between_windows_fleet_mean": {
+   "night": 1.52,
+   "midday": 0.86
+  },
+  "battery_kwh_between_windows_max_country": {
+   "night": [
+    2.99,
+    "Slovakia"
+   ],
+   "midday": [
+    2.05,
+    "North Macedonia"
+   ]
+  },
+  "battery_kwh_housework_between_windows_max_country": {
+   "night": [
+    2.04,
+    "North Macedonia"
+   ],
+   "midday": [
+    1.19,
+    "North Macedonia"
+   ]
+  },
+  "usable_pack_kwh": 1.95,
+  "countries": {
+   "Austria": {
+    "data": "2020",
+    "active_h": 3.13,
+    "kwh_per_day": 3.08,
+    "session_kwh_per_day": 1.57,
+    "battery_kwh_between_windows": {
+     "night": 2.53,
+     "midday": 1.74
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.39,
+     "midday": 0.75
+    },
+    "end_of_housework_median": "20:00",
+    "bedtime_median": "22:20",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 35.0,
+     "top_up, 1 kW": 18.7,
+     "bedtime, 1 kW": 0.6,
+     "after_work, 2 kW": 17.7,
+     "top_up, 2 kW": 9.4,
+     "bedtime, 2 kW": 0.6
+    }
+   },
+   "Belgium": {
+    "data": "2010",
+    "active_h": 3.03,
+    "kwh_per_day": 3.04,
+    "session_kwh_per_day": 1.52,
+    "battery_kwh_between_windows": {
+     "night": 2.49,
+     "midday": 1.74
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.35,
+     "midday": 0.73
+    },
+    "end_of_housework_median": "20:10",
+    "bedtime_median": "22:50",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 30.9,
+     "top_up, 1 kW": 19.5,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 16.8,
+     "top_up, 2 kW": 9.7,
+     "bedtime, 2 kW": 0.3
+    }
+   },
+   "Bosnia and Herzegovina": {
+    "data": "proxy: Croatia, Serbia",
+    "active_h": 4.01,
+    "kwh_per_day": 3.39,
+    "session_kwh_per_day": 2.02,
+    "battery_kwh_between_windows": {
+     "night": 2.82,
+     "midday": 1.93
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.79,
+     "midday": 1.02
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 30.0,
+     "top_up, 1 kW": 21.3,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 21.9,
+     "top_up, 2 kW": 10.7,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Bulgaria": {
+    "data": "2020",
+    "active_h": 4.02,
+    "kwh_per_day": 3.39,
+    "session_kwh_per_day": 2.02,
+    "battery_kwh_between_windows": {
+     "night": 2.83,
+     "midday": 2.02
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.8,
+     "midday": 1.13
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:20",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 29.3,
+     "top_up, 1 kW": 24.8,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 25.3,
+     "top_up, 2 kW": 12.4,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Croatia": {
+    "data": "2020",
+    "active_h": 4.08,
+    "kwh_per_day": 3.41,
+    "session_kwh_per_day": 2.05,
+    "battery_kwh_between_windows": {
+     "night": 2.84,
+     "midday": 1.98
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.82,
+     "midday": 1.08
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 33.2,
+     "top_up, 1 kW": 21.6,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 25.6,
+     "top_up, 2 kW": 10.8,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Cyprus": {
+    "data": "proxy: Greece",
+    "active_h": 4.04,
+    "kwh_per_day": 3.39,
+    "session_kwh_per_day": 2.03,
+    "battery_kwh_between_windows": {
+     "night": 2.78,
+     "midday": 1.89
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.79,
+     "midday": 0.97
+    },
+    "end_of_housework_median": "21:40",
+    "bedtime_median": "23:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 13.2,
+     "top_up, 1 kW": 20.9,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 13.2,
+     "top_up, 2 kW": 10.5,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Czechia": {
+    "data": "proxy: Austria, Hungary, Poland",
+    "active_h": 3.55,
+    "kwh_per_day": 3.22,
+    "session_kwh_per_day": 1.78,
+    "battery_kwh_between_windows": {
+     "night": 2.67,
+     "midday": 1.84
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.58,
+     "midday": 0.89
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:10",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 29.5,
+     "top_up, 1 kW": 20.2,
+     "bedtime, 1 kW": 0.9,
+     "after_work, 2 kW": 18.2,
+     "top_up, 2 kW": 10.1,
+     "bedtime, 2 kW": 0.9
+    }
+   },
+   "Denmark": {
+    "data": "proxy: Germany, Netherlands, Norway",
+    "active_h": 2.63,
+    "kwh_per_day": 2.9,
+    "session_kwh_per_day": 1.32,
+    "battery_kwh_between_windows": {
+     "night": 2.35,
+     "midday": 1.72
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.16,
+     "midday": 0.67
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 22.2,
+     "top_up, 1 kW": 19.6,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 12.9,
+     "top_up, 2 kW": 9.8,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Estonia": {
+    "data": "2020",
+    "active_h": 2.7,
+    "kwh_per_day": 2.93,
+    "session_kwh_per_day": 1.35,
+    "battery_kwh_between_windows": {
+     "night": 2.38,
+     "midday": 1.72
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.2,
+     "midday": 0.68
+    },
+    "end_of_housework_median": "21:00",
+    "bedtime_median": "22:40",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 21.5,
+     "top_up, 1 kW": 20.4,
+     "bedtime, 1 kW": 0.5,
+     "after_work, 2 kW": 9.5,
+     "top_up, 2 kW": 10.2,
+     "bedtime, 2 kW": 0.5
+    }
+   },
+   "Finland": {
+    "data": "2020",
+    "active_h": 2.61,
+    "kwh_per_day": 2.9,
+    "session_kwh_per_day": 1.31,
+    "battery_kwh_between_windows": {
+     "night": 2.36,
+     "midday": 1.68
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.16,
+     "midday": 0.63
+    },
+    "end_of_housework_median": "20:30",
+    "bedtime_median": "22:40",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 20.7,
+     "top_up, 1 kW": 18.4,
+     "bedtime, 1 kW": 1.1,
+     "after_work, 2 kW": 12.7,
+     "top_up, 2 kW": 9.2,
+     "bedtime, 2 kW": 1.1
+    }
+   },
+   "France": {
+    "data": "2010",
+    "active_h": 2.98,
+    "kwh_per_day": 3.03,
+    "session_kwh_per_day": 1.5,
+    "battery_kwh_between_windows": {
+     "night": 2.47,
+     "midday": 1.75
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.33,
+     "midday": 0.76
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 21.9,
+     "top_up, 1 kW": 20.7,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 19.4,
+     "top_up, 2 kW": 10.4,
+     "bedtime, 2 kW": 0.3
+    }
+   },
+   "Germany": {
+    "data": "2020",
+    "active_h": 2.98,
+    "kwh_per_day": 3.03,
+    "session_kwh_per_day": 1.5,
+    "battery_kwh_between_windows": {
+     "night": 2.48,
+     "midday": 1.75
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.32,
+     "midday": 0.74
+    },
+    "end_of_housework_median": "20:00",
+    "bedtime_median": "22:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 31.2,
+     "top_up, 1 kW": 19.7,
+     "bedtime, 1 kW": 0.4,
+     "after_work, 2 kW": 16.3,
+     "top_up, 2 kW": 9.8,
+     "bedtime, 2 kW": 0.4
+    }
+   },
+   "Greece": {
+    "data": "2010",
+    "active_h": 4.28,
+    "kwh_per_day": 3.48,
+    "session_kwh_per_day": 2.15,
+    "battery_kwh_between_windows": {
+     "night": 2.86,
+     "midday": 1.92
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.9,
+     "midday": 1.03
+    },
+    "end_of_housework_median": "21:40",
+    "bedtime_median": "23:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 13.2,
+     "top_up, 1 kW": 21.4,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 13.2,
+     "top_up, 2 kW": 10.7,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Hungary": {
+    "data": "2020",
+    "active_h": 3.84,
+    "kwh_per_day": 3.33,
+    "session_kwh_per_day": 1.93,
+    "battery_kwh_between_windows": {
+     "night": 2.75,
+     "midday": 1.94
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.7,
+     "midday": 1.01
+    },
+    "end_of_housework_median": "20:00",
+    "bedtime_median": "22:20",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 35.2,
+     "top_up, 1 kW": 20.3,
+     "bedtime, 1 kW": 1.1,
+     "after_work, 2 kW": 20.0,
+     "top_up, 2 kW": 10.1,
+     "bedtime, 2 kW": 1.1
+    }
+   },
+   "Ireland": {
+    "data": "proxy: United Kingdom",
+    "active_h": 3.0,
+    "kwh_per_day": 3.03,
+    "session_kwh_per_day": 1.51,
+    "battery_kwh_between_windows": {
+     "night": 2.47,
+     "midday": 1.76
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.33,
+     "midday": 0.74
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:40",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 23.4,
+     "top_up, 1 kW": 20.0,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 14.2,
+     "top_up, 2 kW": 10.0,
+     "bedtime, 2 kW": 0.3
+    }
+   },
+   "Italy": {
+    "data": "2010",
+    "active_h": 4.19,
+    "kwh_per_day": 3.45,
+    "session_kwh_per_day": 2.1,
+    "battery_kwh_between_windows": {
+     "night": 2.85,
+     "midday": 2.0
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.86,
+     "midday": 1.12
+    },
+    "end_of_housework_median": "21:10",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 13.7,
+     "top_up, 1 kW": 24.1,
+     "bedtime, 1 kW": 0.4,
+     "after_work, 2 kW": 13.7,
+     "top_up, 2 kW": 12.0,
+     "bedtime, 2 kW": 0.4
+    }
+   },
+   "Latvia": {
+    "data": "2000",
+    "active_h": 3.17,
+    "kwh_per_day": 3.09,
+    "session_kwh_per_day": 1.59,
+    "battery_kwh_between_windows": {
+     "night": 2.55,
+     "midday": 1.8
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.42,
+     "midday": 0.82
+    },
+    "end_of_housework_median": "21:10",
+    "bedtime_median": "22:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 10.1,
+     "top_up, 1 kW": 21.6,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 7.8,
+     "top_up, 2 kW": 10.8,
+     "bedtime, 2 kW": 0.3
+    }
+   },
+   "Lithuania": {
+    "data": "2000",
+    "active_h": 2.65,
+    "kwh_per_day": 2.91,
+    "session_kwh_per_day": 1.33,
+    "battery_kwh_between_windows": {
+     "night": 2.4,
+     "midday": 1.7
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.19,
+     "midday": 0.69
+    },
+    "end_of_housework_median": "20:40",
+    "bedtime_median": "22:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 24.5,
+     "top_up, 1 kW": 19.5,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 13.6,
+     "top_up, 2 kW": 9.8,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Luxembourg": {
+    "data": "2010",
+    "active_h": 2.89,
+    "kwh_per_day": 2.99,
+    "session_kwh_per_day": 1.45,
+    "battery_kwh_between_windows": {
+     "night": 2.44,
+     "midday": 1.76
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.29,
+     "midday": 0.75
+    },
+    "end_of_housework_median": "20:30",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 26.2,
+     "top_up, 1 kW": 21.3,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 14.6,
+     "top_up, 2 kW": 10.7,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Malta": {
+    "data": "proxy: Italy",
+    "active_h": 4.07,
+    "kwh_per_day": 3.41,
+    "session_kwh_per_day": 2.05,
+    "battery_kwh_between_windows": {
+     "night": 2.82,
+     "midday": 1.97
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.81,
+     "midday": 1.09
+    },
+    "end_of_housework_median": "21:10",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 13.7,
+     "top_up, 1 kW": 23.8,
+     "bedtime, 1 kW": 0.4,
+     "after_work, 2 kW": 13.7,
+     "top_up, 2 kW": 11.9,
+     "bedtime, 2 kW": 0.4
+    }
+   },
+   "Netherlands": {
+    "data": "2020",
+    "active_h": 2.68,
+    "kwh_per_day": 2.92,
+    "session_kwh_per_day": 1.35,
+    "battery_kwh_between_windows": {
+     "night": 2.37,
+     "midday": 1.72
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.18,
+     "midday": 0.68
+    },
+    "end_of_housework_median": "20:10",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 21.5,
+     "top_up, 1 kW": 20.0,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 12.3,
+     "top_up, 2 kW": 10.0,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "North Macedonia": {
+    "data": "proxy: Bulgaria, Serbia",
+    "active_h": 4.55,
+    "kwh_per_day": 3.58,
+    "session_kwh_per_day": 2.29,
+    "battery_kwh_between_windows": {
+     "night": 2.99,
+     "midday": 2.05
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 2.04,
+     "midday": 1.19
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:30",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 27.7,
+     "top_up, 1 kW": 24.2,
+     "bedtime, 1 kW": 0.1,
+     "after_work, 2 kW": 23.3,
+     "top_up, 2 kW": 12.1,
+     "bedtime, 2 kW": 0.1
+    }
+   },
+   "Norway": {
+    "data": "2020",
+    "active_h": 2.76,
+    "kwh_per_day": 2.95,
+    "session_kwh_per_day": 1.39,
+    "battery_kwh_between_windows": {
+     "night": 2.38,
+     "midday": 1.78
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.22,
+     "midday": 0.72
+    },
+    "end_of_housework_median": "20:40",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 18.7,
+     "top_up, 1 kW": 20.2,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 11.9,
+     "top_up, 2 kW": 10.1,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Poland": {
+    "data": "2020",
+    "active_h": 3.93,
+    "kwh_per_day": 3.36,
+    "session_kwh_per_day": 1.97,
+    "battery_kwh_between_windows": {
+     "night": 2.8,
+     "midday": 1.89
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.75,
+     "midday": 0.96
+    },
+    "end_of_housework_median": "20:30",
+    "bedtime_median": "22:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 24.0,
+     "top_up, 1 kW": 22.0,
+     "bedtime, 1 kW": 1.2,
+     "after_work, 2 kW": 16.3,
+     "top_up, 2 kW": 11.0,
+     "bedtime, 2 kW": 1.2
+    }
+   },
+   "Portugal": {
+    "data": "proxy: Spain",
+    "active_h": 4.11,
+    "kwh_per_day": 3.42,
+    "session_kwh_per_day": 2.06,
+    "battery_kwh_between_windows": {
+     "night": 2.77,
+     "midday": 1.91
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.81,
+     "midday": 1.0
+    },
+    "end_of_housework_median": "22:10",
+    "bedtime_median": "23:50",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 0.0,
+     "top_up, 1 kW": 22.5,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 0.0,
+     "top_up, 2 kW": 11.2,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Romania": {
+    "data": "2010",
+    "active_h": 4.16,
+    "kwh_per_day": 3.44,
+    "session_kwh_per_day": 2.09,
+    "battery_kwh_between_windows": {
+     "night": 2.89,
+     "midday": 1.97
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.87,
+     "midday": 1.08
+    },
+    "end_of_housework_median": "20:30",
+    "bedtime_median": "22:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 27.2,
+     "top_up, 1 kW": 23.1,
+     "bedtime, 1 kW": 0.5,
+     "after_work, 2 kW": 24.7,
+     "top_up, 2 kW": 11.5,
+     "bedtime, 2 kW": 0.5
+    }
+   },
+   "Serbia": {
+    "data": "2020",
+    "active_h": 4.15,
+    "kwh_per_day": 3.43,
+    "session_kwh_per_day": 2.08,
+    "battery_kwh_between_windows": {
+     "night": 2.86,
+     "midday": 1.91
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.85,
+     "midday": 1.0
+    },
+    "end_of_housework_median": "20:40",
+    "bedtime_median": "22:50",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 25.1,
+     "top_up, 1 kW": 21.4,
+     "bedtime, 1 kW": 0.4,
+     "after_work, 2 kW": 17.5,
+     "top_up, 2 kW": 10.7,
+     "bedtime, 2 kW": 0.4
+    }
+   },
+   "Slovakia": {
+    "data": "proxy: Austria, Hungary, Poland",
+    "active_h": 4.57,
+    "kwh_per_day": 3.58,
+    "session_kwh_per_day": 2.3,
+    "battery_kwh_between_windows": {
+     "night": 2.99,
+     "midday": 2.01
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 2.03,
+     "midday": 1.14
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:10",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 31.2,
+     "top_up, 1 kW": 21.8,
+     "bedtime, 1 kW": 0.9,
+     "after_work, 2 kW": 22.1,
+     "top_up, 2 kW": 10.9,
+     "bedtime, 2 kW": 0.9
+    }
+   },
+   "Slovenia": {
+    "data": "2000",
+    "active_h": 3.72,
+    "kwh_per_day": 3.29,
+    "session_kwh_per_day": 1.87,
+    "battery_kwh_between_windows": {
+     "night": 2.73,
+     "midday": 1.87
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.66,
+     "midday": 0.94
+    },
+    "end_of_housework_median": "19:40",
+    "bedtime_median": "22:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 39.5,
+     "top_up, 1 kW": 19.1,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 31.3,
+     "top_up, 2 kW": 9.5,
+     "bedtime, 2 kW": 0.3
+    }
+   },
+   "Spain": {
+    "data": "2010",
+    "active_h": 4.17,
+    "kwh_per_day": 3.44,
+    "session_kwh_per_day": 2.09,
+    "battery_kwh_between_windows": {
+     "night": 2.79,
+     "midday": 1.92
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.84,
+     "midday": 1.02
+    },
+    "end_of_housework_median": "22:10",
+    "bedtime_median": "23:50",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 0.0,
+     "top_up, 1 kW": 22.6,
+     "bedtime, 1 kW": 0.2,
+     "after_work, 2 kW": 0.0,
+     "top_up, 2 kW": 11.3,
+     "bedtime, 2 kW": 0.2
+    }
+   },
+   "Sweden": {
+    "data": "proxy: Finland, Norway",
+    "active_h": 2.69,
+    "kwh_per_day": 2.93,
+    "session_kwh_per_day": 1.35,
+    "battery_kwh_between_windows": {
+     "night": 2.37,
+     "midday": 1.73
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.2,
+     "midday": 0.68
+    },
+    "end_of_housework_median": "20:30",
+    "bedtime_median": "23:00",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 19.7,
+     "top_up, 1 kW": 19.3,
+     "bedtime, 1 kW": 0.6,
+     "after_work, 2 kW": 12.4,
+     "top_up, 2 kW": 9.6,
+     "bedtime, 2 kW": 0.6
+    }
+   },
+   "United Kingdom": {
+    "data": "2010",
+    "active_h": 3.01,
+    "kwh_per_day": 3.03,
+    "session_kwh_per_day": 1.51,
+    "battery_kwh_between_windows": {
+     "night": 2.47,
+     "midday": 1.76
+    },
+    "battery_kwh_housework_between_windows": {
+     "night": 1.33,
+     "midday": 0.75
+    },
+    "end_of_housework_median": "20:20",
+    "bedtime_median": "22:40",
+    "share_charging_local_19_20_pct": {
+     "after_work, 1 kW": 23.4,
+     "top_up, 1 kW": 20.1,
+     "bedtime, 1 kW": 0.3,
+     "after_work, 2 kW": 14.2,
+     "top_up, 2 kW": 10.0,
+     "bedtime, 2 kW": 0.3
+    }
+   }
+  }
+ },
+ "commercial_charging": {
+  "peak_gw_2050": {
+   "Low": {
+    "Shift-coupled": 5.04,
+    "End of workday": 6.17,
+    "Managed (23:00–06:00)": 3.78
+   },
+   "Medium": {
+    "Shift-coupled": 12.39,
+    "End of workday": 15.16,
+    "Managed (23:00–06:00)": 9.3
+   },
+   "High": {
+    "Shift-coupled": 23.39,
+    "End of workday": 30.21,
+    "Managed (23:00–06:00)": 16.22
+   }
+  },
+  "single_shift_share_of_commercial_energy_pct": 33.7,
+  "single_shift_share_of_commercial_fleet_pct": 50.9,
+  "end_of_work_median_local": {
+   "Austria": "17:20",
+   "Belgium": "17:10",
+   "Bosnia and Herzegovina": "18:00",
+   "Bulgaria": "17:30",
+   "Croatia": "18:00",
+   "Cyprus": "20:10",
+   "Czechia": "17:00",
+   "Denmark": "17:00",
+   "Estonia": "17:10",
+   "Finland": "16:40",
+   "France": "18:00",
+   "Germany": "17:00",
+   "Greece": "20:10",
+   "Hungary": "17:00",
+   "Ireland": "17:10",
+   "Italy": "18:40",
+   "Latvia": "18:00",
+   "Lithuania": "18:00",
+   "Luxembourg": "17:50",
+   "Malta": "18:40",
+   "Netherlands": "17:10",
+   "North Macedonia": "17:30",
+   "Norway": "16:20",
+   "Poland": "18:00",
+   "Portugal": "20:00",
+   "Romania": "17:30",
+   "Serbia": "18:00",
+   "Slovakia": "17:00",
+   "Slovenia": "19:00",
+   "Spain": "20:00",
+   "Sweden": "16:30",
+   "United Kingdom": "17:10"
+  },
+  "last_pack_kwh_grid": 2.17,
+  "single_shift_charging_end_of_work_at_peak_europe_pct": 13.7
+ },
+ "household_slow_charger": {
+  "charger_kw": 0.5,
+  "household_addition_at_peak_gw_2050": {
+   "Low": 2.26,
+   "Medium": 8.29,
+   "High": 20.08
+  },
+  "hours_to_recharge_housework_energy": 4.1
+ },
+ "household_charger_capacity_2050": {
+  "Low": {
+   "fleet_million": 13.36,
+   "gw_at_1_kw": 13.4,
+   "gw_at_2_kw": 26.7
+  },
+  "Medium": {
+   "fleet_million": 47.63,
+   "gw_at_1_kw": 47.6,
+   "gw_at_2_kw": 95.3
+  },
+  "High": {
+   "fleet_million": 111.56,
+   "gw_at_1_kw": 111.6,
+   "gw_at_2_kw": 223.1
+  }
+ },
+ "recency_weighting_demand_twh_2050": {
+  "doubling_per_year": {
+   "Low": 47.265,
+   "Medium": 168.301,
+   "High": 261.355
+  },
+  "halving_per_year": {
+   "Low": 43.724,
+   "Medium": 99.573,
+   "High": 234.187
+  }
+ },
+ "sensitivity_medium_2050_twh": {
+  "Commercial robot productivity θ (1.125 / 0.5)": [
+   99.5,
+   160.8
+  ],
+  "Active-power trend (-1%/yr / +1%/yr)": [
+   104.7,
+   148.5
+  ],
+  "Onboard AI computing (x0.6 / x1.6: 60 / 160 W full-size)": [
+   115.4,
+   137.0
+  ],
+  "Optimised ready standby, 10 W (all robots / none)": [
+   103.1,
+   124.0
+  ],
+  "Ready (idle or damping) power (x0.67 / x1.33)": [
+   115.2,
+   132.8
+  ],
+  "Real-world adjustment factor on measured power (1.0 / 1.3)": [
+   115.9,
+   132.1
+  ],
+  "Charging efficiency (95% / 85%)": [
+   117.5,
+   131.3
+  ],
+  "Household robot switched off (16 / 8 h per day)": [
+   117.2,
+   130.8
+  ],
+  "Households keeping the robot ready instead (0 / 50%)": [
+   118.9,
+   131.7
+  ],
+  "Light legged household robots (60% / 0%)": [
+   118.5,
+   129.5
+  ],
+  "Walking power, full-size legged class (0.33 / 0.53 kW)": [
+   120.8,
+   130.3
+  ],
+  "Arm and load increments (x0.5 / x2)": [
+   121.0,
+   130.1
+  ],
+  "Idle-ready time of commercial robots (0 / 50% of working time)": [
+   122.4,
+   130.7
+  ],
+  "Household robot productivity (0.9 / 0.6)": [
+   121.1,
+   128.3
+  ],
+  "Household work robots take over, 2050 (36% / 56%)": [
+   118.1,
+   124.3
+  ],
+  "Health and social work robots ready outside working hours (0 / 100%)": [
+   121.7,
+   126.3
+  ],
+  "Robot shifts per day (x1.5 / x0.75)": [
+   122.5,
+   125.5
+  ],
+  "Driving power, wheeled service class (0.27 / 0.35 kW)": [
+   123.0,
+   125.1
+  ],
+  "Household cleaning rebound (+0% / +44%)": [
+   124.0,
+   126.0
+  ],
+  "Power when switched off (0 / 5 W)": [
+   123.2,
+   125.2
+  ],
+  "Wheeled share in mixed sectors (+20 / -20 percentage points)": [
+   123.4,
+   124.7
+  ]
+ }
+}

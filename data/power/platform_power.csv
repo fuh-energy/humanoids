@@ -1,0 +1,24 @@
+platform,year,mass_kg,state,basis,battery_kwh,runtime_h,power_kw,side,group,source,note,source_quality
+Unitree G1,2024,35,walking,measured,,,0.272,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4),walking at default speed (average 0.55 m/s),measured
+Unitree G1,2024,35,standing,measured,,,0.154,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4),standing with powered joints,measured
+Dobot Atom Max,2025,58,walking,measured,,,0.333,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4); mass RobotShop (manufacturer reference),straight-knee gait at default speed (average 0.72 m/s); repeat measurement planned,measured
+Dobot Atom Max,2025,58,standing,measured,,,0.274,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4),standing with powered joints,measured
+Tesla Optimus (prototype),2022,73,walking,disclosed,,,0.5,battery,disclosed,Tesla AI Day 2022,brisk walking,manufacturer
+Tesla Optimus (prototype),2022,73,seated,disclosed,,,0.1,battery,disclosed,Tesla AI Day 2022,seated,manufacturer
+Figure 03,2025,64,typical,battery and runtime,2.3,5.0,,battery,runtime,"Figure AI (2025) F.03 battery (2.3 kWh, 5 h at peak performance); mass 9% below Figure 02 (Figure AI, Introducing Figure 03)",5 h at peak performance,manufacturer
+Figure 02,2024,70,typical,battery and runtime,2.25,5.0,,battery,runtime,"Figure AI: 2.25 kWh, targeting 5 h run time (IEEE Spectrum interview, 2024); 70 kg",,manufacturer
+1X NEO,2025,30,typical,battery and runtime,0.842,4.0,,battery,runtime,"1X Technologies order page: 842 Wh, 4 h run-time; 30 kg",,manufacturer
+Unitree H2,2025,70,typical,battery and runtime,0.972,3.0,,battery,runtime,"Unitree: 15 Ah (0.972 kWh), about 3 h battery life; about 70 kg",,manufacturer
+Unitree G1,2024,35,typical,battery and runtime,0.421,2.0,,battery,runtime,"Unitree: 13-cell pack 46.8 V, 9 Ah (421 Wh), about 2 h; 35 kg",,manufacturer
+UBTECH Walker X,2021,63,typical,battery and runtime,0.546,2.0,,battery,runtime,"UBTECH spec via robot directory: 54.6 V 10 Ah, about 2 h; 63 kg",,manufacturer (secondary)
+PAL TALOS,2017,95,walking,battery and runtime,1.08,1.5,,battery,runtime,"PAL Robotics TALOS datasheet: 1,080 Wh, 1.5 h walking; 95 kg",1.5 h walking,manufacturer
+PAL TALOS,2017,95,standing,battery and runtime,1.08,3.0,,battery,runtime,"PAL Robotics TALOS datasheet: 1,080 Wh, 3 h stand-by; 95 kg",3 h stand-by,manufacturer
+Tesla Optimus V2,2024,57,dynamic,battery and runtime,2.3,2.0,,battery,runtime,"Interact Analysis (2026): 2.3 kWh, about 2 h dynamic runtime; 57 kg (Optimus Gen 2, press)",about 2 h of dynamic runtime,analyst
+Honda ASIMO,2000,43,typical,battery and runtime,0.384,0.5,,battery,historical,Honda (2000): 38.4 V 10 Ah NiMH; 30 min,earlier platform,manufacturer (historical)
+Honda ASIMO (running),2005,54,running,review value,,,1.8,battery,historical,Kashiri et al. (2018),1.5 m/s,review (historical)
+Agility Cassie (legs only),2017,30,walking,review value,,,0.2,battery,historical,Kashiri et al. (2018),1.0 m/s; preliminary experiments,review (historical)
+AgiBot G2 (wheeled),2025,185,driving,measured,,,0.38,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4); mass AgiBot G2 specification,driving at default speed (average 0.72 m/s),measured
+AgiBot G2 (wheeled),2025,185,standing,measured,,,0.348,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4),standing with powered joints,measured
+AgiBot G2 (wheeled),2025,185,typical,battery and runtime,1.652,4.0,,battery,runtime,"AgiBot G2 specification: 1,652 Wh in two batteries, about 4 h endurance; 185 kg",,manufacturer
+Neura MiPa (wheeled),2025,45,driving,measured,,,0.31,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4); mass 45 kg from a robot directory (not published by NEURA),driving at default speed; re-measured Dec 2026 (first reading 0.548 kW discarded); model uses 0.31 kW,measured
+Neura MiPa (wheeled),2025,45,standing,measured,,,0.235,grid,measured,Fraunhofer IPA measurement (Supplementary Table S4),standing with powered joints,measured

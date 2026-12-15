@@ -1,0 +1,85 @@
+output,factor,group,label,S1,S1_low,S1_high,ST,ST_low,ST_high
+demand_2050_twh,q_adoption,Adoption,Adoption (position between P10 and P90 of forecasts),0.8248,0.7330,0.9186,0.8501,0.7602,0.9488
+demand_2050_twh,recency_base,Forecast translation,"Weighting by publication year (0.5 = halving, 1 = equal, 2 = doubling per year)",0.0117,-0.0058,0.0269,0.0201,0.0160,0.0258
+demand_2050_twh,europe_share_ind,Forecast translation,Europe's share of global workplace robots,0.0191,-0.0021,0.0417,0.0263,0.0224,0.0309
+demand_2050_twh,europe_share_hh,Forecast translation,Europe's share of global household robots,0.0265,0.0041,0.0506,0.0347,0.0289,0.0425
+demand_2050_twh,hh_split_assumed,Forecast translation,Household share assumed for UBS and Roland Berger,-0.0005,-0.0089,0.0079,0.0045,0.0036,0.0058
+demand_2050_twh,service_life_mult,Forecast translation,Service life for shipment forecasts (×5/8 years),0.0032,-0.0035,0.0100,0.0031,0.0024,0.0039
+demand_2050_twh,theta,Engineering,Commercial robot productivity,0.0257,-0.0009,0.0510,0.0397,0.0335,0.0468
+demand_2050_twh,k_field,Engineering,Real-world adjustment factor on measured power,0.0035,-0.0024,0.0110,0.0029,0.0025,0.0036
+demand_2050_twh,walk_full_kw,Engineering,"Walking power, full-size legged class (kW)",0.0023,-0.0017,0.0061,0.0010,0.0009,0.0012
+demand_2050_twh,drive_svc_kw,Engineering,"Driving power, wheeled service class (kW)",0.0014,0.0004,0.0023,0.0001,0.0000,0.0001
+demand_2050_twh,inc_mult,Engineering,Arm and load increments (multiple),0.0001,-0.0037,0.0037,0.0009,0.0008,0.0011
+demand_2050_twh,comp_mult,Engineering,Onboard AI computing (multiple of 100 W; 70 W light legged),0.0026,-0.0058,0.0108,0.0049,0.0042,0.0058
+demand_2050_twh,eff_gain,Engineering,Annual decline in active power,0.0218,0.0021,0.0391,0.0215,0.0178,0.0253
+demand_2050_twh,idle_mult,Engineering,Idle-mode power (multiple of 0.15 / 0.10 kW),0.0036,-0.0046,0.0118,0.0042,0.0035,0.0052
+demand_2050_twh,off_kw,Engineering,Power when switched off (kW),-0.0002,-0.0009,0.0005,0.0000,0.0000,0.0000
+demand_2050_twh,idle_work_share,Engineering,Idle-mode time of commercial robots (share of working time),0.0012,-0.0022,0.0046,0.0008,0.0007,0.0010
+demand_2050_twh,shifts_mult,Engineering,Operating shifts (multiple of central),0.0001,-0.0012,0.0012,0.0001,0.0001,0.0001
+demand_2050_twh,charge_eff,Engineering,Charging efficiency,0.0035,-0.0028,0.0089,0.0022,0.0019,0.0027
+demand_2050_twh,health_ready,Engineering,Health and social work robots in idle mode off-shift,-0.0005,-0.0020,0.0009,0.0002,0.0002,0.0003
+demand_2050_twh,wheeled_shift,Engineering,Wheeled share in mixed sectors (shift),0.0001,-0.0008,0.0010,0.0001,0.0000,0.0001
+demand_2050_twh,hh_light_share,Household,Share of light legged household robots,0.0012,-0.0042,0.0064,0.0017,0.0014,0.0020
+demand_2050_twh,hh_off_h,Household,Hours per day a household robot is switched off,0.0017,-0.0044,0.0069,0.0021,0.0017,0.0028
+demand_2050_twh,hh_care_ready,Household,Households keeping the robot in idle mode instead,0.0032,-0.0026,0.0090,0.0021,0.0017,0.0026
+demand_2050_twh,theta_home,Household,Household robot productivity,-0.0001,-0.0032,0.0029,0.0006,0.0005,0.0008
+demand_2050_twh,hh_work_share,Household,Share of household work taken over (36–56%),-0.0008,-0.0037,0.0020,0.0006,0.0005,0.0008
+demand_2050_twh,hh_rebound,Household,Cleaning rebound,0.0005,-0.0004,0.0014,0.0001,0.0000,0.0001
+demand_2050_twh,charger_kw,Charging,Household charger power (kW),0.0000,,,0.0000,,
+demand_2050_twh,charging_rule,Charging,Charging rule (after housework / top-up / bedtime),0.0000,,,0.0000,,
+peak_2050_gw,q_adoption,Adoption,Adoption (position between P10 and P90 of forecasts),0.7153,0.6140,0.8125,0.7924,0.7044,0.9161
+peak_2050_gw,recency_base,Forecast translation,"Weighting by publication year (0.5 = halving, 1 = equal, 2 = doubling per year)",0.0145,-0.0015,0.0299,0.0173,0.0137,0.0220
+peak_2050_gw,europe_share_ind,Forecast translation,Europe's share of global workplace robots,0.0046,-0.0152,0.0232,0.0211,0.0178,0.0254
+peak_2050_gw,europe_share_hh,Forecast translation,Europe's share of global household robots,0.0219,-0.0050,0.0449,0.0384,0.0309,0.0471
+peak_2050_gw,hh_split_assumed,Forecast translation,Household share assumed for UBS and Roland Berger,-0.0017,-0.0104,0.0077,0.0055,0.0044,0.0073
+peak_2050_gw,service_life_mult,Forecast translation,Service life for shipment forecasts (×5/8 years),0.0023,-0.0050,0.0110,0.0030,0.0023,0.0039
+peak_2050_gw,theta,Engineering,Commercial robot productivity,0.0200,-0.0037,0.0429,0.0318,0.0266,0.0386
+peak_2050_gw,k_field,Engineering,Real-world adjustment factor on measured power,0.0030,-0.0026,0.0097,0.0021,0.0018,0.0026
+peak_2050_gw,walk_full_kw,Engineering,"Walking power, full-size legged class (kW)",0.0020,-0.0015,0.0054,0.0008,0.0007,0.0010
+peak_2050_gw,drive_svc_kw,Engineering,"Driving power, wheeled service class (kW)",0.0012,0.0003,0.0022,0.0000,0.0000,0.0001
+peak_2050_gw,inc_mult,Engineering,Arm and load increments (multiple),0.0002,-0.0037,0.0039,0.0007,0.0006,0.0009
+peak_2050_gw,comp_mult,Engineering,Onboard AI computing (multiple of 100 W; 70 W light legged),0.0014,-0.0058,0.0085,0.0036,0.0030,0.0043
+peak_2050_gw,eff_gain,Engineering,Annual decline in active power,0.0160,0.0010,0.0313,0.0162,0.0134,0.0192
+peak_2050_gw,idle_mult,Engineering,Idle-mode power (multiple of 0.15 / 0.10 kW),0.0021,-0.0055,0.0091,0.0032,0.0026,0.0039
+peak_2050_gw,off_kw,Engineering,Power when switched off (kW),-0.0001,-0.0004,0.0002,0.0000,0.0000,0.0000
+peak_2050_gw,idle_work_share,Engineering,Idle-mode time of commercial robots (share of working time),0.0006,-0.0019,0.0032,0.0004,0.0003,0.0005
+peak_2050_gw,shifts_mult,Engineering,Operating shifts (multiple of central),0.0000,-0.0010,0.0008,0.0000,0.0000,0.0001
+peak_2050_gw,charge_eff,Engineering,Charging efficiency,0.0049,-0.0002,0.0094,0.0016,0.0014,0.0020
+peak_2050_gw,health_ready,Engineering,Health and social work robots in idle mode off-shift,-0.0004,-0.0013,0.0004,0.0001,0.0001,0.0001
+peak_2050_gw,wheeled_shift,Engineering,Wheeled share in mixed sectors (shift),-0.0001,-0.0010,0.0009,0.0000,0.0000,0.0001
+peak_2050_gw,hh_light_share,Household,Share of light legged household robots,0.0006,-0.0042,0.0061,0.0013,0.0011,0.0017
+peak_2050_gw,hh_off_h,Household,Hours per day a household robot is switched off,0.0015,-0.0038,0.0067,0.0017,0.0014,0.0023
+peak_2050_gw,hh_care_ready,Household,Households keeping the robot in idle mode instead,0.0006,-0.0004,0.0015,0.0001,0.0000,0.0001
+peak_2050_gw,theta_home,Household,Household robot productivity,0.0009,-0.0027,0.0048,0.0006,0.0005,0.0008
+peak_2050_gw,hh_work_share,Household,Share of household work taken over (36–56%),0.0002,-0.0024,0.0032,0.0006,0.0005,0.0008
+peak_2050_gw,hh_rebound,Household,Cleaning rebound,0.0004,-0.0008,0.0013,0.0001,0.0000,0.0001
+peak_2050_gw,charger_kw,Charging,Household charger power (kW),0.0007,-0.0085,0.0078,0.0038,0.0029,0.0054
+peak_2050_gw,charging_rule,Charging,Charging rule (after housework / top-up / bedtime),0.0981,0.0586,0.1396,0.1409,0.1161,0.1686
+demand_2035_twh,q_adoption,Adoption,Adoption (position between P10 and P90 of forecasts),0.8306,0.7203,0.9552,0.8643,0.7639,0.9700
+demand_2035_twh,recency_base,Forecast translation,"Weighting by publication year (0.5 = halving, 1 = equal, 2 = doubling per year)",0.0291,-0.0031,0.0590,0.0851,0.0647,0.1115
+demand_2035_twh,europe_share_ind,Forecast translation,Europe's share of global workplace robots,0.0347,0.0010,0.0749,0.0811,0.0656,0.1031
+demand_2035_twh,europe_share_hh,Forecast translation,Europe's share of global household robots,0.0015,-0.0051,0.0078,0.0042,0.0027,0.0090
+demand_2035_twh,hh_split_assumed,Forecast translation,Household share assumed for UBS and Roland Berger,0.0006,-0.0026,0.0040,0.0006,0.0005,0.0008
+demand_2035_twh,service_life_mult,Forecast translation,Service life for shipment forecasts (×5/8 years),-0.0001,-0.0014,0.0014,0.0001,0.0001,0.0002
+demand_2035_twh,theta,Engineering,Commercial robot productivity,-0.0010,-0.0058,0.0037,0.0012,0.0010,0.0016
+demand_2035_twh,k_field,Engineering,Real-world adjustment factor on measured power,0.0020,-0.0020,0.0073,0.0016,0.0013,0.0021
+demand_2035_twh,walk_full_kw,Engineering,"Walking power, full-size legged class (kW)",-0.0020,-0.0051,0.0010,0.0007,0.0006,0.0009
+demand_2035_twh,drive_svc_kw,Engineering,"Driving power, wheeled service class (kW)",0.0006,0.0002,0.0010,0.0000,0.0000,0.0000
+demand_2035_twh,inc_mult,Engineering,Arm and load increments (multiple),-0.0002,-0.0028,0.0027,0.0005,0.0004,0.0007
+demand_2035_twh,comp_mult,Engineering,Onboard AI computing (multiple of 100 W; 70 W light legged),0.0024,-0.0028,0.0077,0.0026,0.0021,0.0034
+demand_2035_twh,eff_gain,Engineering,Annual decline in active power,0.0010,-0.0037,0.0055,0.0019,0.0015,0.0023
+demand_2035_twh,idle_mult,Engineering,Idle-mode power (multiple of 0.15 / 0.10 kW),0.0033,-0.0028,0.0099,0.0033,0.0025,0.0049
+demand_2035_twh,off_kw,Engineering,Power when switched off (kW),-0.0000,-0.0005,0.0005,0.0000,0.0000,0.0000
+demand_2035_twh,idle_work_share,Engineering,Idle-mode time of commercial robots (share of working time),0.0011,-0.0011,0.0035,0.0005,0.0004,0.0008
+demand_2035_twh,shifts_mult,Engineering,Operating shifts (multiple of central),0.0046,-0.0065,0.0181,0.0104,0.0085,0.0133
+demand_2035_twh,charge_eff,Engineering,Charging efficiency,-0.0005,-0.0043,0.0031,0.0013,0.0010,0.0017
+demand_2035_twh,health_ready,Engineering,Health and social work robots in idle mode off-shift,-0.0002,-0.0008,0.0004,0.0000,0.0000,0.0001
+demand_2035_twh,wheeled_shift,Engineering,Wheeled share in mixed sectors (shift),-0.0002,-0.0007,0.0004,0.0000,0.0000,0.0000
+demand_2035_twh,hh_light_share,Household,Share of light legged household robots,-0.0003,-0.0046,0.0032,0.0010,0.0008,0.0014
+demand_2035_twh,hh_off_h,Household,Hours per day a household robot is switched off,-0.0009,-0.0053,0.0035,0.0015,0.0011,0.0020
+demand_2035_twh,hh_care_ready,Household,Households keeping the robot in idle mode instead,0.0022,-0.0022,0.0070,0.0014,0.0011,0.0019
+demand_2035_twh,theta_home,Household,Household robot productivity,-0.0001,-0.0019,0.0019,0.0002,0.0002,0.0003
+demand_2035_twh,hh_work_share,Household,Share of household work taken over (36–56%),-0.0001,-0.0007,0.0004,0.0000,0.0000,0.0000
+demand_2035_twh,hh_rebound,Household,Cleaning rebound,-0.0000,-0.0005,0.0004,0.0000,0.0000,0.0000
+demand_2035_twh,charger_kw,Charging,Household charger power (kW),0.0000,,,0.0000,,
+demand_2035_twh,charging_rule,Charging,Charging rule (after housework / top-up / bedtime),0.0000,,,0.0000,,

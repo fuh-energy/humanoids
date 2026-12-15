@@ -1,0 +1,20 @@
+ENTSO-E Transparency Platform, actual total load 2025 (hourly means, UTC)
+
+Factsheet perimeter (30 study countries + CH, AL, ME, MD, XK): 34 of 35 countries (no data: Cyprus)
+  coincident peak 454,027 MW at 2025-01-14 08:00 UTC
+  load at 2025-01-14 18:00 UTC (factsheet hour): 444,023 MW
+  factsheet value 445,038 MW -> difference -0.2%
+
+30 study countries that are ENTSO-E members: 29 of 30 countries (no data: Cyprus)
+  coincident peak 440,321 MW at 2025-01-14 08:00 UTC
+  load at 2025-01-14 18:00 UTC (factsheet hour): 430,346 MW
+  model value 431.4 GW -> difference -0.2%
+
+Members outside the study region at the factsheet hour (model value used to derive 431.4 GW):
+  Switzerland     9,496 MW   model  9,496 MW
+  Albania         1,527 MW   model  1,527 MW
+  Montenegro        517 MW   model    517 MW
+  Moldova           837 MW   model    837 MW
+  Kosovo          1,301 MW   model  1,301 MW
+
+Countries with more than 1% missing hours: Cyprus (8760 h), Albania (432 h), Moldova (136 h), United Kingdom (8760 h), Malta (8760 h)

@@ -1,0 +1,976 @@
+{
+ "car_market_million_per_year": {
+  "mean_2007_2025": 13.73,
+  "min": 11.29,
+  "max": 15.96
+ },
+ "service_life_years_commercial_household": {
+  "central": [
+   6,
+   10
+  ],
+  "long": [
+   8,
+   12
+  ],
+  "short": [
+   5,
+   8
+  ]
+ },
+ "logistic": {
+  "Low": {
+   "demand_twh": {
+    "2035": 0.28,
+    "2040": 1.73,
+    "2045": 9.97,
+    "2050": 43.72,
+    "2060": 126.61
+   },
+   "fleet_m": {
+    "2035": 0.22,
+    "2040": 1.34,
+    "2045": 7.64,
+    "2050": 32.68
+   },
+   "sales_peak_to_2050_central": {
+    "million": 8.4,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 0.4,
+    "2045": 2.4,
+    "2048": 5.6,
+    "2050": 8.4
+   },
+   "sales_2050_commercial_household_m_central": [
+    5.3,
+    3.2
+   ],
+   "first_year_sales_above_car_mean_central": null,
+   "first_year_sales_above_car_max_central": null,
+   "sales_peak_to_2050_long": {
+    "million": 7.8,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 0.4,
+    "2045": 2.3,
+    "2048": 5.2,
+    "2050": 7.8
+   },
+   "sales_2050_commercial_household_m_long": [
+    4.7,
+    3.1
+   ],
+   "first_year_sales_above_car_mean_long": null,
+   "first_year_sales_above_car_max_long": null,
+   "sales_peak_to_2050_short": {
+    "million": 9.1,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 0.5,
+    "2045": 2.5,
+    "2048": 6.0,
+    "2050": 9.1
+   },
+   "sales_2050_commercial_household_m_short": [
+    5.8,
+    3.3
+   ],
+   "first_year_sales_above_car_mean_short": 2054,
+   "first_year_sales_above_car_max_short": null
+  },
+  "Medium": {
+   "demand_twh": {
+    "2035": 1.42,
+    "2040": 8.5,
+    "2045": 41.49,
+    "2050": 124.02,
+    "2060": 236.14
+   },
+   "fleet_m": {
+    "2035": 1.16,
+    "2040": 6.7,
+    "2045": 31.64,
+    "2050": 92.9
+   },
+   "sales_peak_to_2050_central": {
+    "million": 19.2,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 2.1,
+    "2045": 8.8,
+    "2048": 15.4,
+    "2050": 19.2
+   },
+   "sales_2050_commercial_household_m_central": [
+    9.9,
+    9.3
+   ],
+   "first_year_sales_above_car_mean_central": 2048,
+   "first_year_sales_above_car_max_central": 2049,
+   "sales_peak_to_2050_long": {
+    "million": 16.9,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 2.0,
+    "2045": 8.3,
+    "2048": 14.0,
+    "2050": 16.9
+   },
+   "sales_2050_commercial_household_m_long": [
+    8.1,
+    8.9
+   ],
+   "first_year_sales_above_car_mean_long": 2048,
+   "first_year_sales_above_car_max_long": 2050,
+   "sales_peak_to_2050_short": {
+    "million": 21.5,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 2.2,
+    "2045": 9.4,
+    "2048": 16.8,
+    "2050": 21.5
+   },
+   "sales_2050_commercial_household_m_short": [
+    11.3,
+    10.1
+   ],
+   "first_year_sales_above_car_mean_short": 2047,
+   "first_year_sales_above_car_max_short": 2048
+  },
+  "High": {
+   "demand_twh": {
+    "2035": 6.22,
+    "2040": 39.91,
+    "2045": 149.39,
+    "2050": 260.93,
+    "2060": 344.46
+   },
+   "fleet_m": {
+    "2035": 5.47,
+    "2040": 32.2,
+    "2045": 114.54,
+    "2050": 198.56
+   },
+   "sales_peak_to_2050_central": {
+    "million": 31.7,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 10.0,
+    "2045": 24.7,
+    "2048": 29.8,
+    "2050": 31.7
+   },
+   "sales_2050_commercial_household_m_central": [
+    15.3,
+    16.4
+   ],
+   "first_year_sales_above_car_mean_central": 2042,
+   "first_year_sales_above_car_max_central": 2042,
+   "sales_peak_to_2050_long": {
+    "million": 26.4,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 9.5,
+    "2045": 21.7,
+    "2048": 24.1,
+    "2050": 26.4
+   },
+   "sales_2050_commercial_household_m_long": [
+    11.5,
+    14.9
+   ],
+   "first_year_sales_above_car_mean_long": 2042,
+   "first_year_sales_above_car_max_long": 2043,
+   "sales_peak_to_2050_short": {
+    "million": 36.8,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 10.5,
+    "2045": 27.7,
+    "2048": 34.4,
+    "2050": 36.8
+   },
+   "sales_2050_commercial_household_m_short": [
+    17.8,
+    19.1
+   ],
+   "first_year_sales_above_car_mean_short": 2041,
+   "first_year_sales_above_car_max_short": 2042
+  }
+ },
+ "gompertz": {
+  "Low": {
+   "demand_twh": {
+    "2035": 0.24,
+    "2040": 4.12,
+    "2045": 19.54,
+    "2050": 46.1,
+    "2060": 95.68
+   },
+   "fleet_m": {
+    "2035": 0.22,
+    "2040": 3.26,
+    "2045": 14.37,
+    "2050": 32.68
+   },
+   "sales_peak_to_2050_central": {
+    "million": 6.3,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 1.2,
+    "2045": 3.5,
+    "2048": 5.2,
+    "2050": 6.3
+   },
+   "sales_2050_commercial_household_m_central": [
+    4.2,
+    2.1
+   ],
+   "first_year_sales_above_car_mean_central": null,
+   "first_year_sales_above_car_max_central": null,
+   "sales_peak_to_2050_long": {
+    "million": 5.3,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 1.1,
+    "2045": 3.2,
+    "2048": 4.5,
+    "2050": 5.3
+   },
+   "sales_2050_commercial_household_m_long": [
+    3.4,
+    1.9
+   ],
+   "first_year_sales_above_car_mean_long": null,
+   "first_year_sales_above_car_max_long": null,
+   "sales_peak_to_2050_short": {
+    "million": 7.2,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 1.2,
+    "2045": 3.9,
+    "2048": 5.9,
+    "2050": 7.2
+   },
+   "sales_2050_commercial_household_m_short": [
+    4.8,
+    2.4
+   ],
+   "first_year_sales_above_car_mean_short": null,
+   "first_year_sales_above_car_max_short": null
+  },
+  "Medium": {
+   "demand_twh": {
+    "2035": 1.2,
+    "2040": 19.55,
+    "2045": 69.37,
+    "2050": 128.3,
+    "2060": 204.38
+   },
+   "fleet_m": {
+    "2035": 1.17,
+    "2040": 15.38,
+    "2045": 51.13,
+    "2050": 92.9
+   },
+   "sales_peak_to_2050_central": {
+    "million": 15.6,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 4.9,
+    "2045": 10.8,
+    "2048": 13.8,
+    "2050": 15.6
+   },
+   "sales_2050_commercial_household_m_central": [
+    8.8,
+    6.8
+   ],
+   "first_year_sales_above_car_mean_central": 2048,
+   "first_year_sales_above_car_max_central": 2051,
+   "sales_peak_to_2050_long": {
+    "million": 12.8,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 4.8,
+    "2045": 9.4,
+    "2048": 11.7,
+    "2050": 12.8
+   },
+   "sales_2050_commercial_household_m_long": [
+    6.9,
+    5.9
+   ],
+   "first_year_sales_above_car_mean_long": 2052,
+   "first_year_sales_above_car_max_long": 2057,
+   "sales_peak_to_2050_short": {
+    "million": 18.2,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 5.1,
+    "2045": 12.1,
+    "2048": 16.0,
+    "2050": 18.2
+   },
+   "sales_2050_commercial_household_m_short": [
+    10.3,
+    8.0
+   ],
+   "first_year_sales_above_car_mean_short": 2047,
+   "first_year_sales_above_car_max_short": 2048
+  },
+  "High": {
+   "demand_twh": {
+    "2035": 5.17,
+    "2040": 83.46,
+    "2045": 192.39,
+    "2050": 264.34,
+    "2060": 327.73
+   },
+   "fleet_m": {
+    "2035": 5.47,
+    "2040": 66.61,
+    "2045": 145.32,
+    "2050": 198.56
+   },
+   "sales_peak_to_2050_central": {
+    "million": 29.7,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 17.6,
+    "2045": 25.5,
+    "2048": 27.1,
+    "2050": 29.7
+   },
+   "sales_2050_commercial_household_m_central": [
+    15.4,
+    14.3
+   ],
+   "first_year_sales_above_car_mean_central": 2039,
+   "first_year_sales_above_car_max_central": 2040,
+   "sales_peak_to_2050_long": {
+    "million": 23.4,
+    "year": 2048
+   },
+   "sales_m_long": {
+    "2040": 17.0,
+    "2045": 20.5,
+    "2048": 23.4,
+    "2050": 22.2
+   },
+   "sales_2050_commercial_household_m_long": [
+    10.1,
+    12.1
+   ],
+   "first_year_sales_above_car_mean_long": 2039,
+   "first_year_sales_above_car_max_long": 2040,
+   "sales_peak_to_2050_short": {
+    "million": 34.4,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 18.9,
+    "2045": 29.1,
+    "2048": 33.2,
+    "2050": 34.4
+   },
+   "sales_2050_commercial_household_m_short": [
+    17.5,
+    16.9
+   ],
+   "first_year_sales_above_car_mean_short": 2039,
+   "first_year_sales_above_car_max_short": 2039
+  }
+ },
+ "bass_q0.3": {
+  "Low": {
+   "demand_twh": {
+    "2035": 0.28,
+    "2040": 1.32,
+    "2045": 5.76,
+    "2050": 21.75,
+    "2060": 98.36
+   },
+   "fleet_m": {
+    "2035": 0.22,
+    "2040": 0.99,
+    "2045": 4.28,
+    "2050": 15.87
+   },
+   "sales_peak_to_2050_central": {
+    "million": 4.1,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 0.3,
+    "2045": 1.2,
+    "2048": 2.6,
+    "2050": 4.1
+   },
+   "sales_2050_commercial_household_m_central": [
+    2.4,
+    1.6
+   ],
+   "first_year_sales_above_car_mean_central": null,
+   "first_year_sales_above_car_max_central": null,
+   "sales_peak_to_2050_long": {
+    "million": 3.8,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 0.3,
+    "2045": 1.1,
+    "2048": 2.4,
+    "2050": 3.8
+   },
+   "sales_2050_commercial_household_m_long": [
+    2.2,
+    1.6
+   ],
+   "first_year_sales_above_car_mean_long": null,
+   "first_year_sales_above_car_max_long": null,
+   "sales_peak_to_2050_short": {
+    "million": 4.4,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 0.3,
+    "2045": 1.3,
+    "2048": 2.8,
+    "2050": 4.4
+   },
+   "sales_2050_commercial_household_m_short": [
+    2.7,
+    1.7
+   ],
+   "first_year_sales_above_car_mean_short": null,
+   "first_year_sales_above_car_max_short": null
+  },
+  "Medium": {
+   "demand_twh": {
+    "2035": 1.45,
+    "2040": 6.66,
+    "2045": 26.94,
+    "2050": 83.0,
+    "2060": 216.03
+   },
+   "fleet_m": {
+    "2035": 1.17,
+    "2040": 5.27,
+    "2045": 20.97,
+    "2050": 63.35
+   },
+   "sales_peak_to_2050_central": {
+    "million": 13.8,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 1.5,
+    "2045": 5.6,
+    "2048": 10.3,
+    "2050": 13.8
+   },
+   "sales_2050_commercial_household_m_central": [
+    6.3,
+    7.5
+   ],
+   "first_year_sales_above_car_mean_central": 2050,
+   "first_year_sales_above_car_max_central": 2052,
+   "sales_peak_to_2050_long": {
+    "million": 12.5,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 1.4,
+    "2045": 5.2,
+    "2048": 9.5,
+    "2050": 12.5
+   },
+   "sales_2050_commercial_household_m_long": [
+    5.3,
+    7.2
+   ],
+   "first_year_sales_above_car_mean_long": 2051,
+   "first_year_sales_above_car_max_long": 2054,
+   "sales_peak_to_2050_short": {
+    "million": 15.2,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 1.6,
+    "2045": 6.0,
+    "2048": 11.2,
+    "2050": 15.2
+   },
+   "sales_2050_commercial_household_m_short": [
+    7.1,
+    8.1
+   ],
+   "first_year_sales_above_car_mean_short": 2050,
+   "first_year_sales_above_car_max_short": 2051
+  },
+  "High": {
+   "demand_twh": {
+    "2035": 6.38,
+    "2040": 28.02,
+    "2045": 96.63,
+    "2050": 217.59,
+    "2060": 340.37
+   },
+   "fleet_m": {
+    "2035": 5.47,
+    "2040": 23.48,
+    "2045": 79.03,
+    "2050": 171.43
+   },
+   "sales_peak_to_2050_central": {
+    "million": 28.3,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 6.4,
+    "2045": 18.2,
+    "2048": 25.6,
+    "2050": 28.3
+   },
+   "sales_2050_commercial_household_m_central": [
+    11.8,
+    16.5
+   ],
+   "first_year_sales_above_car_mean_central": 2044,
+   "first_year_sales_above_car_max_central": 2045,
+   "sales_peak_to_2050_long": {
+    "million": 24.3,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 6.0,
+    "2045": 16.8,
+    "2048": 22.8,
+    "2050": 24.3
+   },
+   "sales_2050_commercial_household_m_long": [
+    9.4,
+    14.9
+   ],
+   "first_year_sales_above_car_mean_long": 2044,
+   "first_year_sales_above_car_max_long": 2045,
+   "sales_peak_to_2050_short": {
+    "million": 32.8,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 6.8,
+    "2045": 19.8,
+    "2048": 28.7,
+    "2050": 32.8
+   },
+   "sales_2050_commercial_household_m_short": [
+    13.6,
+    19.3
+   ],
+   "first_year_sales_above_car_mean_short": 2044,
+   "first_year_sales_above_car_max_short": 2044
+  }
+ },
+ "bass_q0.4": {
+  "Low": {
+   "demand_twh": {
+    "2035": 0.27,
+    "2040": 2.03,
+    "2045": 13.35,
+    "2050": 55.59,
+    "2060": 127.91
+   },
+   "fleet_m": {
+    "2035": 0.22,
+    "2040": 1.59,
+    "2045": 10.24,
+    "2050": 40.95
+   },
+   "sales_peak_to_2050_central": {
+    "million": 9.6,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 0.6,
+    "2045": 3.3,
+    "2048": 7.1,
+    "2050": 9.6
+   },
+   "sales_2050_commercial_household_m_central": [
+    5.5,
+    4.1
+   ],
+   "first_year_sales_above_car_mean_central": null,
+   "first_year_sales_above_car_max_central": null,
+   "sales_peak_to_2050_long": {
+    "million": 8.7,
+    "year": 2050
+   },
+   "sales_m_long": {
+    "2040": 0.5,
+    "2045": 3.1,
+    "2048": 6.7,
+    "2050": 8.7
+   },
+   "sales_2050_commercial_household_m_long": [
+    4.7,
+    4.0
+   ],
+   "first_year_sales_above_car_mean_long": null,
+   "first_year_sales_above_car_max_long": null,
+   "sales_peak_to_2050_short": {
+    "million": 10.5,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 0.6,
+    "2045": 3.5,
+    "2048": 7.6,
+    "2050": 10.5
+   },
+   "sales_2050_commercial_household_m_short": [
+    6.1,
+    4.4
+   ],
+   "first_year_sales_above_car_mean_short": 2055,
+   "first_year_sales_above_car_max_short": null
+  },
+  "Medium": {
+   "demand_twh": {
+    "2035": 1.39,
+    "2040": 10.07,
+    "2045": 55.8,
+    "2050": 158.4,
+    "2060": 241.22
+   },
+   "fleet_m": {
+    "2035": 1.17,
+    "2040": 8.27,
+    "2045": 44.75,
+    "2050": 121.03
+   },
+   "sales_peak_to_2050_central": {
+    "million": 20.9,
+    "year": 2050
+   },
+   "sales_m_central": {
+    "2040": 2.8,
+    "2045": 12.6,
+    "2048": 19.5,
+    "2050": 20.9
+   },
+   "sales_2050_commercial_household_m_central": [
+    10.1,
+    10.8
+   ],
+   "first_year_sales_above_car_mean_central": 2046,
+   "first_year_sales_above_car_max_central": 2047,
+   "sales_peak_to_2050_long": {
+    "million": 18.3,
+    "year": 2049
+   },
+   "sales_m_long": {
+    "2040": 2.7,
+    "2045": 12.0,
+    "2048": 17.8,
+    "2050": 18.1
+   },
+   "sales_2050_commercial_household_m_long": [
+    8.0,
+    10.1
+   ],
+   "first_year_sales_above_car_mean_long": 2046,
+   "first_year_sales_above_car_max_long": 2047,
+   "sales_peak_to_2050_short": {
+    "million": 24.0,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 2.9,
+    "2045": 13.4,
+    "2048": 21.5,
+    "2050": 24.0
+   },
+   "sales_2050_commercial_household_m_short": [
+    11.6,
+    12.4
+   ],
+   "first_year_sales_above_car_mean_short": 2046,
+   "first_year_sales_above_car_max_short": 2046
+  },
+  "High": {
+   "demand_twh": {
+    "2035": 6.15,
+    "2040": 40.99,
+    "2045": 166.52,
+    "2050": 303.49,
+    "2060": 350.56
+   },
+   "fleet_m": {
+    "2035": 5.47,
+    "2040": 35.58,
+    "2045": 137.96,
+    "2050": 236.01
+   },
+   "sales_peak_to_2050_central": {
+    "million": 31.4,
+    "year": 2047
+   },
+   "sales_m_central": {
+    "2040": 11.2,
+    "2045": 29.9,
+    "2048": 30.7,
+    "2050": 29.5
+   },
+   "sales_2050_commercial_household_m_central": [
+    14.3,
+    15.3
+   ],
+   "first_year_sales_above_car_mean_central": 2041,
+   "first_year_sales_above_car_max_central": 2042,
+   "sales_peak_to_2050_long": {
+    "million": 28.2,
+    "year": 2046
+   },
+   "sales_m_long": {
+    "2040": 10.8,
+    "2045": 27.6,
+    "2048": 25.8,
+    "2050": 22.7
+   },
+   "sales_2050_commercial_household_m_long": [
+    10.8,
+    11.8
+   ],
+   "first_year_sales_above_car_mean_long": 2041,
+   "first_year_sales_above_car_max_long": 2042,
+   "sales_peak_to_2050_short": {
+    "million": 37.7,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 11.7,
+    "2045": 32.7,
+    "2048": 36.6,
+    "2050": 37.7
+   },
+   "sales_2050_commercial_household_m_short": [
+    16.9,
+    20.8
+   ],
+   "first_year_sales_above_car_mean_short": 2041,
+   "first_year_sales_above_car_max_short": 2042
+  }
+ },
+ "bass_q0.5": {
+  "Low": {
+   "demand_twh": {
+    "2035": 0.26,
+    "2040": 3.15,
+    "2045": 28.43,
+    "2050": 94.91,
+    "2060": 132.72
+   },
+   "fleet_m": {
+    "2035": 0.22,
+    "2040": 2.55,
+    "2045": 22.27,
+    "2050": 68.78
+   },
+   "sales_peak_to_2050_central": {
+    "million": 12.0,
+    "year": 2049
+   },
+   "sales_m_central": {
+    "2040": 1.0,
+    "2045": 7.4,
+    "2048": 11.8,
+    "2050": 11.9
+   },
+   "sales_2050_commercial_household_m_central": [
+    7.8,
+    4.1
+   ],
+   "first_year_sales_above_car_mean_central": 2057,
+   "first_year_sales_above_car_max_central": null,
+   "sales_peak_to_2050_long": {
+    "million": 10.8,
+    "year": 2048
+   },
+   "sales_m_long": {
+    "2040": 1.0,
+    "2045": 7.1,
+    "2048": 10.8,
+    "2050": 10.0
+   },
+   "sales_2050_commercial_household_m_long": [
+    6.1,
+    3.9
+   ],
+   "first_year_sales_above_car_mean_long": null,
+   "first_year_sales_above_car_max_long": null,
+   "sales_peak_to_2050_short": {
+    "million": 13.8,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 1.0,
+    "2045": 7.7,
+    "2048": 12.8,
+    "2050": 13.8
+   },
+   "sales_2050_commercial_household_m_short": [
+    9.0,
+    4.7
+   ],
+   "first_year_sales_above_car_mean_short": 2050,
+   "first_year_sales_above_car_max_short": 2055
+  },
+  "Medium": {
+   "demand_twh": {
+    "2035": 1.34,
+    "2040": 15.28,
+    "2045": 100.18,
+    "2050": 212.22,
+    "2060": 244.15
+   },
+   "fleet_m": {
+    "2035": 1.17,
+    "2040": 13.0,
+    "2045": 81.31,
+    "2050": 159.85
+   },
+   "sales_peak_to_2050_central": {
+    "million": 23.1,
+    "year": 2047
+   },
+   "sales_m_central": {
+    "2040": 5.0,
+    "2045": 21.5,
+    "2048": 22.2,
+    "2050": 20.1
+   },
+   "sales_2050_commercial_household_m_central": [
+    12.3,
+    7.8
+   ],
+   "first_year_sales_above_car_mean_central": 2043,
+   "first_year_sales_above_car_max_central": 2044,
+   "sales_peak_to_2050_long": {
+    "million": 21.4,
+    "year": 2046
+   },
+   "sales_m_long": {
+    "2040": 4.9,
+    "2045": 20.4,
+    "2048": 19.0,
+    "2050": 15.5
+   },
+   "sales_2050_commercial_household_m_long": [
+    9.3,
+    6.2
+   ],
+   "first_year_sales_above_car_mean_long": 2043,
+   "first_year_sales_above_car_max_long": 2044,
+   "sales_peak_to_2050_short": {
+    "million": 25.7,
+    "year": 2047
+   },
+   "sales_m_short": {
+    "2040": 5.1,
+    "2045": 22.8,
+    "2048": 25.6,
+    "2050": 25.6
+   },
+   "sales_2050_commercial_household_m_short": [
+    14.4,
+    11.2
+   ],
+   "first_year_sales_above_car_mean_short": 2043,
+   "first_year_sales_above_car_max_short": 2044
+  },
+  "High": {
+   "demand_twh": {
+    "2035": 5.93,
+    "2040": 59.3,
+    "2045": 239.34,
+    "2050": 338.4,
+    "2060": 351.52
+   },
+   "fleet_m": {
+    "2035": 5.47,
+    "2040": 53.04,
+    "2045": 196.47,
+    "2050": 260.02
+   },
+   "sales_peak_to_2050_central": {
+    "million": 35.6,
+    "year": 2044
+   },
+   "sales_m_central": {
+    "2040": 18.4,
+    "2045": 34.1,
+    "2048": 27.5,
+    "2050": 29.6
+   },
+   "sales_2050_commercial_household_m_central": [
+    14.9,
+    14.8
+   ],
+   "first_year_sales_above_car_mean_central": 2040,
+   "first_year_sales_above_car_max_central": 2040,
+   "sales_peak_to_2050_long": {
+    "million": 33.1,
+    "year": 2044
+   },
+   "sales_m_long": {
+    "2040": 18.0,
+    "2045": 30.5,
+    "2048": 20.2,
+    "2050": 19.9
+   },
+   "sales_2050_commercial_household_m_long": [
+    11.6,
+    8.4
+   ],
+   "first_year_sales_above_car_mean_long": 2040,
+   "first_year_sales_above_car_max_long": 2040,
+   "sales_peak_to_2050_short": {
+    "million": 41.3,
+    "year": 2050
+   },
+   "sales_m_short": {
+    "2040": 19.0,
+    "2045": 38.5,
+    "2048": 36.8,
+    "2050": 41.3
+   },
+   "sales_2050_commercial_household_m_short": [
+    17.7,
+    23.5
+   ],
+   "first_year_sales_above_car_mean_short": 2040,
+   "first_year_sales_above_car_max_short": 2040
+  }
+ }
+}

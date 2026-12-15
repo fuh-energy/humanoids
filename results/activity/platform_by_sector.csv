@@ -1,0 +1,22 @@
+sector,platform,outdoor_daily,work_kw_platform,work_kw_pooled,wait_kw_platform,wait_kw_pooled,hum_k,change
+"Agriculture, forestry and fishing",Dobot Atom Max,0.703,0.52,0.477,0.332,0.305,4054.09,0.09
+Mining and quarrying,Dobot Atom Max,0.387,0.507,0.466,0.332,0.305,261.637,0.088
+Manufacturing,AgiBot G2,0.213,0.446,0.459,0.348,0.305,15447.017,-0.029
+"Electricity, gas, steam and air conditioning supply",AgiBot G2,0.245,0.443,0.458,0.348,0.305,582.564,-0.033
+"Water supply; sewerage, waste management and remediation activities",Dobot Atom Max,0.399,0.514,0.472,0.332,0.305,862.411,0.089
+Construction,Dobot Atom Max,0.444,0.513,0.471,0.332,0.305,8529.824,0.088
+Transportation and storage,AgiBot G2,0.479,0.453,0.479,0.348,0.305,4407.585,-0.054
+Wholesale and retail trade; repair of motor vehicles and motorcycles,Neura MiPa,0.267,0.45,0.451,0.235,0.305,13416.422,-0.001
+Accommodation and food service activities,Neura MiPa,0.158,0.45,0.446,0.235,0.305,5678.468,0.008
+Administrative and support service activities,Neura MiPa,0.348,0.47,0.46,0.235,0.305,4562.469,0.02
+Human health and social work activities,Neura MiPa,0.097,0.454,0.447,0.235,0.305,12832.436,0.015
+"Arts, entertainment and recreation",Neura MiPa,0.162,0.456,0.453,0.235,0.305,1174.626,0.006
+Other service activities,Neura MiPa,0.207,0.452,0.451,0.235,0.305,2465.612,0.002
+Information and communication,Neura MiPa,0.154,0.458,0.455,0.235,0.305,949.896,0.007
+Financial and insurance activities,Neura MiPa,0.068,0.453,0.45,0.235,0.305,822.81,0.006
+Real estate activities,Neura MiPa,0.154,0.458,0.454,0.235,0.305,544.26,0.009
+"Professional, scientific and technical activities",Neura MiPa,0.118,0.453,0.451,0.235,0.305,2551.638,0.004
+Public administration and defence; compulsory social security,Neura MiPa,0.25,0.466,0.46,0.235,0.305,5120.593,0.013
+Education,Neura MiPa,0.15,0.44,0.443,0.235,0.305,6654.348,-0.006
+Activities of extraterritorial organisations and bodies,Neura MiPa,0.082,0.448,0.447,0.235,0.305,37.266,0.003
+"Households (robot share of HETUS tasks, 2050)",Dobot Atom Max,0.083,0.487,0.447,0.332,0.305,,0.091

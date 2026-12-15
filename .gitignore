@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Third-party data that is downloaded rather than redistributed:
+# TYNDP 2026 demand dashboard (no licence stated; run_all.py downloads it and checks its checksum)
+data/tyndp/*.xlsx
+data/tyndp/*.part
+# ENTSO-E Transparency Platform load (download with src/check_entsoe_peak_2025.py and an API key)
+data/entsoe/
+results/entsoe_check/hourly_load_2025_utc.csv
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*
+
+# Morgan Stanley / McKinsey cross-check table (not redistributable; see data/README.md)
+data/activity/ms_vs_mckinsey_occupation_groups.csv

@@ -1,0 +1,175 @@
+sector,isco,weight,profile,walk,stand,load,sit
+"Agriculture, forestry and fishing",OC1,0.004,all,0.106,0.137,0.019,0.738
+"Agriculture, forestry and fishing",OC2,0.008,all,0.146,0.213,0.019,0.623
+"Agriculture, forestry and fishing",OC3,0.014,all,0.159,0.2,0.039,0.602
+"Agriculture, forestry and fishing",OC4,0.006,all,0.12,0.151,0.023,0.706
+"Agriculture, forestry and fishing",OC5,0.013,all,0.345,0.432,0.049,0.174
+"Agriculture, forestry and fishing",OC6,0.688,all,0.294,0.325,0.163,0.218
+"Agriculture, forestry and fishing",OC7,0.02,filtered,0.277,0.373,0.141,0.208
+"Agriculture, forestry and fishing",OC8,0.047,filtered,0.118,0.125,0.108,0.649
+"Agriculture, forestry and fishing",OC9,0.199,filtered,0.321,0.3,0.173,0.206
+Mining and quarrying,OC1,0.01,all,0.106,0.137,0.019,0.738
+Mining and quarrying,OC2,0.079,all,0.146,0.213,0.019,0.623
+Mining and quarrying,OC3,0.081,all,0.159,0.2,0.039,0.602
+Mining and quarrying,OC4,0.015,all,0.12,0.151,0.023,0.706
+Mining and quarrying,OC5,0.007,all,0.345,0.432,0.049,0.174
+Mining and quarrying,OC7,0.283,filtered,0.291,0.385,0.158,0.167
+Mining and quarrying,OC8,0.508,filtered,0.192,0.237,0.116,0.454
+Mining and quarrying,OC9,0.018,filtered,0.277,0.387,0.241,0.094
+Manufacturing,OC1,0.016,all,0.106,0.137,0.019,0.738
+Manufacturing,OC2,0.064,all,0.146,0.213,0.019,0.623
+Manufacturing,OC3,0.085,all,0.159,0.2,0.039,0.602
+Manufacturing,OC4,0.044,all,0.12,0.151,0.023,0.706
+Manufacturing,OC5,0.029,all,0.345,0.432,0.049,0.174
+Manufacturing,OC6,0.002,all,0.294,0.325,0.163,0.218
+Manufacturing,OC7,0.442,filtered,0.286,0.399,0.129,0.185
+Manufacturing,OC8,0.224,filtered,0.277,0.37,0.125,0.227
+Manufacturing,OC9,0.095,filtered,0.294,0.381,0.237,0.089
+"Electricity, gas, steam and air conditioning supply",OC1,0.023,all,0.106,0.137,0.019,0.738
+"Electricity, gas, steam and air conditioning supply",OC2,0.184,all,0.146,0.213,0.019,0.623
+"Electricity, gas, steam and air conditioning supply",OC3,0.202,all,0.159,0.2,0.039,0.602
+"Electricity, gas, steam and air conditioning supply",OC4,0.107,all,0.12,0.151,0.023,0.706
+"Electricity, gas, steam and air conditioning supply",OC5,0.019,all,0.345,0.432,0.049,0.174
+"Electricity, gas, steam and air conditioning supply",OC7,0.4,filtered,0.291,0.385,0.158,0.167
+"Electricity, gas, steam and air conditioning supply",OC8,0.043,filtered,0.325,0.369,0.119,0.188
+"Electricity, gas, steam and air conditioning supply",OC9,0.021,all,0.332,0.404,0.166,0.099
+"Water supply; sewerage, waste management and remediation activities",OC1,0.015,all,0.106,0.137,0.019,0.738
+"Water supply; sewerage, waste management and remediation activities",OC2,0.046,all,0.146,0.213,0.019,0.623
+"Water supply; sewerage, waste management and remediation activities",OC3,0.103,all,0.159,0.2,0.039,0.602
+"Water supply; sewerage, waste management and remediation activities",OC4,0.056,all,0.12,0.151,0.023,0.706
+"Water supply; sewerage, waste management and remediation activities",OC5,0.013,all,0.345,0.432,0.049,0.174
+"Water supply; sewerage, waste management and remediation activities",OC7,0.144,all,0.291,0.394,0.142,0.173
+"Water supply; sewerage, waste management and remediation activities",OC8,0.236,filtered,0.119,0.127,0.108,0.647
+"Water supply; sewerage, waste management and remediation activities",OC9,0.388,filtered,0.336,0.381,0.192,0.09
+Construction,OC0,0.0,all,0.163,0.259,0.08,0.498
+Construction,OC1,0.018,all,0.106,0.137,0.019,0.738
+Construction,OC2,0.027,all,0.146,0.213,0.019,0.623
+Construction,OC3,0.053,all,0.159,0.2,0.039,0.602
+Construction,OC4,0.025,all,0.12,0.151,0.023,0.706
+Construction,OC5,0.006,all,0.345,0.432,0.049,0.174
+Construction,OC6,0.002,all,0.294,0.325,0.163,0.218
+Construction,OC7,0.701,filtered,0.308,0.4,0.181,0.111
+Construction,OC8,0.061,filtered,0.119,0.133,0.106,0.642
+Construction,OC9,0.107,filtered,0.277,0.387,0.241,0.094
+Transportation and storage,OC1,0.017,all,0.106,0.137,0.019,0.738
+Transportation and storage,OC2,0.034,all,0.146,0.213,0.019,0.623
+Transportation and storage,OC3,0.061,all,0.159,0.2,0.039,0.602
+Transportation and storage,OC4,0.141,filtered,0.131,0.148,0.066,0.655
+Transportation and storage,OC5,0.072,all,0.345,0.432,0.049,0.174
+Transportation and storage,OC7,0.067,all,0.291,0.394,0.142,0.173
+Transportation and storage,OC8,0.426,filtered,0.118,0.125,0.107,0.65
+Transportation and storage,OC9,0.183,filtered,0.291,0.378,0.244,0.087
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC1,0.022,all,0.106,0.137,0.019,0.738
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC2,0.039,all,0.146,0.213,0.019,0.623
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC3,0.069,all,0.159,0.2,0.039,0.602
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC4,0.053,all,0.12,0.151,0.023,0.706
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC5,0.504,filtered,0.344,0.484,0.03,0.142
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC6,0.002,all,0.294,0.325,0.163,0.218
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC7,0.152,filtered,0.277,0.373,0.141,0.208
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC8,0.051,all,0.189,0.234,0.112,0.465
+Wholesale and retail trade; repair of motor vehicles and motorcycles,OC9,0.108,filtered,0.291,0.378,0.244,0.087
+Accommodation and food service activities,OC0,0.002,all,0.163,0.259,0.08,0.498
+Accommodation and food service activities,OC1,0.028,all,0.106,0.137,0.019,0.738
+Accommodation and food service activities,OC2,0.008,all,0.146,0.213,0.019,0.623
+Accommodation and food service activities,OC3,0.029,all,0.159,0.2,0.039,0.602
+Accommodation and food service activities,OC4,0.027,all,0.12,0.151,0.023,0.706
+Accommodation and food service activities,OC5,0.649,filtered,0.41,0.513,0.049,0.028
+Accommodation and food service activities,OC6,0.001,all,0.294,0.325,0.163,0.218
+Accommodation and food service activities,OC7,0.021,all,0.291,0.394,0.142,0.173
+Accommodation and food service activities,OC8,0.015,all,0.189,0.234,0.112,0.465
+Accommodation and food service activities,OC9,0.22,filtered,0.401,0.443,0.094,0.062
+Administrative and support service activities,OC1,0.015,all,0.106,0.137,0.019,0.738
+Administrative and support service activities,OC2,0.04,all,0.146,0.213,0.019,0.623
+Administrative and support service activities,OC3,0.05,all,0.159,0.2,0.039,0.602
+Administrative and support service activities,OC4,0.069,all,0.12,0.151,0.023,0.706
+Administrative and support service activities,OC5,0.204,filtered,0.217,0.281,0.086,0.415
+Administrative and support service activities,OC6,0.093,all,0.294,0.325,0.163,0.218
+Administrative and support service activities,OC7,0.06,all,0.291,0.394,0.142,0.173
+Administrative and support service activities,OC8,0.03,all,0.189,0.234,0.112,0.465
+Administrative and support service activities,OC9,0.439,filtered,0.412,0.386,0.106,0.095
+Human health and social work activities,OC0,0.0,all,0.163,0.259,0.08,0.498
+Human health and social work activities,OC1,0.008,all,0.106,0.137,0.019,0.738
+Human health and social work activities,OC2,0.298,filtered,0.279,0.347,0.027,0.347
+Human health and social work activities,OC3,0.228,filtered,0.291,0.343,0.034,0.332
+Human health and social work activities,OC4,0.028,all,0.12,0.151,0.023,0.706
+Human health and social work activities,OC5,0.338,filtered,0.331,0.345,0.05,0.274
+Human health and social work activities,OC6,0.001,all,0.294,0.325,0.163,0.218
+Human health and social work activities,OC7,0.007,all,0.291,0.394,0.142,0.173
+Human health and social work activities,OC8,0.011,all,0.189,0.234,0.112,0.465
+Human health and social work activities,OC9,0.081,filtered,0.412,0.386,0.106,0.095
+"Arts, entertainment and recreation",OC0,0.002,all,0.163,0.259,0.08,0.498
+"Arts, entertainment and recreation",OC1,0.034,all,0.106,0.137,0.019,0.738
+"Arts, entertainment and recreation",OC2,0.224,all,0.146,0.213,0.019,0.623
+"Arts, entertainment and recreation",OC3,0.245,all,0.159,0.2,0.039,0.602
+"Arts, entertainment and recreation",OC4,0.101,all,0.12,0.151,0.023,0.706
+"Arts, entertainment and recreation",OC5,0.211,filtered,0.285,0.392,0.046,0.277
+"Arts, entertainment and recreation",OC6,0.02,all,0.294,0.325,0.163,0.218
+"Arts, entertainment and recreation",OC7,0.046,all,0.291,0.394,0.142,0.173
+"Arts, entertainment and recreation",OC8,0.002,all,0.189,0.234,0.112,0.465
+"Arts, entertainment and recreation",OC9,0.115,all,0.332,0.404,0.166,0.099
+Other service activities,OC1,0.015,all,0.106,0.137,0.019,0.738
+Other service activities,OC2,0.079,all,0.146,0.213,0.019,0.623
+Other service activities,OC3,0.062,all,0.159,0.2,0.039,0.602
+Other service activities,OC4,0.043,all,0.12,0.151,0.023,0.706
+Other service activities,OC5,0.582,filtered,0.285,0.392,0.046,0.277
+Other service activities,OC6,0.003,all,0.294,0.325,0.163,0.218
+Other service activities,OC7,0.094,filtered,0.277,0.373,0.141,0.208
+Other service activities,OC8,0.038,all,0.189,0.234,0.112,0.465
+Other service activities,OC9,0.084,all,0.332,0.404,0.166,0.099
+Information and communication,OC1,0.103,all,0.106,0.137,0.019,0.738
+Information and communication,OC3,0.477,all,0.159,0.2,0.039,0.602
+Information and communication,OC4,0.153,all,0.12,0.151,0.023,0.706
+Information and communication,OC5,0.079,all,0.345,0.432,0.049,0.174
+Information and communication,OC7,0.144,all,0.291,0.394,0.142,0.173
+Information and communication,OC8,0.005,all,0.189,0.234,0.112,0.465
+Information and communication,OC9,0.039,all,0.332,0.404,0.166,0.099
+Financial and insurance activities,OC1,0.097,all,0.106,0.137,0.019,0.738
+Financial and insurance activities,OC2,0.168,filtered,0.043,0.084,0.011,0.863
+Financial and insurance activities,OC3,0.153,filtered,0.058,0.081,0.013,0.848
+Financial and insurance activities,OC4,0.465,all,0.12,0.151,0.023,0.706
+Financial and insurance activities,OC5,0.077,all,0.345,0.432,0.049,0.174
+Financial and insurance activities,OC7,0.014,all,0.291,0.394,0.142,0.173
+Financial and insurance activities,OC8,0.004,all,0.189,0.234,0.112,0.465
+Financial and insurance activities,OC9,0.023,all,0.332,0.404,0.166,0.099
+Real estate activities,OC1,0.053,all,0.106,0.137,0.019,0.738
+Real estate activities,OC2,0.074,all,0.146,0.213,0.019,0.623
+Real estate activities,OC3,0.447,all,0.159,0.2,0.039,0.602
+Real estate activities,OC4,0.123,all,0.12,0.151,0.023,0.706
+Real estate activities,OC5,0.154,all,0.345,0.432,0.049,0.174
+Real estate activities,OC7,0.049,all,0.291,0.394,0.142,0.173
+Real estate activities,OC9,0.1,all,0.332,0.404,0.166,0.099
+"Professional, scientific and technical activities",OC1,0.052,all,0.106,0.137,0.019,0.738
+"Professional, scientific and technical activities",OC2,0.317,all,0.146,0.213,0.019,0.623
+"Professional, scientific and technical activities",OC3,0.311,all,0.159,0.2,0.039,0.602
+"Professional, scientific and technical activities",OC4,0.149,all,0.12,0.151,0.023,0.706
+"Professional, scientific and technical activities",OC5,0.042,all,0.345,0.432,0.049,0.174
+"Professional, scientific and technical activities",OC6,0.001,all,0.294,0.325,0.163,0.218
+"Professional, scientific and technical activities",OC7,0.088,all,0.291,0.394,0.142,0.173
+"Professional, scientific and technical activities",OC8,0.012,all,0.189,0.234,0.112,0.465
+"Professional, scientific and technical activities",OC9,0.028,all,0.332,0.404,0.166,0.099
+Public administration and defence; compulsory social security,OC0,0.071,all,0.163,0.259,0.08,0.498
+Public administration and defence; compulsory social security,OC1,0.02,all,0.106,0.137,0.019,0.738
+Public administration and defence; compulsory social security,OC2,0.159,all,0.146,0.213,0.019,0.623
+Public administration and defence; compulsory social security,OC3,0.181,all,0.159,0.2,0.039,0.602
+Public administration and defence; compulsory social security,OC4,0.129,all,0.12,0.151,0.023,0.706
+Public administration and defence; compulsory social security,OC5,0.271,filtered,0.217,0.281,0.086,0.415
+Public administration and defence; compulsory social security,OC6,0.013,all,0.294,0.325,0.163,0.218
+Public administration and defence; compulsory social security,OC7,0.035,all,0.291,0.394,0.142,0.173
+Public administration and defence; compulsory social security,OC8,0.017,all,0.189,0.234,0.112,0.465
+Public administration and defence; compulsory social security,OC9,0.104,all,0.332,0.404,0.166,0.099
+Education,OC0,0.0,all,0.163,0.259,0.08,0.498
+Education,OC1,0.012,all,0.106,0.137,0.019,0.738
+Education,OC2,0.634,filtered,0.228,0.364,0.018,0.389
+Education,OC3,0.049,all,0.159,0.2,0.039,0.602
+Education,OC4,0.029,all,0.12,0.151,0.023,0.706
+Education,OC5,0.17,filtered,0.296,0.365,0.048,0.292
+Education,OC6,0.001,all,0.294,0.325,0.163,0.218
+Education,OC7,0.008,all,0.291,0.394,0.142,0.173
+Education,OC8,0.001,all,0.189,0.234,0.112,0.465
+Education,OC9,0.095,all,0.332,0.404,0.166,0.099
+Activities of extraterritorial organisations and bodies,OC0,0.083,all,0.163,0.259,0.08,0.498
+Activities of extraterritorial organisations and bodies,OC1,0.061,all,0.106,0.137,0.019,0.738
+Activities of extraterritorial organisations and bodies,OC2,0.528,all,0.146,0.213,0.019,0.623
+Activities of extraterritorial organisations and bodies,OC3,0.18,all,0.159,0.2,0.039,0.602
+Activities of extraterritorial organisations and bodies,OC4,0.093,all,0.12,0.151,0.023,0.706
+Activities of extraterritorial organisations and bodies,OC5,0.055,all,0.345,0.432,0.049,0.174

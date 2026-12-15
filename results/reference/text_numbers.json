@@ -1,0 +1,431 @@
+{
+ "version": "1.0.0",
+ "worker_equivalents_per_commercial_robot_2050": {
+  "Low": 1.12,
+  "Medium": 1.12,
+  "High": 1.06
+ },
+ "grid_kwh_per_robot_year_2050": {
+  "Low": {
+   "commercial": 1739.0,
+   "household": 1160.0
+  },
+  "Medium": {
+   "commercial": 1741.0,
+   "household": 1160.0
+  },
+  "High": {
+   "commercial": 1612.0,
+   "household": 1160.0
+  }
+ },
+ "fleet_million_2050": {
+  "Low": {
+   "commercial": 19.3,
+   "household": 13.4
+  },
+  "Medium": {
+   "commercial": 45.3,
+   "household": 47.6
+  },
+  "High": {
+   "commercial": 87.0,
+   "household": 111.6
+  }
+ },
+ "commercial_share_of_demand_2050_pct": {
+  "Low": 68.5,
+  "Medium": 59.4,
+  "High": 53.3
+ },
+ "labour_gap_2050": {
+  "Low": {
+   "robot_work_pct_of_employment": 9.0,
+   "gap_filled_pct_of_robot_work": 66.0,
+   "pooled_upper_bound_pct": 83.6,
+   "robot_worker_equivalents_million": 21.6,
+   "labour_gap_million": 18.1,
+   "early_wave_robot_work_pct_of_wave_employment": 14.3,
+   "mid_wave_robot_work_pct_of_wave_employment": 9.5,
+   "late_wave_robot_work_pct_of_wave_employment": 2.5,
+   "share_of_robot_work_in_early_wave_pct": 55.7
+  },
+  "Medium": {
+   "robot_work_pct_of_employment": 21.0,
+   "gap_filled_pct_of_robot_work": 32.8,
+   "pooled_upper_bound_pct": 35.7,
+   "robot_worker_equivalents_million": 50.6,
+   "labour_gap_million": 18.1,
+   "early_wave_robot_work_pct_of_wave_employment": 33.6,
+   "mid_wave_robot_work_pct_of_wave_employment": 22.2,
+   "late_wave_robot_work_pct_of_wave_employment": 5.9,
+   "share_of_robot_work_in_early_wave_pct": 55.7
+  },
+  "High": {
+   "robot_work_pct_of_employment": 38.3,
+   "gap_filled_pct_of_robot_work": 19.5,
+   "pooled_upper_bound_pct": 19.6,
+   "robot_worker_equivalents_million": 92.3,
+   "labour_gap_million": 18.1,
+   "early_wave_robot_work_pct_of_wave_employment": 47.7,
+   "mid_wave_robot_work_pct_of_wave_employment": 42.0,
+   "late_wave_robot_work_pct_of_wave_employment": 24.0,
+   "share_of_robot_work_in_early_wave_pct": 43.4
+  }
+ },
+ "table1_power_grid_kw": {
+  "heavy_industry_logistics": {
+   "working_kw": [
+    0.538,
+    0.563
+   ],
+   "waiting_kw": [
+    0.385,
+    0.437
+   ],
+   "idle_mode_kw": [
+    0.15,
+    0.15
+   ],
+   "switched_off_kw": 0.0022
+  },
+  "services_offices": {
+   "working_kw": [
+    0.471,
+    0.491
+   ],
+   "waiting_kw": [
+    0.358,
+    0.362
+   ],
+   "idle_mode_kw": [
+    0.15,
+    0.15
+   ],
+   "switched_off_kw": 0.0022
+  },
+  "household": {
+   "working_kw": 0.457,
+   "waiting_kw": 0.331,
+   "idle_mode_kw": 0.136,
+   "switched_off_kw": 0.0022
+  }
+ },
+ "commercial_kwh_per_replaced_human_hour_2050_medium": 0.817,
+ "charging_feasibility_two_shift_2kw": {
+  "Mining and quarrying": {
+   "operating_h_per_day": 11.2,
+   "max_feasible_h_per_day": 16.5,
+   "binds": false
+  },
+  "Manufacturing": {
+   "operating_h_per_day": 10.8,
+   "max_feasible_h_per_day": 16.4,
+   "binds": false
+  },
+  "Electricity, gas, steam and air conditioning supply": {
+   "operating_h_per_day": 10.7,
+   "max_feasible_h_per_day": 16.5,
+   "binds": false
+  },
+  "Water supply; sewerage, waste management and remediation activities": {
+   "operating_h_per_day": 10.6,
+   "max_feasible_h_per_day": 16.5,
+   "binds": false
+  },
+  "Transportation and storage": {
+   "operating_h_per_day": 11.0,
+   "max_feasible_h_per_day": 16.4,
+   "binds": false
+  }
+ },
+ "standby_share_of_demand_2050_medium": {
+  "household": {
+   "standby_pct": 45.6,
+   "ready_pct": 44.9,
+   "off_pct": 0.7
+  },
+  "commercial": {
+   "standby_pct": 6.2,
+   "ready_pct": 5.6,
+   "off_pct": 0.6
+  },
+  "total_pct": 22.2
+ },
+ "single_assumption_effects_2050": {
+  "optimised_10W_standby_all": {
+   "medium_twh": 103.1,
+   "change_pct": -16.9,
+   "household_kwh_per_robot_year": 727.0
+  },
+  "efficiency_gain_1pct_per_year": {
+   "medium_twh": 104.7,
+   "change_pct": -15.6,
+   "household_kwh_per_robot_year": 1033.0
+  },
+  "computing_x0.6": {
+   "medium_twh": 115.4,
+   "change_pct": -7.0,
+   "household_kwh_per_robot_year": 1102.0
+  },
+  "computing_x1.6": {
+   "medium_twh": 137.0,
+   "change_pct": 10.5,
+   "household_kwh_per_robot_year": 1247.0
+  },
+  "class_mix_all_full_size_legged": {
+   "medium_twh": 126.0
+  },
+  "class_mix_all_wheeled_where_mixed": {
+   "medium_twh": 122.7
+  }
+ },
+ "weeks_worked_46_2050": {
+  "Low": {
+   "twh": 40.5,
+   "change_pct": -7.4,
+   "commercial_change_pct": -10.8
+  },
+  "Medium": {
+   "twh": 116.0,
+   "change_pct": -6.4,
+   "commercial_change_pct": -10.8
+  },
+  "High": {
+   "twh": 245.9,
+   "change_pct": -5.7,
+   "commercial_change_pct": -10.8
+  }
+ },
+ "forecast_shares_2050": {
+  "Citi GPS (Dec 2024)": {
+   "employment_pct": 12.4,
+   "households_pct": 27.9
+  },
+  "Morgan Stanley (Apr 2025)": {
+   "employment_pct": 46.3,
+   "households_pct": 5.6
+  },
+  "UBS (2025)": {
+   "employment_pct": 9.0,
+   "households_pct": 8.4
+  },
+  "Roland Berger (2026) baseline": {
+   "employment_pct": 17.0,
+   "households_pct": 15.9
+  },
+  "Roland Berger (2026) optimistic": {
+   "employment_pct": 34.0,
+   "households_pct": 31.8
+  },
+  "BofA (Mar 2026)": {
+   "employment_pct": 29.0,
+   "households_pct": 46.6
+  }
+ },
+ "targets_2050_pct": {
+  "Low": {
+   "employment": 9.0,
+   "households": 5.6
+  },
+  "Medium": {
+   "employment": 21.0,
+   "households": 19.9
+  },
+  "High": {
+   "employment": 46.3,
+   "households": 46.6
+  }
+ },
+ "high_employment_reachable_pct": 38.3,
+ "global_installed_2035_million": {
+  "Low": 2.16,
+  "Medium": 11.65,
+  "High": 54.72
+ },
+ "comparisons": {
+  "Low": {
+   "eu27_twh_2050": 37.1,
+   "pct_of_tyndp_growth_total": 2.2,
+   "pct_of_tyndp_dc_growth": 9.8
+  },
+  "Medium": {
+   "eu27_twh_2050": 105.4,
+   "pct_of_tyndp_growth_total": 6.2,
+   "pct_of_tyndp_dc_growth": 27.8
+  },
+  "High": {
+   "eu27_twh_2050": 220.5,
+   "pct_of_tyndp_growth_total": 13.0,
+   "pct_of_tyndp_dc_growth": 58.1
+  }
+ },
+ "household_share_of_avg_household_consumption_pct": 33.1,
+ "household_cost_eur_at_0.29": 336.0,
+ "household_session_kwh_per_day_2050_medium": 1.72,
+ "household_saving_eur_per_0.10_spread": 63.0,
+ "household_cost_share_of_annualised_price_pct": [
+  12.2,
+  18.3
+ ],
+ "medium_2050_twh_vs_sweden": {
+  "medium_2050_twh": 124.0,
+  "sweden_final_consumption_2024_twh": 124.7
+ },
+ "service_life": {
+  "commercial_operating_hours_per_year_2050": {
+   "Low": 2829.0,
+   "Medium": 2829.0,
+   "High": 2657.0
+  },
+  "commercial_lifetime_operating_hours_central_medium": 17000.0,
+  "fleet_weighted_life_years_2050_medium": 8.05
+ },
+ "shift_sensitivity_medium_2050": {
+  "1.0": {
+   "sales_million_life_fixed": 19.2,
+   "demand_twh": 124.0,
+   "commercial_fleet_million": 45.3
+  },
+  "0.75": {
+   "sales_million_life_fixed": 22.5,
+   "sales_million_life_scaled_to_hours": 20.1,
+   "commercial_life_scaled_years": 8,
+   "demand_twh": 125.5,
+   "commercial_fleet_million": 60.4
+  },
+  "1.5": {
+   "sales_million_life_fixed": 15.9,
+   "sales_million_life_scaled_to_hours": 18.3,
+   "commercial_life_scaled_years": 4,
+   "demand_twh": 122.5,
+   "commercial_fleet_million": 30.2
+  }
+ },
+ "implied_sales": {
+  "Low": {
+   "sales_2050_million": {
+    "central": 8.4,
+    "long": 7.8,
+    "short": 9.1
+   },
+   "sales_2050_commercial_household_million_central": [
+    5.3,
+    3.2
+   ],
+   "first_year_above_car_mean": {
+    "central": null,
+    "long": null,
+    "short": 2054
+   }
+  },
+  "Medium": {
+   "sales_2050_million": {
+    "central": 19.2,
+    "long": 16.9,
+    "short": 21.5
+   },
+   "sales_2050_commercial_household_million_central": [
+    9.9,
+    9.3
+   ],
+   "first_year_above_car_mean": {
+    "central": 2048,
+    "long": 2048,
+    "short": 2047
+   }
+  },
+  "High": {
+   "sales_2050_million": {
+    "central": 31.7,
+    "long": 26.4,
+    "short": 36.8
+   },
+   "sales_2050_commercial_household_million_central": [
+    15.3,
+    16.4
+   ],
+   "first_year_above_car_mean": {
+    "central": 2042,
+    "long": 2042,
+    "short": 2041
+   }
+  }
+ },
+ "car_market_million_per_year": {
+  "mean_2007_2025": 13.7,
+  "min": 11.3,
+  "max": 16.0
+ },
+ "tyndp_eu27_growth_2025_2050_twh": {
+  "final": 1696.0,
+  "transport": 903.0,
+  "industry": 418.0,
+  "buildings": 383.0
+ },
+ "labour_force_decline_2025_2050_pct": 7.5,
+ "household_saturation_pct": {
+  "Low": 16.7,
+  "Medium": 43.8,
+  "High": 74.6
+ },
+ "humanoidable_share_by_sector_pct": {
+  "Agriculture, forestry and fishing": 61.9,
+  "Accommodation and food service activities": 52.5,
+  "Construction": 52.2,
+  "Administrative and support service activities": 47.3,
+  "Human health and social work activities": 47.0,
+  "Manufacturing": 44.9,
+  "Water supply; sewerage, waste management and remediation activities": 44.8,
+  "Mining and quarrying": 44.7,
+  "Wholesale and retail trade; repair of motor vehicles and motorcycles": 44.1,
+  "Other service activities": 42.7,
+  "Education": 35.6,
+  "Transportation and storage": 35.0,
+  "Electricity, gas, steam and air conditioning supply": 32.2,
+  "Public administration and defence; compulsory social security": 31.2,
+  "Arts, entertainment and recreation": 28.9,
+  "Real estate activities": 27.7,
+  "Activities of extraterritorial organisations and bodies": 21.6,
+  "Professional, scientific and technical activities": 17.4,
+  "Financial and insurance activities": 12.1,
+  "Information and communication": 10.1
+ },
+ "manufacturing_humanoidable_range_pct": {
+  "Netherlands": 37.2,
+  "Bosnia and Herzegovina": 55.5
+ },
+ "global_sensitivity": {
+  "inputs_varied_within_scenarios": 27,
+  "sobol_medium_model_runs": 29696,
+  "sum_S1_medium_demand_2050": 0.927,
+  "sobol_all_inputs_model_runs": 15360,
+  "adoption_ST_demand_2050": 0.85,
+  "demand_2050_twh_p5_p95": {
+   "Low": [
+    30.83,
+    65.54
+   ],
+   "Medium": [
+    88.73,
+    195.82
+   ],
+   "High": [
+    197.68,
+    342.93
+   ]
+  },
+  "S1_medium_demand_2050": {
+   "publication_year_weighting": 0.238,
+   "europe_shares": 0.344,
+   "productivity": 0.162,
+   "measured_power_states_max": 0.016
+  },
+  "ST_medium_demand_2050": {
+   "publication_year_weighting": 0.263,
+   "europe_shares": 0.37,
+   "productivity": 0.187,
+   "measured_power_states_max": 0.018
+  }
+ }
+}

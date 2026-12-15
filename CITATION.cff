@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper and this software."
+title: "humanoid-electricity-demand: code for 'Electrifying work: humanoid robots as a new source of electricity demand in Europe'"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/fuh-energy/humanoids"
+authors:
+  - family-names: Buckley
+    given-names: Tiernan
+    affiliation: "FernUniversität in Hagen"
+  - family-names: Bezold
+    given-names: Vincent
+    affiliation: "Fraunhofer Institute for Manufacturing Engineering and Automation IPA"
+  - family-names: Rosenow
+    given-names: Jan
+    affiliation: "Environmental Change Institute, University of Oxford"
+  - family-names: Bucksteeg
+    given-names: Michael
+    affiliation: "FernUniversität in Hagen; Institute of Energy Economics (EWI), University of Cologne"
+keywords:
+  - humanoid robots
+  - electricity demand
+  - energy system scenarios
+  - Europe
+preferred-citation:
+  type: article
+  title: "Electrifying work: humanoid robots as a new source of electricity demand in Europe"
+  authors:
+    - family-names: Buckley
+      given-names: Tiernan
+      affiliation: "FernUniversität in Hagen"
+    - family-names: Bezold
+      given-names: Vincent
+      affiliation: "Fraunhofer Institute for Manufacturing Engineering and Automation IPA"
+    - family-names: Rosenow
+      given-names: Jan
+      affiliation: "Environmental Change Institute, University of Oxford"
+    - family-names: Bucksteeg
+      given-names: Michael
+      affiliation: "FernUniversität in Hagen; Institute of Energy Economics (EWI), University of Cologne"

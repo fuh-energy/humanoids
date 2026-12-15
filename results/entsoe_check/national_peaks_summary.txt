@@ -1,0 +1,56 @@
+Humanoid robot charging in 2050 added to hourly load in 2025 (ENTSO-E Transparency Platform)
+29 countries with data; commercial robots charge along shifts.
+
+Medium, household charging: After evening housework, 1 kW
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 453.1 GW (14 Jan 08:00 UTC): +12.8 GW (+2.9%); robots at the 2025 peak hour 12.8 GW; sum of national peak increases 14.9 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +19.8 GW (+4.6%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 424.4 GW (14 Jan 08:00 UTC): +12.3 GW (+3.0%); robots at the 2025 peak hour 12.3 GW; sum of national peak increases 14.3 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +19.0 GW (+4.7%)
+  national evening peak increase: median 3.7%, range 0.9% (Norway) to 12.1% (Romania)
+  national annual peak increase: median 3.3%, range 0.7% (Norway) to 12.1% (Romania)
+  peak increase / robot energy share: median 0.74
+
+Medium, household charging: After evening housework, 2 kW
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 455.8 GW (13 Jan 18:00 UTC): +15.5 GW (+3.5%); robots at the 2025 peak hour 12.8 GW; sum of national peak increases 17.2 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +22.7 GW (+5.2%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 426.6 GW (14 Jan 18:00 UTC): +14.5 GW (+3.5%); robots at the 2025 peak hour 12.3 GW; sum of national peak increases 16.6 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +21.7 GW (+5.4%)
+  national evening peak increase: median 4.5%, range 0.9% (Norway) to 15.1% (Romania)
+  national annual peak increase: median 3.6%, range 0.8% (Norway) to 15.1% (Romania)
+  peak increase / robot energy share: median 0.77
+
+Medium, household charging: Top-up after each task, 1 kW
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 457.9 GW (14 Jan 08:00 UTC): +17.5 GW (+4.0%); robots at the 2025 peak hour 17.5 GW; sum of national peak increases 18.4 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +19.3 GW (+4.5%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 429.0 GW (14 Jan 08:00 UTC): +16.9 GW (+4.1%); robots at the 2025 peak hour 16.9 GW; sum of national peak increases 17.7 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +18.6 GW (+4.6%)
+  national evening peak increase: median 4.8%, range 1.0% (Norway) to 9.9% (Romania)
+  national annual peak increase: median 4.2%, range 1.0% (Norway) to 9.9% (Romania)
+  peak increase / robot energy share: median 0.99
+
+Medium, household charging: At bedtime, 1 kW
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 453.1 GW (14 Jan 08:00 UTC): +12.8 GW (+2.9%); robots at the 2025 peak hour 12.8 GW; sum of national peak increases 13.7 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +14.2 GW (+3.3%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 424.4 GW (14 Jan 08:00 UTC): +12.3 GW (+3.0%); robots at the 2025 peak hour 12.3 GW; sum of national peak increases 13.1 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +13.7 GW (+3.4%)
+  national evening peak increase: median 3.5%, range 0.7% (Norway) to 7.9% (Romania)
+  national annual peak increase: median 3.2%, range 0.7% (Norway) to 7.9% (Romania)
+  peak increase / robot energy share: median 0.73
+
+Medium, household charging: Managed (23:00–06:00)
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 453.1 GW (14 Jan 08:00 UTC): +12.8 GW (+2.9%); robots at the 2025 peak hour 12.8 GW; sum of national peak increases 13.6 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +14.2 GW (+3.3%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 424.4 GW (14 Jan 08:00 UTC): +12.3 GW (+3.0%); robots at the 2025 peak hour 12.3 GW; sum of national peak increases 13.0 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +13.7 GW (+3.4%)
+  national evening peak increase: median 3.5%, range 0.7% (Norway) to 7.9% (Romania)
+  national annual peak increase: median 3.2%, range 0.7% (Norway) to 7.9% (Romania)
+  peak increase / robot energy share: median 0.73
+
+Medium, household charging: Managed, midday (10:00–16:00)
+  Europe (study countries with data): peak 440.3 GW (14 Jan 08:00 UTC) -> 457.9 GW (14 Jan 09:00 UTC): +17.5 GW (+4.0%); robots at the 2025 peak hour 13.9 GW; sum of national peak increases 18.9 GW; robot energy 4.1% of 2025 load
+    evening peak 433.1 GW (14 Jan 17:00 UTC) -> +14.2 GW (+3.3%)
+  EU-27 (with data): peak 412.1 GW (14 Jan 08:00 UTC) -> 428.8 GW (14 Jan 09:00 UTC): +16.6 GW (+4.0%); robots at the 2025 peak hour 13.4 GW; sum of national peak increases 18.3 GW; robot energy 4.2% of 2025 load
+    evening peak 404.9 GW (14 Jan 17:00 UTC) -> +13.7 GW (+3.4%)
+  national evening peak increase: median 3.5%, range 0.7% (Norway) to 7.9% (Romania)
+  national annual peak increase: median 3.8%, range 0.7% (Norway) to 9.6% (Romania)
+  peak increase / robot energy share: median 1.06
