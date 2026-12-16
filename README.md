@@ -136,4 +136,4 @@ Please cite the paper and this repository (see `CITATION.cff`, or "Cite this rep
 
 Release v1.0.0, the version used in the paper, is archived at Zenodo: https://doi.org/10.5281/zenodo.25299323
 
-Contact: Tiernan Buckley, FernUniversität in Hagen.
+Contact: Tiernan Buckley, FernUniversität in Hagen ([tiernan.buckley@fernuni-hagen.de](mailto:tiernan.buckley@fernuni-hagen.de))
