@@ -580,7 +580,7 @@ ax.plot([base, base], [-0.6, n - 0.2], color=INK, lw=0.8)
 LAB = {'theta': 'Commercial robot productivity (1.125 / 0.5)',
        'eff_gain': 'Active-power trend (−1 / +1% per year)', 'shifts_mult': 'Operating shifts (×1.5 / ×0.75)',
        'charge_eff': 'Charging efficiency (95 / 85%)',
-       'theta_home': 'Household robot productivity (0.9 / 0.6)', 'hh_share_2050': 'Household work taken over, 2050 (36 / 56%)',
+       'theta_home': 'Household robot productivity (0.9 / 0.6)', 'hh_share_2050': 'Household work taken over, 2050 ({:.0f} / {:.0f}%)'.format(*M['HH_TIME_SUMMARY']['taken_over_pct_2050_range']),
        'hh_rebound': 'Household cleaning rebound (+0 / +44%)',
        'k_field': 'Real-world adjustment factor on measured power (1.0 / 1.3)', 'walk_full_kw': 'Walking power, full-size legged (0.33 / 0.53 kW)',
        'drive_svc_kw': 'Driving power, wheeled service (0.27 / 0.35 kW)', 'inc_mult': 'Arm and load increments (×0.5 / ×2)', 'comp_mult': 'Onboard AI computing (×0.6 / ×1.6: 60 / 160 W)',

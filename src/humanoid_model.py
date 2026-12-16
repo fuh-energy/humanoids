@@ -33,11 +33,11 @@ import pandas as pd
 HOUSEHOLD_FILE = "data/eurostat/estat_household.csv"            # Eurostat lfst_hhnhtych (households by composition)
 LABOUR_FILE = "data/compiled/nace_labor_data.csv"                # employment and weekly hours by country x NACE
 ISCO_NACE_FILE = "data/eurostat/lfsa_eisn2.csv"                  # Eurostat lfsa_eisn2 (employment by ISCO-08 x NACE)
-HETUS_FILE = "data/parameters/household_time_use_hetus.xlsx"     # time use for housework & care by country (HETUS)
-HETUS_SHEET = "Länderübersicht"
+TIME_USE_FILE = "data/compiled/household_time_use.csv"           # time per person on household tasks by country
+                                                                 # (written by src/build_household_time_use.py)
 WEEKEND_FILE = "data/eurostat/lfsa_qoe_3b3_isco.xlsx"            # Eurostat lfsa_qoe_3b3 (weekend work by occupation)
 ACTIVITY_FILE = "results/activity/activity_mix_robot_by_sector.csv"   # written by src/activity_mix.py
-for _f in (HOUSEHOLD_FILE, LABOUR_FILE, ISCO_NACE_FILE, HETUS_FILE, WEEKEND_FILE, ACTIVITY_FILE):
+for _f in (HOUSEHOLD_FILE, LABOUR_FILE, ISCO_NACE_FILE, TIME_USE_FILE, WEEKEND_FILE, ACTIVITY_FILE):
     if not os.path.exists(_f):
         raise FileNotFoundError(f"Input file not found: {_f} (working directory: {os.getcwd()}). "
                                 "Run from the repository root, e.g. python run_all.py")
@@ -120,7 +120,7 @@ HH_WHEELED_SHARE = 0.2           # household robots: 20% wheeled; legged split b
 HH_ACTIVITY_ROW = 'Households (robot share of HETUS tasks, 2050)'
 # HOUSEHOLD WORK: robot active hours per household are derived like commercial robot-hours:
 #   h_act(c, t) = adults_per_household(c) x sum_k time_per_person(c, k) x share_k(t) / theta_home + HH_EXTRA_ACTIVE_H
-# time_per_person: HETUS mean time per person aged 15+ (averaged over all persons) on task k, from HETUS_FILE
+# time_per_person: mean time per person (averaged over all persons and days) on task k, from TIME_USE_FILE
 # adults_per_household: Eurostat household composition (one adult = 1, couple = 2, other = OTHER_HH_ADULTS)
 # share_k(t): share of the time on task k that robots can take over
 #   2026, 2031: Lehdonvirta, Shi, Hertog et al. (2023, PLOS ONE) expert Delphi, 5- and 10-year means (survey 2020-21)
@@ -208,7 +208,7 @@ def com_ready(sector, P):
 TORNADO_RANGES = {   # (low-demand value, high-demand value)
     'theta':           (1.125, 0.5, 'Commercial robot productivity θ (1.125 / 0.5)'),
     'theta_home':      (0.9, 0.6,   'Household robot productivity (0.9 / 0.6)'),
-    'hh_share_2050':   ('delphi_10y', 'hertog_fo', 'Household work robots take over, 2050 (36% / 56%)'),
+    'hh_share_2050':   ('delphi_10y', 'hertog_fo', None),   # label with the shares taken over: set after the time use
     'charge_eff':      (0.95, 0.85, 'Charging efficiency (95% / 85%)'),
     'shifts_mult':     (1.5, 0.75,  'Robot shifts per day (x1.5 / x0.75)'),
     'eff_gain':        (0.01, -0.01, 'Active-power trend (-1%/yr / +1%/yr)'),
@@ -481,24 +481,10 @@ latest_per_geo = latest_per_geo[~latest_per_geo['geo'].isin(exclude_geos)].copy(
 latest_per_geo['households'] = latest_per_geo['OBS_VALUE'] * 1000
 latest_per_geo['current_electricity_twh'] = latest_per_geo['geo'].map(electricity_twh_dict)
 
-# Household time use (HETUS) -> relative household active hours by country
-HETUS_ISO = {'BE': 'Belgium', 'DE': 'Germany', 'EE': 'Estonia', 'FI': 'Finland', 'FR': 'France', 'GR': 'Greece',
-             'IT': 'Italy', 'LV': 'Latvia', 'LT': 'Lithuania', 'LU': 'Luxembourg', 'NL': 'Netherlands', 'PL': 'Poland',
-             'RO': 'Romania', 'SI': 'Slovenia', 'ES': 'Spain', 'HU': 'Hungary', 'GB': 'United Kingdom', 'BG': 'Bulgaria',
-             'DK': 'Denmark', 'IE': 'Ireland', 'HR': 'Croatia', 'MT': 'Malta', 'AT': 'Austria', 'PT': 'Portugal',
-             'SE': 'Sweden', 'SK': 'Slovakia', 'CZ': 'Czechia', 'CY': 'Cyprus'}
-# Countries not in the table: regional analogues
-HETUS_PROXY = {'Norway': ['Denmark', 'Finland', 'Sweden'],
-               'Serbia': ['Croatia', 'Slovenia', 'Bulgaria', 'Romania'],
-               'Bosnia and Herzegovina': ['Croatia', 'Slovenia', 'Bulgaria', 'Romania'],
-               'North Macedonia': ['Croatia', 'Slovenia', 'Bulgaria', 'Romania']}
-_tu = pd.read_excel(HETUS_FILE, sheet_name=HETUS_SHEET, header=3, usecols="B:Q", nrows=28)
-_tu.columns = [str(c).replace('\n', ' ') for c in _tu.columns]
-_task_cols = list(_tu.columns[5:12])      # cooking & kitchen, cleaning, laundry, shopping & services,
-                                          # childcare, adult care, pets & garden (h per person per day)
-_pp = {HETUS_ISO[i]: dict(zip(HH_TASKS, row)) for i, row in zip(_tu['ISO'], _tu[_task_cols].values) if i in HETUS_ISO}
-for c, proxies in HETUS_PROXY.items():
-    _pp[c] = {k: float(np.mean([_pp[p_][k] for p_ in proxies])) for k in HH_TASKS}
+# Household time use: hours per person per day on each task (Eurostat HETUS, OECD Time Use Database converted to
+# the HETUS categories, or nearby countries; adult care estimated), from src/build_household_time_use.py
+_tu = pd.read_csv(TIME_USE_FILE)
+_pp = {r['country']: {k: float(r[k]) for k in HH_TASKS} for _, r in _tu.iterrows()}
 _hc = df_hh[(df_hh['n_child'] == 'Total') & (df_hh['agechild'] == 'Total')]
 _hc = _hc.sort_values('TIME_PERIOD').groupby(['geo', 'phhcomp'])['OBS_VALUE'].last().unstack()
 _other = _hc['Total'] - _hc['One adult'] - _hc['Couple']
@@ -530,7 +516,7 @@ _geos = list(HH_TASK_HOURS)
 _wsum = sum(_w[g] for g in _geos)
 _h = {g: hh_active_hours(g, BASE_PARAMS, _sh) for g in _geos}
 _tot = sum(sum(HH_TASK_HOURS[g].values()) * _w[g] for g in _geos) / _wsum
-print(f"Household work ({HETUS_FILE}): {len(_geos)} countries, {_tot:.2f} h housework & care per household per day")
+print(f"Household work ({TIME_USE_FILE}): {len(_geos)} countries, {_tot:.2f} h housework & care per household per day")
 for _yy, _ii in ((2035, _i35), (2050, _i50)):
     _share = sum(sum(HH_TASK_HOURS[g][k] * _sh[k][_ii] for k in HH_TASKS) * _w[g] for g in _geos) / _wsum / _tot
     _mean = sum(_h[g][_ii] * _w[g] for g in _geos) / _wsum
@@ -541,6 +527,26 @@ for _name in ('delphi_10y', 'hertog_fo', 'hertog_nri', 'hertog_ons'):
     _share = sum(sum(HH_TASK_HOURS[g][k] * _s[k] for k in HH_TASKS) * _w[g] for g in _geos) / _wsum / _tot
     print(f"  2050 with '{_name}' shares: {100*_share:.0f}% -> {_share*_tot/ROBOT_PRODUCTIVITY + HH_EXTRA_ACTIVE_H:.2f} h/day")
 
+
+def _taken_over_pct(shares):
+    """Share of household task time that robots take over (%), weighted by task time and households."""
+    return 100 * sum(sum(HH_TASK_HOURS[g][k] * shares[k] for k in HH_TASKS) * _w[g] for g in _geos) / _wsum / _tot
+
+
+_iy = {y: int(np.where(years == y)[0][0]) for y in (2026, 2031, 2035, 2050)}
+# Household time use and robot working hours as quoted in the text (household-weighted means over the 32 countries)
+HH_TIME_SUMMARY = {
+    'housework_h_per_household_day': _tot,
+    'housework_h_per_person_day': sum(sum(HH_TASK_HOURS[g].values()) / ADULTS_PER_HH[g] * _w[g] for g in _geos) / _wsum,
+    'adults_per_household': sum(ADULTS_PER_HH[g] * _w[g] for g in _geos) / _wsum,
+    'taken_over_pct': {str(y): _taken_over_pct({k: _sh[k][i] for k in HH_TASKS}) for y, i in _iy.items()},
+    'taken_over_pct_2050_range': [_taken_over_pct(HH_SHARES['delphi_10y']), _taken_over_pct(HH_SHARES['hertog_fo'])],
+    'active_h_per_day': {str(y): sum(_h[g][_iy[y]] * _w[g] for g in _geos) / _wsum for y in (2035, 2050)},
+    'active_h_per_day_2050_range': [min(v[_i50] for v in _h.values()), max(v[_i50] for v in _h.values())],
+}
+TORNADO_RANGES['hh_share_2050'] = ('delphi_10y', 'hertog_fo', 'Household work robots take over, 2050 ({:.0f}% / {:.0f}%)'
+                                   .format(*HH_TIME_SUMMARY['taken_over_pct_2050_range']))
+
 df_labor = pd.read_csv(LABOUR_FILE)
 df_labor['Economic Sector (NACE Rev. 2)'] = df_labor['Economic Sector (NACE Rev. 2)'].astype(str).str.strip()
 df_labor['Country'] = df_labor['Country'].astype(str).str.strip()
@@ -548,6 +554,14 @@ df_merged = df_labor
 valid_countries = [c for c in latest_per_geo['geo'].dropna() if c in df_labor['Country'].values]
 latest_per_geo = latest_per_geo[latest_per_geo['geo'].isin(valid_countries)].copy()
 df_merged_valid = df_merged[df_merged['Country'].isin(valid_countries)].copy()
+
+# Employment cells that Eurostat does not publish (small or confidential, mostly mining, utilities and extraterritorial
+# organisations) count as no employment, so no robots: list them in the log
+_no_emp = df_merged_valid[df_merged_valid['Economic Sector (NACE Rev. 2)'].isin(SECTOR_PARAMS)
+                          & df_merged_valid['Employed Persons'].isna()]
+if len(_no_emp):
+    print(f"Employment not published (counted as zero) in {len(_no_emp)} country-sector cells: "
+          + "; ".join(f"{c} ({s})" for c, s in zip(_no_emp['Country'], _no_emp['Economic Sector (NACE Rev. 2)'])))
 
 # Fill the few missing weekly-hours cells (Luxembourg, Slovenia) with the sector's EU mean
 sector_mean_hours = df_merged_valid.groupby('Economic Sector (NACE Rev. 2)')['Avg Weekly Hours'].transform('mean')

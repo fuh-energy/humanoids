@@ -1,22 +1,22 @@
 sector,locomotion,standing_manipulation,load_handling,seated_manual,non_desk_share_of_human_time,humanoidable_share
-"Agriculture, forestry and fishing",0.36,0.387,0.196,0.057,0.797,0.619
-Mining and quarrying,0.312,0.401,0.165,0.122,0.688,0.447
-Manufacturing,0.306,0.414,0.137,0.144,0.84,0.449
-"Electricity, gas, steam and air conditioning supply",0.327,0.428,0.13,0.115,0.667,0.322
-"Water supply; sewerage, waste management and remediation activities",0.335,0.398,0.181,0.086,0.705,0.448
-Construction,0.31,0.404,0.185,0.101,0.88,0.522
-Transportation and storage,0.332,0.404,0.211,0.052,0.549,0.35
-Wholesale and retail trade; repair of motor vehicles and motorcycles,0.359,0.491,0.094,0.056,0.788,0.441
-Accommodation and food service activities,0.412,0.503,0.065,0.02,0.913,0.525
-Administrative and support service activities,0.39,0.415,0.125,0.07,0.768,0.473
-Human health and social work activities,0.434,0.488,0.064,0.014,0.698,0.47
-"Arts, entertainment and recreation",0.372,0.492,0.101,0.035,0.552,0.289
-Other service activities,0.369,0.496,0.092,0.044,0.695,0.427
-Information and communication,0.367,0.469,0.108,0.057,0.513,0.101
-Financial and insurance activities,0.39,0.511,0.084,0.016,0.31,0.121
-Real estate activities,0.381,0.484,0.101,0.034,0.532,0.277
-"Professional, scientific and technical activities",0.372,0.493,0.094,0.041,0.459,0.174
-Public administration and defence; compulsory social security,0.363,0.474,0.13,0.033,0.529,0.312
-Education,0.376,0.546,0.061,0.017,0.644,0.356
-Activities of extraterritorial organisations and bodies,0.388,0.538,0.074,0.0,0.401,0.216
-"Households (robot share of HETUS tasks, 2050)",0.392,0.508,0.071,0.029,0.974,
+"Agriculture, forestry and fishing",0.360025,0.387311,0.195623,0.057041,0.79658,0.618898
+Mining and quarrying,0.311636,0.401081,0.165487,0.121796,0.687543,0.446632
+Manufacturing,0.305552,0.41379,0.137032,0.143626,0.840337,0.449097
+"Electricity, gas, steam and air conditioning supply",0.326859,0.427651,0.130261,0.115229,0.667301,0.322322
+"Water supply; sewerage, waste management and remediation activities",0.33489,0.398025,0.18071,0.086374,0.705221,0.448239
+Construction,0.310294,0.403848,0.18515,0.100709,0.879817,0.522286
+Transportation and storage,0.332031,0.404495,0.211122,0.052352,0.549094,0.349733
+Wholesale and retail trade; repair of motor vehicles and motorcycles,0.358723,0.491305,0.093793,0.056178,0.788276,0.440868
+Accommodation and food service activities,0.41209,0.502617,0.065363,0.019931,0.912613,0.524977
+Administrative and support service activities,0.389675,0.415232,0.124812,0.070282,0.767744,0.473305
+Human health and social work activities,0.434273,0.487891,0.064066,0.013771,0.698252,0.470103
+"Arts, entertainment and recreation",0.372407,0.4915,0.100788,0.035305,0.551993,0.288684
+Other service activities,0.368603,0.495999,0.091828,0.043569,0.694763,0.426857
+Information and communication,0.366672,0.468934,0.107815,0.056579,0.512677,0.100694
+Financial and insurance activities,0.389797,0.51095,0.083655,0.015597,0.310341,0.120555
+Real estate activities,0.381072,0.483669,0.100891,0.034368,0.53183,0.276766
+"Professional, scientific and technical activities",0.372101,0.493139,0.093983,0.040776,0.459359,0.174347
+Public administration and defence; compulsory social security,0.36259,0.474405,0.12995,0.033055,0.528696,0.31169
+Education,0.376175,0.545618,0.061372,0.016836,0.643519,0.356299
+Activities of extraterritorial organisations and bodies,0.388059,0.538289,0.073652,0.0,0.400851,0.215785
+"Households (robot share of HETUS tasks, 2050)",0.388918,0.504666,0.075719,0.030697,0.967647,

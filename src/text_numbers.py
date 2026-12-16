@@ -153,6 +153,7 @@ def main():
         w = res[c]['Medium']['ry_res'][i]
         e_s += HCH.dock_split(a, e, p_act, P['charge_eff'])[0] * w; w_s += w
     out['household_session_kwh_per_day_2050_medium'] = r(e_s / w_s, 2)
+    out['household_session_kwh_battery_2050_medium'] = r(e_s / w_s * P['charge_eff'], 2)    # the same at the battery
     out['household_saving_eur_per_0.10_spread'] = r(e_s / w_s * 365 * 0.10, 0)
     # annual electricity cost against the purchase price spread over the household service life (10 years)
     out['household_cost_share_of_annualised_price_pct'] = [r(100 * hk * 0.29 / (30000 / 10 * 0.92), 1), r(100 * hk * 0.29 / (20000 / 10 * 0.92), 1)]
@@ -192,6 +193,10 @@ def main():
     # Results: labour force decline, household saturation, humanoidable share by sector (Fig. 1a bars)
     out['labour_force_decline_2025_2050_pct'] = r(100 * M['LABOUR_GAP_2050'], 1)
     out['household_saturation_pct'] = {s: r(100 * M['RES_SCENARIOS'][s]['L'], 1) for s in SC}
+    # Methods and Table 1: household time use, share of it taken over and robot working hours (household-weighted)
+    out['household_time_use'] = {k: {kk: r(vv) for kk, vv in v.items()} if isinstance(v, dict)
+                                 else [r(x) for x in v] if isinstance(v, list) else r(v)
+                                 for k, v in M['HH_TIME_SUMMARY'].items()}
     sp = M['SECTOR_PARAMS']
     out['humanoidable_share_by_sector_pct'] = {x: r(100 * sp[x][1], 1) for x in sorted(sp, key=lambda x: -sp[x][1])}
     man = {c: v for (c, x), v in M['H_BY_COUNTRY'].items() if x == 'Manufacturing'}

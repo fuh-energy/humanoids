@@ -2,15 +2,17 @@
 electricity demand in Europe" (Buckley, Bezold, Rosenow & Bucksteeg).
 
 Usage (from anywhere):
-    python run_all.py               full run: model incl. sensitivity, figures, numbers, supplementary scripts (about 3 min)
-    python run_all.py --quick        the same without the supplementary scripts (about 2 min)
+    python run_all.py               full run: model incl. sensitivity, figures, numbers, supplementary scripts (about 4 min)
+    python run_all.py --quick        the same without the supplementary scripts (about 3 min)
     python run_all.py --figures-only reuse results/model/ from an earlier full run, redo figures and numbers
     python run_all.py --gsa          also rerun the global sensitivity analysis (about an hour on two cores; otherwise its committed
                                      results in results/gsa/ are used)
 
 Steps
   1. Make sure the TYNDP 2026 demand dashboard is in data/tyndp/ (downloaded from ENTSO-E if missing).
-  2. Run the model (src/humanoid_model.py): scenario results, sensitivity analysis and the CSV
+  2. Unless --figures-only: build the household time use by country (src/build_household_time_use.py,
+     data/compiled/household_time_use.csv) and the activity mix by sector (src/activity_mix.py, results/activity/),
+     then run the model (src/humanoid_model.py): scenario results, sensitivity analysis and the CSV
      files in results/model/. Its printed output is saved to results/model_log.txt.
   With --gsa: run src/global_sensitivity.py and src/gsa_eu27_whiskers.py (results/gsa/, Supplementary Fig. 2,
      whiskers of Fig. 3a-b) before the figures.
@@ -22,6 +24,9 @@ Steps
      country to results/humanoid_demand_by_country_annual.csv, household charging shapes by country
      and charging rule to results/model/e2m2s_household_charging_shapes.csv and household usage profiles
      (share active, share available to charge, battery-side energy) to e2m2s_household_usage_profiles.csv.
+     If results/entsoe_check/hourly_load_2025_utc.csv is present (ENTSO-E data, not redistributed), run
+     src/national_peaks_entsoe.py (Supplementary Note 2 and Supplementary Fig. 3) and collect the numbers again;
+     otherwise its committed results are used.
   6. Unless --quick: src/diffusion_variants.py (results/diffusion/, Supplementary Fig. 4), src/text_numbers.py
      (results/text_numbers.json) and, if its input table is present, src/mckinsey_crosscheck.py (Supplementary
      Note 1, Supplementary Fig. 1).
@@ -51,6 +56,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from model_loader import load_model  # noqa: E402
 
 TYNDP_FILE = ROOT / "data" / "tyndp" / "TYNDP2026_ETM_DASHBOARD.xlsx"
+ENTSOE_LOAD = ROOT / "results" / "entsoe_check" / "hourly_load_2025_utc.csv"
 TYNDP_URL = "https://2026-data.entsos-tyndp-scenarios.eu/main-documents/TYNDP2026_ETM_DASHBOARD.xlsx"
 TYNDP_SHA256 = "ddc07d38c1f47ad4a23669c8830367b98706c7b839ae94e1260b528f8ea7f12b"  # file used for the paper
 
@@ -80,14 +86,33 @@ def ensure_tyndp():
               "(ENTSO-E may have updated it). Fig. 3c and its numbers may differ slightly.")
 
 
-def ensure_activity():
-    """Activity mix by sector (input to the class-based power model); built from BLS ORS and O*NET if missing."""
-    if not (RESULTS / "activity" / "activity_mix_robot_by_sector.csv").exists():
-        print("Building the activity mix by sector (src/activity_mix.py) ...")
-        r = subprocess.run([sys.executable, str(ROOT / "src" / "activity_mix.py")], cwd=ROOT,
-                           env=dict(os.environ, MPLBACKEND="Agg", PYTHONIOENCODING="utf-8"))
+def build_inputs():
+    """Household time use by country (src/build_household_time_use.py, from Eurostat HETUS and the OECD Time Use
+    Database) and the activity mix by sector, which uses it (src/activity_mix.py, from BLS ORS and O*NET)."""
+    env = dict(os.environ, MPLBACKEND="Agg", PYTHONIOENCODING="utf-8")
+    for script in ("build_household_time_use.py", "activity_mix.py"):
+        print(f"Running src/{script} ...")
+        r = subprocess.run([sys.executable, str(ROOT / "src" / script)], cwd=ROOT, env=env,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
         if r.returncode != 0:
-            sys.exit("src/activity_mix.py failed.")
+            sys.exit(f"src/{script} failed:\n{r.stderr[-2000:]}")
+
+
+def run_national_peaks():
+    """Robot charging added to national hourly load in 2025 (Supplementary Note 2, src/national_peaks_entsoe.py).
+    Needs results/entsoe_check/hourly_load_2025_utc.csv, which is not redistributed (see data/README.md); without
+    it the committed results in results/entsoe_check/ are kept. Returns True if it ran."""
+    if not ENTSOE_LOAD.exists():
+        print(f"Skipping src/national_peaks_entsoe.py: {ENTSOE_LOAD.relative_to(ROOT)} is not included (ENTSO-E data; "
+              "see data/README.md). Committed results in results/entsoe_check/ are kept.")
+        return False
+    print("Running src/national_peaks_entsoe.py ...")
+    r = subprocess.run([sys.executable, str(ROOT / "src" / "national_peaks_entsoe.py")], cwd=ROOT,
+                       env=dict(os.environ, MPLBACKEND="Agg", PYTHONIOENCODING="utf-8"),
+                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    if r.returncode != 0:
+        sys.exit(f"src/national_peaks_entsoe.py failed:\n{r.stderr[-2000:]}")
+    return True
 
 
 def run_model():
@@ -317,8 +342,8 @@ def main():
     t0 = time.time()
     (RESULTS / "model").mkdir(parents=True, exist_ok=True)
     ensure_tyndp()
-    ensure_activity()
     if not a.figures_only:
+        build_inputs()
         run_model()
     if a.gsa:   # before the figures: Fig. 3a-b whiskers and Supplementary Fig. 2 read results/gsa/
         env = dict(os.environ, MPLBACKEND="Agg", PYTHONIOENCODING="utf-8")
@@ -333,6 +358,8 @@ def main():
     g = run_figures()
     recency_w = {"doubling_per_year": run_recency_weighting(2.0), "halving_per_year": run_recency_weighting(0.5)}
     n = collect_numbers(g, recency_w)
+    if run_national_peaks():         # reads the charging load that collect_numbers writes; then collect again
+        n = collect_numbers(g, recency_w)
     d = n["europe32"]["demand_twh"]
     print("\nHumanoid electricity demand, 32 countries (TWh/yr):")
     for sc in d:

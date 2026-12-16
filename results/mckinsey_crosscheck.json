@@ -4,9 +4,9 @@
    "humanoidable_share": 0.3948567621828326,
    "scenarios": {
     "Low": {
-     "twh_2050": 43.72400992695303,
-     "ind_twh_2050": 29.969792331786927,
-     "res_twh_2050": 13.754217595166107,
+     "twh_2050": 44.17793744803969,
+     "ind_twh_2050": 29.964571306704702,
+     "res_twh_2050": 14.213366141334992,
      "target_share": 0.0896728770807792,
      "reachable_share": 0.22980663559040826,
      "capped": false,
@@ -15,9 +15,9 @@
      "max_country_share_change_country": "Austria"
     },
     "Medium": {
-     "twh_2050": 124.02111168151855,
-     "ind_twh_2050": 73.64619642055732,
-     "res_twh_2050": 50.37491526096123,
+     "twh_2050": 125.68986166938375,
+     "ind_twh_2050": 73.63331174287961,
+     "res_twh_2050": 52.05654992650413,
      "target_share": 0.21014700443895104,
      "reachable_share": 0.32555940041974507,
      "capped": false,
@@ -26,9 +26,9 @@
      "max_country_share_change_country": "Austria"
     },
     "High": {
-     "twh_2050": 260.92607645994906,
-     "ind_twh_2050": 138.97124272324913,
-     "res_twh_2050": 121.95483373669992,
+     "twh_2050": 264.9778240863234,
+     "ind_twh_2050": 138.95184750045445,
+     "res_twh_2050": 126.02597658586892,
      "target_share": 0.4633098649173592,
      "reachable_share": 0.3830110593173473,
      "capped": true,
@@ -42,36 +42,36 @@
    "humanoidable_share": 0.33071080763575084,
    "scenarios": {
     "Low": {
-     "twh_2050": 44.17526499529988,
-     "ind_twh_2050": 30.425654137107756,
-     "res_twh_2050": 13.749610858192122,
+     "twh_2050": 44.62890701647548,
+     "ind_twh_2050": 30.420301395968014,
+     "res_twh_2050": 14.208605620507466,
      "target_share": 0.0896728770807792,
      "reachable_share": 0.19247369004400663,
      "capped": false,
      "worker_eq_share": 0.08967287708077926,
-     "max_country_share_change_pp": 0.33959919848307735,
+     "max_country_share_change_pp": 0.3366322100025049,
      "max_country_share_change_country": "United Kingdom"
     },
     "Medium": {
-     "twh_2050": 125.96655180845616,
-     "ind_twh_2050": 75.60787586572329,
-     "res_twh_2050": 50.35867594273287,
+     "twh_2050": 127.63425047297746,
+     "ind_twh_2050": 75.59448197182655,
+     "res_twh_2050": 52.0397685011509,
      "target_share": 0.21014700443895104,
      "reachable_share": 0.2726710608956762,
      "capped": false,
      "worker_eq_share": 0.21014700443895087,
-     "max_country_share_change_pp": 0.28844015045043636,
+     "max_country_share_change_pp": 0.2856396437772274,
      "max_country_share_change_country": "United Kingdom"
     },
     "High": {
-     "twh_2050": 239.54853399960686,
-     "ind_twh_2050": 117.4954809570356,
-     "res_twh_2050": 122.05305304257126,
+     "twh_2050": 243.60566665979906,
+     "ind_twh_2050": 117.47819197366833,
+     "res_twh_2050": 126.12747468613072,
      "target_share": 0.4633098649173592,
      "reachable_share": 0.3207894834066781,
      "capped": true,
      "worker_eq_share": 0.320789483406678,
-     "max_country_share_change_pp": 0.2172405726739962,
+     "max_country_share_change_pp": 0.2256518689801451,
      "max_country_share_change_country": "Germany"
     }
    }
@@ -80,36 +80,36 @@
    "humanoidable_share": 0.24374129860856503,
    "scenarios": {
     "Low": {
-     "twh_2050": 44.95693010074868,
-     "ind_twh_2050": 31.220358960557718,
-     "res_twh_2050": 13.736571140190957,
+     "twh_2050": 45.4095333107023,
+     "ind_twh_2050": 31.214402705043764,
+     "res_twh_2050": 14.195130605658537,
      "target_share": 0.0896728770807792,
      "reachable_share": 0.14185743579018492,
      "capped": false,
      "worker_eq_share": 0.0896728770807792,
-     "max_country_share_change_pp": 0.8286775309108291,
+     "max_country_share_change_pp": 0.8188610922369708,
      "max_country_share_change_country": "United Kingdom"
     },
     "Medium": {
-     "twh_2050": 124.01062875029723,
-     "ind_twh_2050": 73.61470987362355,
-     "res_twh_2050": 50.39591887667368,
+     "twh_2050": 125.68124410856925,
+     "ind_twh_2050": 73.60298941562912,
+     "res_twh_2050": 52.07825469294012,
      "target_share": 0.21014700443895104,
      "reachable_share": 0.200964700702762,
      "capped": true,
      "worker_eq_share": 0.20096470070276198,
-     "max_country_share_change_pp": 0.3867170032621714,
+     "max_country_share_change_pp": 0.3815928506762045,
      "max_country_share_change_country": "Germany"
     },
     "High": {
-     "twh_2050": 208.93955124535034,
-     "ind_twh_2050": 86.74526705743051,
-     "res_twh_2050": 122.19428418791985,
+     "twh_2050": 213.00487702103015,
+     "ind_twh_2050": 86.73145655750355,
+     "res_twh_2050": 126.27342046352662,
      "target_share": 0.4633098649173592,
      "reachable_share": 0.23642905965030836,
      "capped": true,
      "worker_eq_share": 0.23642905965030825,
-     "max_country_share_change_pp": 0.6938153152527715,
+     "max_country_share_change_pp": 0.7010036281868082,
      "max_country_share_change_country": "United Kingdom"
     }
    }

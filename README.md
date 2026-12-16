@@ -55,6 +55,7 @@ src/humanoid_model.py          the model: humanoidable work, adoption, robot-hou
 src/model_loader.py            load_model(): loads the model, with optional settings, for the other scripts
 src/humanoid_figures_analysis.py  Figs. 1–5
 src/household_charging.py      household charging profiles from HETUS time-of-day data (Fig. 5)
+src/build_household_time_use.py  household task time by country from Eurostat HETUS and the OECD Time Use Database
 src/activity_mix.py            activity mix of each sector (manipulation, locomotion, load handling) from US occupational data
 src/global_sensitivity.py      Monte Carlo and Sobol global sensitivity analysis (Supplementary Fig. 2)
 src/gsa_eu27_whiskers.py       EU-27 demand for each Monte Carlo draw (Fig. 3b whiskers)
@@ -100,15 +101,16 @@ set ENTSOE_API_KEY=...        # Windows; export ENTSOE_API_KEY=... on macOS/Linu
 python src/check_entsoe_peak_2025.py
 ```
 
-`src/national_peaks_entsoe.py` then adds the 2050 charging load of each country (`results/model/charging_load_2050_by_country.csv`, an average day in local time, by scenario and charging rule) to its hourly load in 2025 and reports the national and European annual peaks with and without robots, the robot load in the hour of the 2025 peak and the steepest three-hour ramps (`results/entsoe_check/national_peaks_2050_robots.csv`, `national_peaks_summary.txt`, `figures/figS_national_peaks.png`). The downloaded hourly load is not part of the repository (ENTSO-E's terms of use apply).
+`src/national_peaks_entsoe.py` then adds the 2050 charging load of each country (`results/model/charging_load_2050_by_country.csv`, an average day in local time, by scenario and charging rule) to its hourly load in 2025 and reports the national and European annual peaks with and without robots, the robot load in the hour of the 2025 peak and the steepest three-hour ramps (`results/entsoe_check/national_peaks_2050_robots.csv`, `national_peaks_summary.txt`, `figures/figS_national_peaks.png`). The downloaded hourly load is not part of the repository (ENTSO-E's terms of use apply). With `results/entsoe_check/hourly_load_2025_utc.csv` in place, `run_all.py` runs this step itself and collects its numbers; without it, the committed results in `results/entsoe_check/` are used. To run it alone:
 
 ```bash
 python src/national_peaks_entsoe.py
+python run_all.py --figures-only   # collects its numbers
 ```
 
 ## Checking reproducibility
 
-`python check_results.py` compares every number in `results/numbers.json` and `results/text_numbers.json` with the committed reference copies in `results/reference/` (the numbers of the paper) and exits with an error if any differs by more than a relative 10⁻⁶. `python check_results.py --manuscript` compares about 120 numbers printed in the manuscript (abstract, introduction, Results, Discussion, Methods, Table 2 and Supplementary Note 3) with the model output, each to the precision it is printed with.
+`python check_results.py` compares every number in `results/numbers.json` and `results/text_numbers.json` with the committed reference copies in `results/reference/` (the numbers of the paper) and exits with an error if any differs by more than a relative 10⁻⁶. `python check_results.py --manuscript` compares 200 numbers printed in the manuscript (abstract, introduction, Results, Discussion, Methods, Tables 1 and 2, the Fig. 4 legend, Supplementary Notes 1–3 and Supplementary Table 1) with the model output, each to the precision it is printed with.
 
 After a fresh run on the same operating system, `git status` should also show no changed files. On another system, the figure images can differ by a few pixels (the figures use Arial where it is installed and Liberation Sans otherwise), and CSV values can differ in the last digits; the numbers themselves do not change.
 

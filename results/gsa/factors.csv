@@ -23,7 +23,7 @@ Household,Share of light legged household robots,hh_light_share,triangular,0.0,0
 Household,Hours per day a household robot is switched off,hh_off_h,triangular,8.0,12.0,16.0
 Household,Households keeping the robot in idle mode instead,hh_care_ready,triangular,0.0,0.2,0.5
 Household,Household robot productivity,theta_home,triangular,0.6,0.75,0.9
-Household,Share of household work taken over (36–56%),hh_work_share,triangular,-1.0,0.0,1.0
+Household,"Share of household work taken over, 2050",hh_work_share,triangular,-1.0,0.0,1.0
 Household,Cleaning rebound,hh_rebound,triangular,0.0,0.0,0.44
 Charging,Household charger power (kW),charger_kw,uniform,1.0,1.0,2.0
 Charging,Charging rule (after housework / top-up / bedtime),charging_rule,uniform,0.0,0.1667,1.0

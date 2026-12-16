@@ -1,10 +1,13 @@
-Household work (data/parameters/household_time_use_hetus.xlsx): 32 countries, 4.23 h housework & care per household per day
-  2035: robots take over 40% -> active 2.58 h/day (2.0-3.4 by country)
-  2050: robots take over 55% -> active 3.41 h/day (2.6-4.6 by country)
-  2050 with 'delphi_10y' shares: 36% -> 2.36 h/day
-  2050 with 'hertog_fo' shares: 56% -> 3.46 h/day
-  2050 with 'hertog_nri' shares: 55% -> 3.42 h/day
-  2050 with 'hertog_ons' shares: 54% -> 3.36 h/day
+C:\Users\buckley\AppData\Local\anaconda3\envs\humanoids\Lib\site-packages\openpyxl\styles\stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+Household work (data/compiled/household_time_use.csv): 32 countries, 4.90 h housework & care per household per day
+  2035: robots take over 39% -> active 2.84 h/day (2.1-4.0 by country)
+  2050: robots take over 52% -> active 3.71 h/day (2.6-5.2 by country)
+  2050 with 'delphi_10y' shares: 35% -> 2.61 h/day
+  2050 with 'hertog_fo' shares: 54% -> 3.82 h/day
+  2050 with 'hertog_nri' shares: 49% -> 3.52 h/day
+  2050 with 'hertog_ons' shares: 53% -> 3.79 h/day
+Employment not published (counted as zero) in 18 country-sector cells: Belgium (Mining and quarrying); Denmark (Mining and quarrying); Estonia (Mining and quarrying); Estonia (Water supply; sewerage, waste management and remediation activities); France (Activities of extraterritorial organisations and bodies); Ireland (Mining and quarrying); Lithuania (Mining and quarrying); Luxembourg (Electricity, gas, steam and air conditioning supply); Luxembourg (Mining and quarrying); Luxembourg (Water supply; sewerage, waste management and remediation activities); Malta (Activities of extraterritorial organisations and bodies); Malta (Agriculture, forestry and fishing); Malta (Electricity, gas, steam and air conditioning supply); Malta (Mining and quarrying); Netherlands (Activities of extraterritorial organisations and bodies); North Macedonia (Activities of extraterritorial organisations and bodies); North Macedonia (Real estate activities); Slovakia (Mining and quarrying)
 H_s from data/eurostat/lfsa_eisn2.csv: 548 country-sector values, 39 fall back to the pooled value (years used: {'United Kingdom': np.int64(2019)} else 2025)
 Pooled Europe-32 humanoidable shares:
   0.62  Agriculture, forestry and fishing
@@ -27,8 +30,6 @@ Pooled Europe-32 humanoidable shares:
   0.31  Public administration and defence; compulsory social security
   0.36  Education
   0.22  Activities of extraterritorial organisations and bodies
-/usr/local/lib/python3.13/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
-  warn("Workbook contains no default style, apply openpyxl's default")
 Weekend work, share of humanoidable work (Europe-32 pooled):
    41.8%  Agriculture, forestry and fishing
    16.6%  Mining and quarrying
@@ -85,24 +86,24 @@ Roland Berger (2026) optimistic     0.5                     77.7 3M/30M shipment
 ====================================================================================================
 Scenario       Ind TWh  Res TWh   Total   % dem  Ind robots  Res robots  Worker-eq  % empl  gap-filling   % hh
 Low                 30       14      44    1.5%      19.3M      13.4M     21.6M    9.0%          66%   5.6%
-Medium              74       50     124    4.3%      45.3M      47.6M     50.6M   21.0%          33%  19.9%
-High               139      122     261    9.0%      87.0M     111.6M     92.3M   38.3%          20%  46.6%
+Medium              74       52     126    4.3%      45.3M      47.6M     50.6M   21.0%          33%  19.9%
+High               139      126     265    9.1%      87.0M     111.6M     92.3M   38.3%          20%  46.6%
 Humanoidable share of modelled employment (long-run ceiling): 39.5%  (Morgan Stanley, US: 41%)
 Baseline demand 2,913 TWh | employment 240.9M | households 239.4M
 
 2035 — Europe-32 year-end installed base / robot-years (M units) and energy (TWh):
   Low          stock  0.22M | robot-years  0.18M |  0.28 TWh (ind 0.20, res 0.08)
-  Medium       stock  1.16M | robot-years  0.99M |  1.42 TWh (ind 0.89, res 0.53)
-  High         stock  5.47M | robot-years  4.63M |  6.22 TWh (ind 3.28, res 2.94)
-  2040: Low 2 TWh, 1.3M / Medium 8 TWh, 6.7M / High 40 TWh, 32.2M
-  2045: Low 10 TWh, 7.6M / Medium 41 TWh, 31.6M / High 149 TWh, 114.5M
+  Medium       stock  1.16M | robot-years  0.99M |  1.44 TWh (ind 0.89, res 0.54)
+  High         stock  5.47M | robot-years  4.63M |  6.32 TWh (ind 3.28, res 3.04)
+  2040: Low 2 TWh, 1.3M / Medium 9 TWh, 6.7M / High 40 TWh, 32.2M
+  2045: Low 10 TWh, 7.6M / Medium 42 TWh, 31.6M / High 151 TWh, 114.5M
   Robot-years / year-end stock, 2050: Low 0.890 / Medium 0.923 / High 0.964
   Implied Europe-32 fleet growth 2035-2050 (%/yr): Low 40 / Medium 34 / High 27
 
 EU27 SUBSET vs TYNDP 2026 NT+ (growth in final electricity demand 2025-2050: 1,696 TWh; peak demand 2050: 851 GW)
-  Low             37 TWh (commercial 25, household 12) = 2.2% of TYNDP growth | commercial evening-peak load 3 GW (household charging by time of day: humanoid_figures_analysis.py)
-  Medium         105 TWh (commercial 62, household 43) = 6.2% of TYNDP growth | commercial evening-peak load 8 GW (household charging by time of day: humanoid_figures_analysis.py)
-  High           220 TWh (commercial 116, household 104) = 13.0% of TYNDP growth | commercial evening-peak load 15 GW (household charging by time of day: humanoid_figures_analysis.py)
+  Low             38 TWh (commercial 25, household 12) = 2.2% of TYNDP growth | commercial evening-peak load 3 GW (household charging by time of day: humanoid_figures_analysis.py)
+  Medium         107 TWh (commercial 62, household 44) = 6.3% of TYNDP growth | commercial evening-peak load 8 GW (household charging by time of day: humanoid_figures_analysis.py)
+  High           224 TWh (commercial 116, household 108) = 13.2% of TYNDP growth | commercial evening-peak load 15 GW (household charging by time of day: humanoid_figures_analysis.py)
 
 CHARGING FEASIBILITY (base parameters, 2 kW industrial / 1 kW household charger, 2.3 kWh pack, 85% usable)
   Sector (shifts)                                                active h/d charge h/d limit h/d  packs/d h per pack
@@ -126,29 +127,29 @@ CHARGING FEASIBILITY (base parameters, 2 kW industrial / 1 kW household charger,
   Public administration and defence; compulsory so (1.0x)               5.3        1.5      16.9      1.3        4.0
   Education (1.0x)                                                      4.8        1.3      17.0      1.2        4.1
   Activities of extraterritorial organisations and (1.0x)               5.2        1.4      17.0      1.3        4.1
-  Household robot (highest country, 2050)                               4.6        3.6      14.5      1.1        4.3
+  Household robot (highest country, 2050)                               5.2        3.8      14.5      1.2        4.3
   All profiles fit within 24 h; multi-shift robots need opportunity charging or pack swaps every ~3-4 h of work, which is what the shift-coupled charging profile assumes.
 
-SENSITIVITY (tornado) — Europe-32 2050 TWh, low / high  [base: Low 44 / Medium 124 / High 261]
-  Commercial robot productivity θ (1.125 / 0.5) Low 34-59 | Medi 99-161 | High 215-330
-  Active-power trend (-1%/yr / +1%/yr)          Low 37-53 | Medi 105-149 | High 222-311
-  Onboard AI computing (x0.6 / x1.6: 60 / 160 W full-size) Low 41-49 | Medi 115-137 | High 243-288
-  Optimised ready standby, 10 W (all robots / none) Low 38-44 | Medi 103-124 | High 211-261
-  Ready (idle or damping) power (x0.67 / x1.33) Low 41-46 | Medi 115-133 | High 240-282
-  Real-world adjustment factor on measured power (1.0 / 1.3) Low 41-47 | Medi 116-132 | High 245-277
-  Charging efficiency (95% / 85%)               Low 41-46 | Medi 117-131 | High 247-276
-  Household robot switched off (16 / 8 h per day) Low 42-46 | Medi 117-131 | High 244-277
-  Households keeping the robot ready instead (0 / 50%) Low 42-46 | Medi 119-132 | High 249-279
-  Light legged household robots (60% / 0%)      Low 42-45 | Medi 119-130 | High 248-274
-  Walking power, full-size legged class (0.33 / 0.53 kW) Low 43-46 | Medi 121-130 | High 255-273
-  Arm and load increments (x0.5 / x2)           Low 43-46 | Medi 121-130 | High 255-273
-  Idle-ready time of commercial robots (0 / 50% of working time) Low 43-46 | Medi 122-131 | High 258-274
-  Household robot productivity (0.9 / 0.6)      Low 43-45 | Medi 121-128 | High 254-271
-  Household work robots take over, 2050 (36% / 56%) Low 42-44 | Medi 118-124 | High 247-262
-  Health and social work robots ready outside working hours (0 / 100%) Low 43-45 | Medi 122-126 | High 256-266
-  Robot shifts per day (x1.5 / x0.75)           Low 43-44 | Medi 123-126 | High 258-264
-  Driving power, wheeled service class (0.27 / 0.35 kW) Low 43-44 | Medi 123-125 | High 258-263
-  Household cleaning rebound (+0% / +44%)       Low 44-44 | Medi 124-126 | High 261-266
-  Power when switched off (0 / 5 W)             Low 43-44 | Medi 123-125 | High 259-264
-  Wheeled share in mixed sectors (+20 / -20 percentage points) Low 43-44 | Medi 123-125 | High 259-263
+SENSITIVITY (tornado) — Europe-32 2050 TWh, low / high  [base: Low 44 / Medium 126 / High 265]
+  Commercial robot productivity θ (1.125 / 0.5) Low 34-59 | Medi 101-163 | High 219-334
+  Active-power trend (-1%/yr / +1%/yr)          Low 37-53 | Medi 106-151 | High 225-316
+  Onboard AI computing (x0.6 / x1.6: 60 / 160 W full-size) Low 41-49 | Medi 117-139 | High 247-292
+  Optimised ready standby, 10 W (all robots / none) Low 38-44 | Medi 105-126 | High 217-265
+  Ready (idle or damping) power (x0.67 / x1.33) Low 42-47 | Medi 117-134 | High 245-285
+  Real-world adjustment factor on measured power (1.0 / 1.3) Low 41-47 | Medi 117-134 | High 248-282
+  Charging efficiency (95% / 85%)               Low 42-47 | Medi 119-133 | High 251-281
+  Household robot switched off (16 / 8 h per day) Low 42-46 | Medi 119-132 | High 249-281
+  Households keeping the robot ready instead (0 / 50%) Low 43-46 | Medi 121-133 | High 253-283
+  Light legged household robots (60% / 0%)      Low 43-46 | Medi 120-131 | High 251-279
+  Walking power, full-size legged class (0.33 / 0.53 kW) Low 43-47 | Medi 122-132 | High 258-278
+  Arm and load increments (x0.5 / x2)           Low 43-46 | Medi 123-132 | High 259-278
+  Idle-ready time of commercial robots (0 / 50% of working time) Low 44-47 | Medi 124-132 | High 262-278
+  Household robot productivity (0.9 / 0.6)      Low 43-45 | Medi 123-130 | High 257-276
+  Household work robots take over, 2050 (35% / 54%) Low 43-44 | Medi 120-126 | High 250-266
+  Health and social work robots ready outside working hours (0 / 100%) Low 43-45 | Medi 123-128 | High 260-270
+  Robot shifts per day (x1.5 / x0.75)           Low 44-45 | Medi 124-127 | High 262-268
+  Driving power, wheeled service class (0.27 / 0.35 kW) Low 44-45 | Medi 125-127 | High 262-267
+  Household cleaning rebound (+0% / +44%)       Low 44-45 | Medi 126-128 | High 265-270
+  Power when switched off (0 / 5 W)             Low 44-45 | Medi 125-127 | High 263-268
+  Wheeled share in mixed sectors (+20 / -20 percentage points) Low 44-44 | Medi 125-126 | High 263-267
 Model run complete: outputs written to results/model

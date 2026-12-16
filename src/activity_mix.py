@@ -317,10 +317,11 @@ g = {k: float(np.mean(v)) for k, v in hertog.items()}
 share2050 = {'kitchen': (g['cooking'] + g['dishwashing']) / 2, 'cleaning': g['cleaning'], 'laundry': g['laundry'],
              'shopping': 0.10, 'childcare': g['childcare'], 'adult_care': g['adult_care'],
              'pets_garden': (g['gardening'] + g['pet_care']) / 2}
-tu = pd.read_excel(os.path.join(ROOT, 'data', 'parameters', 'household_time_use_hetus.xlsx'),
-                   sheet_name='Länderübersicht', header=3, usecols='B:Q', nrows=28)
-hh_hours = dict(zip(['kitchen', 'cleaning', 'laundry', 'shopping', 'childcare', 'adult_care', 'pets_garden'],
-                    tu.iloc[:, 5:12].mean().values))
+# time per person on each task, unweighted mean over the EU-27 and the United Kingdom
+# (data/compiled/household_time_use.csv, written by src/build_household_time_use.py)
+tu = pd.read_csv(os.path.join(ROOT, 'data', 'compiled', 'household_time_use.csv'))
+tu = tu[~tu['country'].isin(['Norway', 'Serbia', 'Bosnia and Herzegovina', 'North Macedonia'])]
+hh_hours = tu[['kitchen', 'cleaning', 'laundry', 'shopping', 'childcare', 'adult_care', 'pets_garden']].mean().to_dict()
 occ_i = occ.set_index('soc').assign(sit_manual=lambda d: d['sit'] * d['isco'].map(lambda l: np.mean([c[0] in '789' and not c.startswith('83') for c in l]) if l else 0))
 hh_rows = []
 for task, socs in HH_SOC.items():
@@ -341,7 +342,7 @@ robot = pd.DataFrame({'locomotion': sec['walk'] / keep, 'standing_manipulation':
                       'load_handling': sec['load'] / keep, 'seated_manual': sec['sit_manual'] / keep,
                       'non_desk_share_of_human_time': keep,
                       'humanoidable_share': sec['emp_humanoidable_k'] / sec['emp_all_k']})
-robot.round(3).to_csv(os.path.join(OUT, 'activity_mix_robot_by_sector.csv'))
+robot.round(6).to_csv(os.path.join(OUT, 'activity_mix_robot_by_sector.csv'))   # read by the model: full precision
 bad = robot[robot['humanoidable_share'] > robot['non_desk_share_of_human_time']]
 print('Humanoidable share exceeds non-desk time in:', list(bad.index) or 'no sector')
 

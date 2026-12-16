@@ -1,0 +1,33 @@
+country,kitchen,cleaning,laundry,shopping,childcare,adult_care,pets_garden,source,adult_care_source
+Austria,0.7833,0.4667,0.2333,0.45,0.45,0.12,0.3833,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Belgium,0.8333,0.2,0.2,0.5,0.2833,0.12,0.2833,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Bulgaria,1.3167,0.3167,0.2167,0.25,0.25,0.12,0.5333,"Eurostat HETUS, 2000 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Croatia,0.7913,0.2421,0.1301,0.2662,0.3627,0.12,0.2493,"OECD Time Use Database 2026, survey 2022/23 (ages 15-64), converted; housework split as in Slovenia, Hungary, Serbia",Estimate (household_time_use_hetus.xlsx)
+Cyprus,1.1,0.4333,0.2167,0.3,0.25,0.13,0.25,Average of Greece (HETUS),Estimate (household_time_use_hetus.xlsx)
+Czechia,0.8833,0.4278,0.1778,0.4889,0.4111,0.11,0.3333,"Average of Germany, Poland, Austria (HETUS)",Estimate (household_time_use_hetus.xlsx)
+Denmark,0.837,0.4514,0.1787,0.4586,0.3083,0.11,0.3197,"OECD Time Use Database 2026, survey 2001 (ages 15-64), converted; housework split as in Germany, Norway; child care from Germany, Norway",Estimate (household_time_use_hetus.xlsx)
+Estonia,0.9167,0.3167,0.0833,0.4,0.3667,0.1,0.3,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Finland,0.75,0.2667,0.1333,0.45,0.3,0.11,0.25,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+France,0.8667,0.5333,0.1333,0.4333,0.3333,0.12,0.2667,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Germany,0.7,0.4,0.1667,0.5833,0.2333,0.13,0.3333,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Greece,1.1,0.4333,0.2167,0.3,0.25,0.14,0.25,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Hungary,1.2167,0.3333,0.1833,0.3333,0.4667,0.12,0.3667,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Ireland,0.6565,0.2375,0.1257,0.4856,0.35,0.12,0.2514,"OECD Time Use Database 2026, survey 2005 (ages 15-64), converted; housework split as in United Kingdom; child care from United Kingdom",Estimate (household_time_use_hetus.xlsx)
+Italy,1.0667,0.7667,0.2,0.45,0.2667,0.15,0.2167,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Latvia,0.95,0.2833,0.1167,0.2833,0.2333,0.11,0.4,"Eurostat HETUS, 2000 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Lithuania,1.1,0.4167,0.15,0.2833,0.2833,0.1,0.2667,"Eurostat HETUS, 2000 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Luxembourg,0.75,0.2,0.2167,0.4167,0.3,0.11,0.2333,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Malta,1.0667,0.7667,0.2,0.45,0.2667,0.13,0.2167,Average of Italy (HETUS),Estimate (household_time_use_hetus.xlsx)
+Netherlands,0.6833,0.2667,0.15,0.5333,0.2667,0.12,0.25,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Poland,1.1667,0.4167,0.1333,0.4333,0.55,0.12,0.2833,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Portugal,1.249,0.5478,0.2191,0.2661,0.4333,0.13,0.241,"OECD Time Use Database 2026, survey 1999 (ages 15-64), converted; housework split as in Spain; child care from Spain",Estimate (household_time_use_hetus.xlsx)
+Romania,1.2667,0.3667,0.3,0.2833,0.2667,0.11,0.2333,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Slovakia,1.0556,0.4056,0.1833,0.4056,0.4889,0.11,0.3444,"Average of Poland, Hungary, Austria (HETUS)",Estimate (household_time_use_hetus.xlsx)
+Slovenia,1.1167,0.4,0.2167,0.3167,0.35,0.12,0.5667,"Eurostat HETUS, 2000 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Spain,0.95,0.4167,0.1667,0.45,0.4333,0.14,0.1833,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)
+Sweden,0.7758,0.3373,0.1434,0.4132,0.342,0.11,0.2446,"OECD Time Use Database 2026, survey 2010 (ages 15-64), converted; housework split as in Norway, Finland",Estimate (household_time_use_hetus.xlsx)
+Bosnia and Herzegovina,1.3167,0.3833,0.2,0.3,0.3,0.1175,0.2167,Average of Serbia (HETUS),"Average of the estimates for Croatia, Slovenia, Bulgaria, Romania"
+North Macedonia,1.2444,0.3778,0.2111,0.2833,0.2667,0.1175,0.3333,"Average of Serbia, Bulgaria, Greece (HETUS)","Average of the estimates for Croatia, Slovenia, Bulgaria, Romania"
+Norway,0.7833,0.4,0.15,0.4167,0.3833,0.11,0.2333,"Eurostat HETUS, 2010 round (tus_00age)","Average of the estimates for Denmark, Finland, Sweden"
+Serbia,1.3167,0.3833,0.2,0.3,0.3,0.1175,0.2167,"Eurostat HETUS, 2010 round (tus_00age)","Average of the estimates for Croatia, Slovenia, Bulgaria, Romania"
+United Kingdom,0.7833,0.2833,0.15,0.5167,0.35,0.12,0.3,"Eurostat HETUS, 2010 round (tus_00age)",Estimate (household_time_use_hetus.xlsx)

@@ -94,7 +94,7 @@ FACTORS = [
     ('hh_off_h', tri(8.0, 12.0, 16.0), 12.0, 'Household', 'Hours per day a household robot is switched off'),
     ('hh_care_ready', tri(0.0, 0.2, 0.5), 0.2, 'Household', 'Households keeping the robot in idle mode instead'),
     ('theta_home', tri(0.6, 0.75, 0.9), 0.75, 'Household', 'Household robot productivity'),
-    ('hh_work_share', tri(-1.0, 0.0, 1.0), 0.0, 'Household', 'Share of household work taken over (36–56%)'),
+    ('hh_work_share', tri(-1.0, 0.0, 1.0), 0.0, 'Household', 'Share of household work taken over, 2050'),
     ('hh_rebound', tri(0.0, 0.0, 0.44), 0.0, 'Household', 'Cleaning rebound'),
     ('charger_kw', stats.uniform(1.0, 1.0), 1.0, 'Charging', 'Household charger power (kW)'),
     ('charging_rule', stats.uniform(0.0, 1.0), 1 / 6, 'Charging', 'Charging rule (after housework / top-up / bedtime)'),
@@ -106,7 +106,6 @@ P_KEYS = ('theta', 'k_field', 'walk_full_kw', 'drive_svc_kw', 'inc_mult', 'comp_
           'wheeled_shift', 'theta_home', 'hh_rebound')
 OUTPUTS = ['demand_2050_twh', 'peak_2050_gw', 'demand_2035_twh']
 Q_POINTS = (0.1, 0.5, 0.9)
-CENTRAL_MEDIUM = 124.02                  # TWh, Medium scenario in 2050 (model central case)
 SC_NAMES = ('Low', 'Medium', 'High')
 
 S = {}   # per-process state: model namespace and precomputed arrays

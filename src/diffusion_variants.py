@@ -9,7 +9,7 @@ Service life is the time a robot stays in the European fleet, across owners. Cen
 10 years for household robots, the middle of their ranges; weighted by the Medium scenario's 2050 fleets they average
 about 8 years, the life assumed for shipment forecasts that state none (Goldman Sachs states 5 years). Band: 5-8 years for commercial robots, which work about
 2,800 h a year on average (from the 5 years stated by Goldman Sachs to Morgan Stanley's 8-year replacement cycle), and 8-12
-years for household robots, which work about 3.4 h a day and are limited by calendar ageing and obsolescence rather than
+years for household robots, which work about 3.7 h a day and are limited by calendar ageing and obsolescence rather than
 wear (between the lives of a vacuum cleaner and an electric car cited by Citi).
 The car benchmark is the 2007-2025 mean of new passenger car registrations in the EU, EFTA and UK, with its range.
 
