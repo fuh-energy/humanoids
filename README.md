@@ -134,4 +134,6 @@ Code: MIT (see `LICENSE`). Results and the authors' own parameter files: CC BY 4
 
 Please cite the paper and this repository (see `CITATION.cff`, or "Cite this repository" on GitHub).
 
+Release v1.0.0, the version used in the paper, is archived at Zenodo: https://doi.org/10.5281/zenodo.25299323
+
 Contact: Tiernan Buckley, FernUniversität in Hagen.
