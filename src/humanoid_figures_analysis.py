@@ -289,18 +289,23 @@ b = fig.add_subplot(gs[0, 1]); b.set_title('EU-27', loc='left', fontsize=6.8, pa
 T = M['TYNDP26']
 EU = M['EU27']
 DC0 = M['IEA_DC_EUROPE'][M['BASE_YEAR']]
-# TYNDP whiskers: TYNDP 2026 runs its high and low economic variants (HEV, LEV) only to 2040. Their 2040 gap to
-# National Trends (EU27 final electricity, ETM dashboard) is added to the 2050 growth, i.e. the variants are
-# assumed to grow like National Trends after 2040.
+# TYNDP whiskers: TYNDP 2026 runs its high and low economic variants (HEV, LEV) only to 2040, where they lie a
+# fixed percentage below and above National Trends (EU27 final electricity, ETM dashboard; the percentages are
+# nearly the same in 2035 and 2040, and exactly 7.5% for data centres). Each variant's 2040 percentage difference
+# is applied to the National Trends 2050 value, i.e. the variants keep their relative distance after 2040.
 ETM_RAW = pd.read_excel(f'{RUN}/data/tyndp/TYNDP2026_ETM_DASHBOARD.xlsx', sheet_name='data')
-_t40 = ETM_RAW[(ETM_RAW['ENERGY_CARRIER'] == 'Electricity') & (ETM_RAW['FEC_boolean'] == 'FEC')
-               & (ETM_RAW['country_description'] == 'EU') & (ETM_RAW['YEAR'] == 2040)]
-def _ty_gap(sectors):
-    v = {sc_: _t40[(_t40['SCENARIO'] == sc_) & _t40['SECTOR'].isin(sectors)]['values'].sum() for sc_ in ('NT', 'LEV', 'HEV')}
-    return v['LEV'] - v['NT'], v['HEV'] - v['NT']
-TY_GAP = {'Transport': _ty_gap(['Transport']), 'Industry': _ty_gap(['Industry']),
-          'Buildings': _ty_gap(['Buildings', 'Households'])}
+_tel = ETM_RAW[(ETM_RAW['ENERGY_CARRIER'] == 'Electricity') & (ETM_RAW['FEC_boolean'] == 'FEC')
+               & (ETM_RAW['country_description'] == 'EU')]
+def _ty_gap(sel):
+    """(LEV, HEV) difference from National Trends in 2050 (TWh): 2040 percentage difference x NT 2050 value."""
+    v = _tel[sel(_tel)].groupby(['SCENARIO', 'YEAR'])['values'].sum()
+    return tuple((v[(sc_, 2040)] / v[('NT', 2040)] - 1) * v[('NT', 2050)] for sc_ in ('LEV', 'HEV'))
+TY_GAP = {'Transport': _ty_gap(lambda d: d['SECTOR'] == 'Transport'),
+          'Industry': _ty_gap(lambda d: d['SECTOR'] == 'Industry'),
+          'Data centres': _ty_gap(lambda d: d['CATEGORY'] == 'Datacenters & ICT')}
 _rng = lambda g, k: (g + TY_GAP[k][0], g + TY_GAP[k][1])
+print('Fig. 3b, TYNDP economic variants, 2050 difference from National Trends (TWh): '
+      + ', '.join(f'{k} {lo:+.0f}/{hi:+.0f}' for k, (lo, hi) in TY_GAP.items()))
 # data centres inside the TYNDP buildings sector: sub-sector 'Datacenters & ICT' (EU27, National Trends; the
 # dashboard starts in 2030, so growth is counted from the IEA's 2025 value for Europe, 72 TWh)
 _dc = ETM_RAW[(ETM_RAW['ENERGY_CARRIER'] == 'Electricity') & (ETM_RAW['FEC_boolean'] == 'FEC')
@@ -315,8 +320,7 @@ rows_b = [('Transport', [(T['pev_growth_2025'], '#8f8d86', 'passenger EVs'), (T[
           ('Industry', [(T['industry_growth_2025'], GRAYBAR, None)], _rng(T['industry_growth_2025'], 'Industry')),
           # buildings other than data centres stay roughly flat in TYNDP (heating and cooling up, appliances down),
           # so the buildings row is replaced by its data-centre sub-sector
-          ('Data centres', [(TY_DC_GROWTH, GRAYBAR, None)],
-           (TY_DC_GROWTH + TY_DC[('LEV', 2040)] - TY_DC[('NT', 2040)], TY_DC_GROWTH + TY_DC[('HEV', 2040)] - TY_DC[('NT', 2040)]))]
+          ('Data centres', [(TY_DC_GROWTH, GRAYBAR, None)], _rng(TY_DC_GROWTH, 'Data centres'))]
 assert abs(TY_DC[('NT', 2050)] - T['dc_2050']) < 0.1, 'TYNDP data-centre value in the model differs from the dashboard'
 yb = np.arange(len(rows_b) + 3)[::-1]
 for yy, (lab, segs, rng_) in zip(yb, rows_b):

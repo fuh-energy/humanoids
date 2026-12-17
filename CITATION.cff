@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this code or its results, please cite the paper and this software."
 title: "Code and data for 'Electrifying work: humanoid robots as a new source of electricity demand in Europe'"
 type: software
-version: "1.0.0"
-doi: 10.5281/zenodo.25299323
-date-released: "2026-12-16"
+version: "1.0.1"
+doi: 10.5281/zenodo.25331364
+date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/fuh-energy/humanoids"
 authors:

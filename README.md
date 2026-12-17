@@ -6,7 +6,7 @@ Code and data to reproduce all results and figures of
 
 The model estimates the electricity demand of humanoid robots in 32 European countries (EU-27, Bosnia and Herzegovina, North Macedonia, Norway, Serbia and the United Kingdom) from 2025 to 2060. It derives demand from the work robots take over in 20 NACE sectors and in households, with adoption calibrated to published market forecasts (Low, Medium and High scenarios), a class-based power model built on indicative measurements of four platforms at Fraunhofer IPA (see [data/README.md](data/README.md#measurements)), and charging profiles.
 
-Release v1.0.0 is the version used in the paper.
+Release v1.0.1 is the version used in the paper.
 
 ## Quick start
 
@@ -134,6 +134,6 @@ Code: MIT (see `LICENSE`). Results and the authors' own parameter files: CC BY 4
 
 Please cite the paper and this repository (see `CITATION.cff`, or "Cite this repository" on GitHub).
 
-Release v1.0.0, the version used in the paper, is archived at Zenodo: https://doi.org/10.5281/zenodo.25299323
+Release v1.0.1, the version used in the paper, is archived at Zenodo: https://doi.org/10.5281/zenodo.25331364
 
 Contact: Tiernan Buckley, FernUniversität in Hagen ([tiernan.buckley@fernuni-hagen.de](mailto:tiernan.buckley@fernuni-hagen.de))
